@@ -319,6 +319,22 @@
       "url": "https://enterimagine.com/universe/the-robots-that-walk-on-what-they-build/",
       "scheduled_at": "2026-11-30T08:45:00+01:00",
       "typefully_draft_id": 12270407
+    },
+    {
+      "number": 41,
+      "slug": "the-satellite-that-hides-behind-the-moon",
+      "title": "The Satellite That Hides Behind the Moon",
+      "url": "https://enterimagine.com/universe/the-satellite-that-hides-behind-the-moon/",
+      "scheduled_at": "2026-11-30T17:30:00+01:00",
+      "typefully_draft_id": 12292824
+    },
+    {
+      "number": 42,
+      "slug": "two-drills-one-volcano",
+      "title": "Two Drills, One Volcano",
+      "url": "https://enterimagine.com/universe/two-drills-one-volcano/",
+      "scheduled_at": "2026-12-01T08:45:00+01:00",
+      "typefully_draft_id": 12292825
     }
   ]
 }
