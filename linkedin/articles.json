@@ -351,6 +351,22 @@
       "url": "https://enterimagine.com/universe/the-dust-that-leaves-on-its-own/",
       "scheduled_at": "2026-12-02T08:45:00+01:00",
       "typefully_draft_id": 12320840
+    },
+    {
+      "number": 45,
+      "slug": "the-ferry-that-had-to-hitchhike",
+      "title": "The Ferry That Had to Hitchhike",
+      "url": "https://enterimagine.com/universe/the-ferry-that-had-to-hitchhike/",
+      "scheduled_at": "2026-12-02T17:30:00+01:00",
+      "typefully_draft_id": 12347284
+    },
+    {
+      "number": 46,
+      "slug": "who-frames-the-house-after-the-fire",
+      "title": "Who Frames the House After the Fire?",
+      "url": "https://enterimagine.com/universe/who-frames-the-house-after-the-fire/",
+      "scheduled_at": "2026-12-03T08:45:00+01:00",
+      "typefully_draft_id": 12347286
     }
   ]
 }
