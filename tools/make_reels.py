@@ -83,8 +83,9 @@ def overlay(slide,post,idx,n):
         while d.textlength(slide['big'],font=TITLE(bs))>maxw and bs>60: bs-=6
         d.text((x,y-6),slide['big'],font=TITLE(bs),fill=acc); y+=int(bs*1.13)
     tf=TITLE(74 if not slide.get('big') else 58)
-    for ln in wrap(d,slide['title'],tf,maxw): d.text((x,y),ln,font=tf,fill=WHITE); y+=int(tf.size*1.12)
-    y+=24
+    if slide.get('title'):  # bullets-only slides have no title
+        for ln in wrap(d,slide['title'],tf,maxw): d.text((x,y),ln,font=tf,fill=WHITE); y+=int(tf.size*1.12)
+        y+=24
     if slide.get('body'):
         rich.state=False; bf=BODY(44); bb=BOLD(44)
         for ln in wrap(d,slide['body'],bb,maxw): rich(d,x,y,ln,bf,bb,MUTED,WHITE); y+=58
