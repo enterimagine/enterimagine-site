@@ -22,10 +22,10 @@
    "date": "2026-11-29",
    "post": 4,
    "instagram": "done (already published 2026-11-29)",
-   "youtube": "pending",
+   "youtube": "https://youtube.com/shorts/d6EHClBPgkw",
    "x": "not on X",
-   "status": "pending",
-   "note": "YouTube only; freshness OK 2026-12-04. 2026-12-04 upload attempt failed: Studio in built-in browser shows 403 'Je kunt deze pagina niet bekijken' (not signed in to an account with channel access). Kit in YouTube Shorts\\2026-11-29."
+   "status": "done",
+   "note": "YouTube only; freshness OK; uploaded 2026-12-04 14:3x (13:15 slot delayed: Studio was signed out until owner signed in)"
   },
   {
    "date": "2026-11-29",
@@ -34,7 +34,7 @@
    "youtube": "pending",
    "x": "done",
    "status": "pending",
-   "note": "YouTube only; freshness OK 2026-12-04. 2026-12-04 upload attempt failed: Studio in built-in browser shows 403 'Je kunt deze pagina niet bekijken' (not signed in to an account with channel access). Kit in YouTube Shorts\\2026-11-29."
+   "note": "YouTube only; freshness OK 2026-12-04; scheduled 18:45"
   },
   {
    "date": "2026-11-30",
