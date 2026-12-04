@@ -383,6 +383,22 @@
       "url": "https://enterimagine.com/universe/the-rescue-that-ran-out-of-sky/",
       "scheduled_at": "2026-12-04T08:45:00+01:00",
       "typefully_draft_id": 12374056
+    },
+    {
+      "number": 49,
+      "slug": "the-spacesuit-swatches-that-waited-on-mars",
+      "title": "The Spacesuit Swatches That Waited on Mars",
+      "url": "https://enterimagine.com/universe/the-spacesuit-swatches-that-waited-on-mars/",
+      "scheduled_at": "2026-12-04T17:30:00+01:00",
+      "typefully_draft_id": 12401553
+    },
+    {
+      "number": 50,
+      "slug": "the-metal-that-keeps-its-nerve-at-minus-253",
+      "title": "The Metal That Keeps Its Nerve at Minus 253",
+      "url": "https://enterimagine.com/universe/the-metal-that-keeps-its-nerve-at-minus-253/",
+      "scheduled_at": "2026-12-05T08:45:00+01:00",
+      "typefully_draft_id": 12401555
     }
   ]
 }
