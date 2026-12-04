@@ -390,7 +390,7 @@
       "url": "https://x.com/NASAJPL/status/2128546922038489308",
       "seen": "2026-12-03",
       "draft": "Neat that all 11 instruments are on for this pass: Earth's well-known magnetic field gives the magnetometer a reference before it hunts for a salty ocean under Europa's ice. Closest approach is only about 3,100 to 3,500 km above West Africa, far below where GPS satellites orbit!",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@Nature",
@@ -398,7 +398,7 @@
       "url": "https://x.com/Nature/status/2128421736857182526",
       "seen": "2026-12-03",
       "draft": "Phosphoester bonds form the backbone of every strand of DNA, yet no naturally made ones had ever been found outside living things. If evaporating brines inside Bennu's parent body could make them, could shallow drying pools on the early Earth have done the same?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@ESA_Webb",
@@ -406,7 +406,7 @@
       "url": "https://x.com/ESA_Webb/status/2128413956024705072",
       "seen": "2026-12-03",
       "draft": "WR 25 turns out to be a crowd: a triple system whose main star weighs around 60 Suns and whirls with a massive partner every 208 days, their colliding winds glowing in X-rays. Which of the wisps in this image is it carving?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@newscientist",
@@ -414,6 +414,46 @@
       "url": "https://x.com/newscientist/status/2128547777894330821",
       "seen": "2026-12-03",
       "draft": "The trick goes back to 2013: a 'dead' Cas9 that can no longer cut DNA but still finds its target, carrying a switch that turns a gene down or up. Since nothing is cut, could these changes be undone if a treatment ever needs adjusting?",
+      "status": "skipped"
+    },
+    {
+      "account": "@esascience",
+      "post": "After eight years together, it is almost time to say goodbye. 🥹 On 9–10 December, @BepiColombo ’s two orbiters will part",
+      "url": "https://x.com/esascience/status/2128766132962185539",
+      "seen": "2026-12-04",
+      "draft": "A blade cuts the wires, a spring pushes them apart and two spacecraft go their own way 200 million km from Earth: a launch with no rocket. Fingers crossed for Mio, about to become the first spin-stabilized spacecraft ever to orbit Mercury!",
+      "status": "drafted"
+    },
+    {
+      "account": "@NASAArtemis",
+      "post": "During Artemis II, volunteers used their own antennas to track Orion. NASA analysis found that 18 groups successfully tr",
+      "url": "https://x.com/NASAArtemis/status/2128914658643869793",
+      "seen": "2026-12-04",
+      "draft": "Impressive that antennas only about 6 meters (20 feet) across kept tracking Orion consistently, even as the crew set the record for the farthest humans have traveled from Earth. With 10 groups on Artemis I and 18 now, how big could this network get by Artemis IV?",
+      "status": "drafted"
+    },
+    {
+      "account": "@ScienceNews",
+      "post": "The new Planet X2 joins a menagerie of proposed unseen planets in the outer solar system.",
+      "url": "https://x.com/ScienceNews/status/2128872007483720093",
+      "seen": "2026-12-04",
+      "draft": "Fitting that Neptune was found the same way in 1846, predicted from its pull on Uranus before anyone saw it. With Rubin expected to add some 40,000 trans-Neptunian objects to the roughly 7,000 known today, will the patterns behind Planet X2 hold up or fade?",
+      "status": "drafted"
+    },
+    {
+      "account": "@ScienceMagazine",
+      "post": "New @ScienceAdvances research involving human brain organoids aboard the International Space Station demonstrates how ha",
+      "url": "https://x.com/ScienceMagazine/status/2128748643683307810",
+      "seen": "2026-12-04",
+      "draft": "Clever use of the station as a stress test: 40 days in orbit for organoids carrying familial Alzheimer's mutations, which cause fewer than 1% of cases. Could the next step check whether the same shifts appear in organoids from sporadic cases?",
+      "status": "drafted"
+    },
+    {
+      "account": "@MIT",
+      "post": "Researchers introduce SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations.",
+      "url": "https://x.com/MIT/status/2128855976946045001",
+      "seen": "2026-12-04",
+      "draft": "Love that a decoder first built for wireless signals now cleans up qubit errors, cutting unfixable ones by more than 100 times in simulations. Since decoding has to keep pace with the qubits, how close is a dedicated SOGRAND chip to real-time speeds?",
       "status": "drafted"
     }
   ]
