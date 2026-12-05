@@ -422,7 +422,7 @@
       "url": "https://x.com/esascience/status/2128766132962185539",
       "seen": "2026-12-04",
       "draft": "A blade cuts the wires, a spring pushes them apart and two spacecraft go their own way 200 million km from Earth: a launch with no rocket. Fingers crossed for Mio, about to become the first spin-stabilized spacecraft ever to orbit Mercury!",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@NASAArtemis",
@@ -430,7 +430,7 @@
       "url": "https://x.com/NASAArtemis/status/2128914658643869793",
       "seen": "2026-12-04",
       "draft": "Impressive that antennas only about 6 meters (20 feet) across kept tracking Orion consistently, even as the crew set the record for the farthest humans have traveled from Earth. With 10 groups on Artemis I and 18 now, how big could this network get by Artemis IV?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@ScienceNews",
@@ -438,7 +438,7 @@
       "url": "https://x.com/ScienceNews/status/2128872007483720093",
       "seen": "2026-12-04",
       "draft": "Fitting that Neptune was found the same way in 1846, predicted from its pull on Uranus before anyone saw it. With Rubin expected to add some 40,000 trans-Neptunian objects to the roughly 7,000 known today, will the patterns behind Planet X2 hold up or fade?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@ScienceMagazine",
@@ -446,7 +446,7 @@
       "url": "https://x.com/ScienceMagazine/status/2128748643683307810",
       "seen": "2026-12-04",
       "draft": "Clever use of the station as a stress test: 40 days in orbit for organoids carrying familial Alzheimer's mutations, which cause fewer than 1% of cases. Could the next step check whether the same shifts appear in organoids from sporadic cases?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@MIT",
@@ -454,6 +454,30 @@
       "url": "https://x.com/MIT/status/2128855976946045001",
       "seen": "2026-12-04",
       "draft": "Love that a decoder first built for wireless signals now cleans up qubit errors, cutting unfixable ones by more than 100 times in simulations. Since decoding has to keep pace with the qubits, how close is a dedicated SOGRAND chip to real-time speeds?",
+      "status": "skipped"
+    },
+    {
+      "account": "@NASA_Marshall",
+      "post": "NASA’s Dragonfly rotorcraft has gotten its eyes! 👀 Seven cameras have been installed on the rotorcraft, which will explo",
+      "url": "https://x.com/NASA_Marshall/status/2128963594268090767",
+      "seen": "2026-12-05",
+      "draft": "Clever touch, the UV LEDs: during Titan's night, which lasts nearly eight Earth days, they could make organic molecules glow. Can't wait to see millimeter-sized sand grains through a microscope at minus 290 °F!",
+      "status": "drafted"
+    },
+    {
+      "account": "@NASAWebb",
+      "post": "The views within the Carina Nebula... 10/10 no notes 🤩 Home to such famous vistas as the Cosmic Cliffs (released as one ",
+      "url": "https://x.com/NASAWebb/status/2128930649369116806",
+      "seen": "2026-12-05",
+      "draft": "Don't miss the red bowtie near the bottom: astronomers suspect it's a planetary nebula behind Carina, a Sun-like star's farewell photobombing a nursery of giants. Two very different ways for a star to end in one frame!",
+      "status": "drafted"
+    },
+    {
+      "account": "@Space_Station",
+      "post": "Expedition 75 wrapped up the week peering at cell samples through specialized microscopes, unpacking a pair of cargo spa",
+      "url": "https://x.com/Space_Station/status/2128944709578183132",
+      "seen": "2026-12-05",
+      "draft": "Neat that scientists on Earth can view the Cardinal Muscle 2.0 tissues remotely through the KERMIT microscope before the samples even come home. What's the first change they look for in muscle grown without gravity?",
       "status": "drafted"
     }
   ]
