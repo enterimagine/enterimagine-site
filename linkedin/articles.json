@@ -399,6 +399,22 @@
       "url": "https://enterimagine.com/universe/the-metal-that-keeps-its-nerve-at-minus-253/",
       "scheduled_at": "2026-12-05T08:45:00+01:00",
       "typefully_draft_id": 12401555
+    },
+    {
+      "number": 51,
+      "slug": "the-lunch-break-that-refuels-a-big-rig",
+      "title": "The Lunch Break That Refuels a Big Rig",
+      "url": "https://enterimagine.com/universe/the-lunch-break-that-refuels-a-big-rig/",
+      "scheduled_at": "2026-12-05T17:30:00+01:00",
+      "typefully_draft_id": 12425939
+    },
+    {
+      "number": 52,
+      "slug": "the-diamond-that-checks-the-grids-arithmetic",
+      "title": "The Diamond That Checks the Grid's Arithmetic",
+      "url": "https://enterimagine.com/universe/the-diamond-that-checks-the-grids-arithmetic/",
+      "scheduled_at": "2026-12-06T08:45:00+01:00",
+      "typefully_draft_id": 12425940
     }
   ]
 }
