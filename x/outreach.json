@@ -462,7 +462,7 @@
       "url": "https://x.com/NASA_Marshall/status/2128963594268090767",
       "seen": "2026-12-05",
       "draft": "Clever touch, the UV LEDs: during Titan's night, which lasts nearly eight Earth days, they could make organic molecules glow. Can't wait to see millimeter-sized sand grains through a microscope at minus 290 °F!",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@NASAWebb",
@@ -470,7 +470,7 @@
       "url": "https://x.com/NASAWebb/status/2128930649369116806",
       "seen": "2026-12-05",
       "draft": "Don't miss the red bowtie near the bottom: astronomers suspect it's a planetary nebula behind Carina, a Sun-like star's farewell photobombing a nursery of giants. Two very different ways for a star to end in one frame!",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@Space_Station",
@@ -478,6 +478,38 @@
       "url": "https://x.com/Space_Station/status/2128944709578183132",
       "seen": "2026-12-05",
       "draft": "Neat that scientists on Earth can view the Cardinal Muscle 2.0 tissues remotely through the KERMIT microscope before the samples even come home. What's the first change they look for in muscle grown without gravity?",
+      "status": "skipped"
+    },
+    {
+      "account": "@SPACEdotcom",
+      "post": "On Dec. 6, 1998, astronauts on the space shuttle Endeavour officially began the construction of the International Space ",
+      "url": "https://x.com/SPACEdotcom/status/2129581125840544179",
+      "seen": "2026-12-06",
+      "draft": "Fun detail from that flight: cosmonaut Sergei Krikalev helped join Zarya to Unity on STS-88, then moved in two years later with Expedition 1, the first long-duration crew. Few people get to help build their future home in orbit.",
+      "status": "drafted"
+    },
+    {
+      "account": "@AstronomyMag",
+      "post": "Sky Today: December 6 The brightest member of the Perseus cluster of galaxies, Perseus A is an active galaxy with numero",
+      "url": "https://x.com/AstronomyMag/status/2129501126374404600",
+      "seen": "2026-12-06",
+      "draft": "Perseus A hides a deep secret too: in 2003 Chandra found sound waves rippling out from its central black hole, a B-flat about 57 octaves below middle C. That's over a million billion times deeper than human hearing can reach.",
+      "status": "drafted"
+    },
+    {
+      "account": "@physorg_com",
+      "post": "Room-temperature entanglement could sharpen magnetic sensing by linking a single electron spin with a single carbon-13 n",
+      "url": "https://x.com/physorg_com/status/2129410960737636623",
+      "seen": "2026-12-06",
+      "draft": "The coherence jump is striking: from about 148 nanoseconds to 38 microseconds, roughly 250 times longer, all at room temperature. Using the carbon-13 nuclear spin as a memory for the electron-spin sensor is such an elegant idea.",
+      "status": "drafted"
+    },
+    {
+      "account": "@NASAGoddard",
+      "post": "There's something to discover in every color. In this @NASAWebb image of planetary nebula NGC 6702, a golden pixel, Hex ",
+      "url": "https://x.com/NASAGoddard/status/2129608555363704889",
+      "seen": "2026-12-06",
+      "draft": "Love the idea that one golden pixel carries part of a dying star's story. Will Roman's first images follow the same color logic as Webb's, with the longest infrared wavelengths shown as the warmest colors?",
       "status": "drafted"
     }
   ]
