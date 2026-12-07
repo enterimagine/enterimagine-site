@@ -48,11 +48,11 @@
   {
    "date": "2026-11-30",
    "post": 2,
-   "instagram": "pending (2026-12-06 18:45: Instagram refused, \"User access is restricted\" / account restricted)",
+   "instagram": "pending (2026-12-07 13:15: Instagram refused again, \"User access is restricted: The Instagram account is restricted.\")",
    "youtube": "https://youtube.com/shorts/Wuy48_elrbM",
    "x": "not on X",
    "status": "pending",
-   "note": "Freshness OK 2026-12-05 (NASA ESCAPADE blog, nothing after Nov 23). IG/YT deferred: 4 Dec late run put 2 IG + 2 YT out after midnight, so 5 daily posts hit the cap of 7. 2026-12-06: freshness OK; YouTube published 18:45 slot; Instagram still missing. 2026-12-07: freshness OK; Instagram retry planned at 13:15 slot."
+   "note": "Freshness OK 2026-12-05 (NASA ESCAPADE blog, nothing after Nov 23). IG/YT deferred: 4 Dec late run put 2 IG + 2 YT out after midnight, so 5 daily posts hit the cap of 7. 2026-12-06: freshness OK; YouTube published 18:45 slot; Instagram still missing. 2026-12-07: freshness OK; Instagram retry planned at 13:15 slot. 13:15 attempt refused (account restricted)."
   },
   {
    "date": "2026-11-30",
@@ -61,7 +61,7 @@
    "youtube": "skipped",
    "x": "skipped",
    "status": "skipped",
-   "note": "Skipped 2026-12-07: same topic and hook (Earth at perihelion, Jan 3) already published as 2026-12-06 post 3 on X/IG/YT; posting it again would duplicate."
+   "note": "Skipped 2026-12-07: same topic and hook (Earth at perihelion, Jan 3) already used as 2026-12-06 post 3 (published on X and YouTube); posting it again would duplicate."
   },
   {
    "date": "2026-11-30",
