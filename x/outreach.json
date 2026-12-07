@@ -486,7 +486,7 @@
       "url": "https://x.com/SPACEdotcom/status/2129581125840544179",
       "seen": "2026-12-06",
       "draft": "Fun detail from that flight: cosmonaut Sergei Krikalev helped join Zarya to Unity on STS-88, then moved in two years later with Expedition 1, the first long-duration crew. Few people get to help build their future home in orbit.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@AstronomyMag",
@@ -494,7 +494,7 @@
       "url": "https://x.com/AstronomyMag/status/2129501126374404600",
       "seen": "2026-12-06",
       "draft": "Perseus A hides a deep secret too: in 2003 Chandra found sound waves rippling out from its central black hole, a B-flat about 57 octaves below middle C. That's over a million billion times deeper than human hearing can reach.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@physorg_com",
@@ -502,7 +502,7 @@
       "url": "https://x.com/physorg_com/status/2129410960737636623",
       "seen": "2026-12-06",
       "draft": "The coherence jump is striking: from about 148 nanoseconds to 38 microseconds, roughly 250 times longer, all at room temperature. Using the carbon-13 nuclear spin as a memory for the electron-spin sensor is such an elegant idea.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@NASAGoddard",
@@ -510,6 +510,30 @@
       "url": "https://x.com/NASAGoddard/status/2129608555363704889",
       "seen": "2026-12-06",
       "draft": "Love the idea that one golden pixel carries part of a dying star's story. Will Roman's first images follow the same color logic as Webb's, with the longest infrared wavelengths shown as the warmest colors?",
+      "status": "skipped"
+    },
+    {
+      "account": "@esa",
+      "post": "237 days in space. 3677 orbits around Earth. 3 spacewalks. Nearly 414 hours of science. 🚀 @Soph_astro's 2026 is a powerful e",
+      "url": "https://x.com/esa/status/2129913364545454114",
+      "seen": "2026-12-07",
+      "draft": "A new European record for a single spaceflight, more than a month past the previous 201 days. At station speed those 237 days add up to roughly 98 million miles, a bit farther than the trip from Earth to the Sun 🚀",
+      "status": "drafted"
+    },
+    {
+      "account": "@NASA",
+      "post": "You won't want to miss this. 🤩 After a successful launch on Aug. 30, @NASARoman is ready to share its first views of our u",
+      "url": "https://x.com/NASA/status/2129651839171780983",
+      "seen": "2026-12-07",
+      "draft": "Beyond the first pretty pictures, Roman's galactic bulge survey alone is expected to reveal about 100,000 transiting planets by catching their tiny shadows. Which surprise are you hoping for first: a strange new world or a galaxy no one has seen before?",
+      "status": "drafted"
+    },
+    {
+      "account": "@SkyandTelescope",
+      "post": "Tonight is the earliest sunset of the year (40° north). By the time of the solstice on December 21st, the Sun actually set",
+      "url": "https://x.com/SkyandTelescope/status/2129985947848646718",
+      "seen": "2026-12-07",
+      "draft": "The mirror image comes in January: at 40° north the latest sunrise arrives around Jan. 5, because clocks keep average time while the Sun runs a little slow this season. So evenings start brightening first while mornings keep getting darker for two more weeks.",
       "status": "drafted"
     }
   ]
