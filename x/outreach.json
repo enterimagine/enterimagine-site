@@ -518,7 +518,7 @@
       "url": "https://x.com/esa/status/2129913364545454114",
       "seen": "2026-12-07",
       "draft": "A new European record for a single spaceflight, more than a month past the previous 201 days. At station speed those 237 days add up to roughly 98 million miles, a bit farther than the trip from Earth to the Sun 🚀",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@NASA",
@@ -526,7 +526,7 @@
       "url": "https://x.com/NASA/status/2129651839171780983",
       "seen": "2026-12-07",
       "draft": "Beyond the first pretty pictures, Roman's galactic bulge survey alone is expected to reveal about 100,000 transiting planets by catching their tiny shadows. Which surprise are you hoping for first: a strange new world or a galaxy no one has seen before?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@SkyandTelescope",
@@ -534,7 +534,31 @@
       "url": "https://x.com/SkyandTelescope/status/2129985947848646718",
       "seen": "2026-12-07",
       "draft": "The mirror image comes in January: at 40° north the latest sunrise arrives around Jan. 5, because clocks keep average time while the Sun runs a little slow this season. So evenings start brightening first while mornings keep getting darker for two more weeks.",
-      "status": "drafted"
+      "status": "skipped"
+    },
+    {
+      "account": "@NASASpaceflight",
+      "post": "16 years ago today, SpaceX launched the first Dragon spacecraft on NASA's COTS Demo Flight 1. The Dragon C1 launched ato",
+      "url": "https://x.com/NASASpaceflight/status/2130302716169650201",
+      "seen": "2026-12-08",
+      "draft": "Hard to believe it lasted just over three hours: two orbits, then a Pacific splashdown that made SpaceX the first company to bring a spacecraft back from orbit. Until then, only six nations or space agencies had done it.",
+      "status": "posted"
+    },
+    {
+      "account": "@NatGeo",
+      "post": "NASA's Nancy Grace Roman Space Telescope has sent its first incredible images of the cosmos back to Earth, featuring eth",
+      "url": "https://x.com/NatGeo/status/2130090011647258726",
+      "seen": "2026-12-08",
+      "draft": "Wild that Roman's main mirror is the same 2.4 m as Hubble's, yet its 300-megapixel camera sees at least 100 times more sky in one shot. Those wide fields are going to be fun to explore for years.",
+      "status": "posted"
+    },
+    {
+      "account": "@SETIInstitute",
+      "post": "What if we could prospect for resources across the solar system without ever touching the ground? SETI Institute scienti",
+      "url": "https://x.com/SETIInstitute/status/2130090493065224646",
+      "seen": "2026-12-08",
+      "draft": "Fascinating challenge: only about one photon in 10 trillion is Raman-scattered, while earlier tests reached about 120 m. How do you plan to keep the signal sharp from 30 to 50 km while flying past targets at speed?",
+      "status": "posted"
     }
   ]
 }
