@@ -495,6 +495,22 @@
       "url": "https://enterimagine.com/universe/the-fusion-fuel-that-slowly-turns-into-cold/",
       "scheduled_at": "2026-12-11T08:45:00+01:00",
       "typefully_draft_id": 12552249
+    },
+    {
+      "number": 63,
+      "slug": "a-power-bank-with-a-trailer-hitch",
+      "title": "A Power Bank With a Trailer Hitch",
+      "url": "https://enterimagine.com/universe/a-power-bank-with-a-trailer-hitch/",
+      "scheduled_at": "2026-12-11T17:30:00+01:00",
+      "typefully_draft_id": 12581051
+    },
+    {
+      "number": 64,
+      "slug": "heating-a-city-with-five-degree-water",
+      "title": "Heating a City With Five-Degree Water",
+      "url": "https://enterimagine.com/universe/heating-a-city-with-five-degree-water/",
+      "scheduled_at": "2026-12-12T08:45:00+01:00",
+      "typefully_draft_id": 12581053
     }
   ]
 }
