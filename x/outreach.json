@@ -606,7 +606,7 @@
       "url": "https://x.com/esa/status/2130973925555237046",
       "seen": "2026-12-10",
       "draft": "Congratulations to both teams! Mio will loop out as far as 11,640 km above Mercury while MPO stays much closer at 480 to 1,500 km, so the planet gets watched from two very different vantage points at once. 🛰️",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@NASAJPL",
@@ -614,7 +614,7 @@
       "url": "https://x.com/NASAJPL/status/2130754424704516528",
       "seen": "2026-12-10",
       "draft": "A lovely last look at home. Hard to picture that the same spacecraft will skim as low as about 25 km above Europa's ice on its nearly 50 flybys after reaching Jupiter in 2030.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@NASAHubble",
@@ -622,7 +622,7 @@
       "url": "https://x.com/NASAHubble/status/2131043551064564105",
       "seen": "2026-12-10",
       "draft": "Such a good reminder that this nursery isn't only for telescopes: from a dark site, the Orion Nebula is visible to the unaided eye just below Orion's belt. The light you see tonight left those newborn stars about 1,500 years ago.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@Space_Station",
@@ -630,6 +630,38 @@
       "url": "https://x.com/Space_Station/status/2130833626770153550",
       "seen": "2026-12-10",
       "draft": "Those star trails hit differently knowing the station circles Earth about every 90 minutes, so the crew passes through 16 sunrises and 16 sunsets each day. Do the fishing boat lights stand out to the naked eye from up there?",
+      "status": "skipped"
+    },
+    {
+      "account": "@SPACEdotcom",
+      "post": "After unexpectedly going quiet last month, NASA's intrepid Voyager 1 probe has phoned home from interstellar space.",
+      "url": "https://x.com/SPACEdotcom/status/2131413953058324786",
+      "seen": "2026-12-11",
+      "draft": "At one light-day out, every check-in takes patience: a command needs about 24 hours to reach Voyager 1 and another 24 for its answer to come home. Do we know yet what caused the four weeks of silence?",
+      "status": "drafted"
+    },
+    {
+      "account": "@SkyandTelescope",
+      "post": "Observers have a chance to make an unusual observation during the 2026 Geminids — look to the Earthshine-lit Moon and se",
+      "url": "https://x.com/SkyandTelescope/status/2131149470536523884",
+      "seen": "2026-12-11",
+      "draft": "Love this target. The same Phaethon debris that hits our atmosphere at about 22 miles per second also strikes the Moon, where no air stops it. Is a video camera on a small telescope enough to catch a flash?",
+      "status": "drafted"
+    },
+    {
+      "account": "@sciam",
+      "post": "Have you ever heard a sizzling sound from a meteor high overhead? If so, you’ve experienced something that might seem im",
+      "url": "https://x.com/sciam/status/2131354616503648614",
+      "seen": "2026-12-11",
+      "draft": "The leading explanation is wonderfully strange: bright fireballs can give off very low frequency radio waves that arrive at light speed and make nearby pine needles, thin wires or even frizzy hair buzz.",
+      "status": "drafted"
+    },
+    {
+      "account": "@ESA_Webb",
+      "post": "A video voyage to the Carina Nebula 🚀 This misty panorama, captured by the #NIRCam on Webb, features a detail of the C",
+      "url": "https://x.com/ESA_Webb/status/2131328142052860074",
+      "seen": "2026-12-11",
+      "draft": "Gorgeous voyage. Carina spans roughly 260 light-years and is the nearest high-mass star-forming region where we can see the full range of star birth, with one star of Eta Carinae about 5 million times as luminous as the Sun.",
       "status": "drafted"
     }
   ]
