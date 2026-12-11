@@ -138,11 +138,11 @@
   {
    "date": "2026-12-02",
    "post": 2,
-   "instagram": "pending",
-   "youtube": "pending",
-   "x": "not on X",
-   "status": "pending",
-   "note": ""
+   "instagram": "skipped",
+   "youtube": "skipped",
+   "x": "skipped",
+   "status": "skipped",
+   "note": "Skipped 2026-12-11: time-bound; Europa Clipper Earth flyby \"Thursday, Dec. 3\" / \"about to slingshot\" has already happened."
   },
   {
    "date": "2026-12-02",
@@ -151,16 +151,16 @@
    "youtube": "pending",
    "x": "pending",
    "status": "pending",
-   "note": ""
+   "note": "2026-12-11: freshness OK (Dec 24 supermoon confirmed in current coverage; NASA page not reachable for re-check); Reel built; X 10:00, IG+YT 13:15."
   },
   {
    "date": "2026-12-02",
    "post": 4,
-   "instagram": "pending",
-   "youtube": "pending",
-   "x": "not on X",
-   "status": "pending",
-   "note": ""
+   "instagram": "skipped",
+   "youtube": "skipped",
+   "x": "skipped",
+   "status": "skipped",
+   "note": "Skipped 2026-12-11: fact changed; arXiv 2611.27979 abstract now gives oxygen 2.2e-3 solar (~0.22%), contradicting the post's \"under 0.1%\"."
   },
   {
    "date": "2026-12-02",
@@ -169,7 +169,7 @@
    "youtube": "pending",
    "x": "pending",
    "status": "pending",
-   "note": ""
+   "note": "2026-12-11: freshness OK (no newer HyLIFS news); Reel built; X 16:30, IG+YT 18:45."
   }
  ]
 }
