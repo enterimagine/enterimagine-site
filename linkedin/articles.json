@@ -511,6 +511,22 @@
       "url": "https://enterimagine.com/universe/heating-a-city-with-five-degree-water/",
       "scheduled_at": "2026-12-12T08:45:00+01:00",
       "typefully_draft_id": 12581053
+    },
+    {
+      "number": 65,
+      "slug": "the-pig-kidney-that-held-a-place-in-line",
+      "title": "The Pig Kidney That Held a Place in Line",
+      "url": "https://enterimagine.com/universe/the-pig-kidney-that-held-a-place-in-line/",
+      "scheduled_at": "2026-12-12T17:30:00+01:00",
+      "typefully_draft_id": 12608024
+    },
+    {
+      "number": 66,
+      "slug": "who-will-give-hubble-a-lift",
+      "title": "Who Will Give Hubble a Lift?",
+      "url": "https://enterimagine.com/universe/who-will-give-hubble-a-lift/",
+      "scheduled_at": "2026-12-13T08:45:00+01:00",
+      "typefully_draft_id": 12608025
     }
   ]
 }
