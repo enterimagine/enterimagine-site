@@ -638,7 +638,7 @@
       "url": "https://x.com/SPACEdotcom/status/2131413953058324786",
       "seen": "2026-12-11",
       "draft": "At one light-day out, every check-in takes patience: a command needs about 24 hours to reach Voyager 1 and another 24 for its answer to come home. Do we know yet what caused the four weeks of silence?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@SkyandTelescope",
@@ -646,7 +646,7 @@
       "url": "https://x.com/SkyandTelescope/status/2131149470536523884",
       "seen": "2026-12-11",
       "draft": "Love this target. The same Phaethon debris that hits our atmosphere at about 22 miles per second also strikes the Moon, where no air stops it. Is a video camera on a small telescope enough to catch a flash?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@sciam",
@@ -654,7 +654,7 @@
       "url": "https://x.com/sciam/status/2131354616503648614",
       "seen": "2026-12-11",
       "draft": "The leading explanation is wonderfully strange: bright fireballs can give off very low frequency radio waves that arrive at light speed and make nearby pine needles, thin wires or even frizzy hair buzz.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@ESA_Webb",
@@ -662,6 +662,38 @@
       "url": "https://x.com/ESA_Webb/status/2131328142052860074",
       "seen": "2026-12-11",
       "draft": "Gorgeous voyage. Carina spans roughly 260 light-years and is the nearest high-mass star-forming region where we can see the full range of star birth, with one star of Eta Carinae about 5 million times as luminous as the Sun.",
+      "status": "skipped"
+    },
+    {
+      "account": "@NASAJPL",
+      "post": "The Geminids are one of the best meteor showers of the year, and they peak overnight between Dec. 13-14. This year, the ",
+      "url": "https://x.com/NASAJPL/status/2131463335606620352",
+      "seen": "2026-12-12",
+      "draft": "Fun twist: most meteor showers come from comets, but the Geminids trace back to 3200 Phaethon, a rocky asteroid about 3 miles wide. Its grit hits our air at about 21 miles per second, over 75,000 mph.",
+      "status": "drafted"
+    },
+    {
+      "account": "@NASAGoddard",
+      "post": "Sometimes, to see more, you have to see less. @NASARoman put its sunglasses on for the first time. And the future looks ",
+      "url": "https://x.com/NASAGoddard/status/2131464398141100481",
+      "seen": "2026-12-12",
+      "draft": "Blocking 99.9999% of a star's light takes a rock-steady telescope: NASA says Roman holds its aim like a laser kept on a dime from about 150 miles away. Which nearby star are you most excited to point it at?",
+      "status": "drafted"
+    },
+    {
+      "account": "@Nature",
+      "post": "These massive superbubbles in the Milky Way play a part in shaping our galaxy and dictating where stars form",
+      "url": "https://x.com/Nature/status/2131763002156159483",
+      "seen": "2026-12-12",
+      "draft": "Mapping dust through the dimming and reddening of light from over 100 million stars is such a clever trick. Striking too that the Radcliffe Wave may really be several superbubbles lined up in projection rather than one rippling structure.",
+      "status": "drafted"
+    },
+    {
+      "account": "@ScienceMagazine",
+      "post": "In a new #ScienceReview, researchers look at which locations on Mars are potentially habitable and how that has changed ",
+      "url": "https://x.com/ScienceMagazine/status/2131572249236787234",
+      "seen": "2026-12-12",
+      "draft": "What stands out is the tilt: Mars' axis swings by about 10 to 15 degrees versus about 1 for Earth, so its climate kept flipping between wet and dry spells. Could the insides of its ice deposits still melt today?",
       "status": "drafted"
     }
   ]
