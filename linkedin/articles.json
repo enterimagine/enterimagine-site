@@ -527,6 +527,22 @@
       "url": "https://enterimagine.com/universe/who-will-give-hubble-a-lift/",
       "scheduled_at": "2026-12-13T08:45:00+01:00",
       "typefully_draft_id": 12608025
+    },
+    {
+      "number": 67,
+      "slug": "the-drone-that-races-with-one-eye",
+      "title": "The Drone That Races With One Eye",
+      "url": "https://enterimagine.com/universe/the-drone-that-races-with-one-eye/",
+      "scheduled_at": "2026-12-13T17:30:00+01:00",
+      "typefully_draft_id": 12628974
+    },
+    {
+      "number": 68,
+      "slug": "the-lattice-with-no-weakest-link",
+      "title": "The Lattice With No Weakest Link",
+      "url": "https://enterimagine.com/universe/the-lattice-with-no-weakest-link/",
+      "scheduled_at": "2026-12-14T08:45:00+01:00",
+      "typefully_draft_id": 12628975
     }
   ]
 }
