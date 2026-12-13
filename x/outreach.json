@@ -670,7 +670,7 @@
       "url": "https://x.com/NASAJPL/status/2131463335606620352",
       "seen": "2026-12-12",
       "draft": "Fun twist: most meteor showers come from comets, but the Geminids trace back to 3200 Phaethon, a rocky asteroid about 3 miles wide. Its grit hits our air at about 21 miles per second, over 75,000 mph.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@NASAGoddard",
@@ -678,7 +678,7 @@
       "url": "https://x.com/NASAGoddard/status/2131464398141100481",
       "seen": "2026-12-12",
       "draft": "Blocking 99.9999% of a star's light takes a rock-steady telescope: NASA says Roman holds its aim like a laser kept on a dime from about 150 miles away. Which nearby star are you most excited to point it at?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@Nature",
@@ -686,7 +686,7 @@
       "url": "https://x.com/Nature/status/2131763002156159483",
       "seen": "2026-12-12",
       "draft": "Mapping dust through the dimming and reddening of light from over 100 million stars is such a clever trick. Striking too that the Radcliffe Wave may really be several superbubbles lined up in projection rather than one rippling structure.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@ScienceMagazine",
@@ -694,6 +694,30 @@
       "url": "https://x.com/ScienceMagazine/status/2131572249236787234",
       "seen": "2026-12-12",
       "draft": "What stands out is the tilt: Mars' axis swings by about 10 to 15 degrees versus about 1 for Earth, so its climate kept flipping between wet and dry spells. Could the insides of its ice deposits still melt today?",
+      "status": "skipped"
+    },
+    {
+      "account": "@NASA_Marshall",
+      "post": "During Europa Clipper’s Earth flyby on Dec. 3, its E-THEMIS instrument gathered data to produce an infrared image of Ear",
+      "url": "https://x.com/NASA_Marshall/status/2132143508701995369",
+      "seen": "2026-12-13",
+      "draft": "Love that the longer-wavelength view hides the continents because the atmosphere blocks the surface's heat. At Europa, the same camera will hunt for warmer patches of ice that could show where water lies near the surface or has erupted onto it.",
+      "status": "drafted"
+    },
+    {
+      "account": "@AstronomyMag",
+      "post": "Sky Today: December 13 The solar system's largest planet comes to a standstill in Gemini as its bright Galilean moons da",
+      "url": "https://x.com/AstronomyMag/status/2132037850728169867",
+      "seen": "2026-12-13",
+      "draft": "Love the shadow detail: Ganymede can wink out while still far west of Jupiter because it slips into the planet's shadow stretching out behind it. Europa, on its closer orbit, takes nearly three and a half hours to reach that same shadow.",
+      "status": "drafted"
+    },
+    {
+      "account": "@physorg_com",
+      "post": "An integrated quantum memory crossed 90% storage-and-retrieval efficiency, returning 90.2% of the light sent in as weak ",
+      "url": "https://x.com/physorg_com/status/2131955659176284169",
+      "seen": "2026-12-13",
+      "draft": "A big step for quantum repeaters, which need memories that store light efficiently and hold it long enough for distant links to line up. How long could this one keep a pulse before the efficiency started to drop?",
       "status": "drafted"
     }
   ]
