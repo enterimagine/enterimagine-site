@@ -702,7 +702,7 @@
       "url": "https://x.com/NASA_Marshall/status/2132143508701995369",
       "seen": "2026-12-13",
       "draft": "Love that the longer-wavelength view hides the continents because the atmosphere blocks the surface's heat. At Europa, the same camera will hunt for warmer patches of ice that could show where water lies near the surface or has erupted onto it.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@AstronomyMag",
@@ -710,7 +710,7 @@
       "url": "https://x.com/AstronomyMag/status/2132037850728169867",
       "seen": "2026-12-13",
       "draft": "Love the shadow detail: Ganymede can wink out while still far west of Jupiter because it slips into the planet's shadow stretching out behind it. Europa, on its closer orbit, takes nearly three and a half hours to reach that same shadow.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@physorg_com",
@@ -718,6 +718,38 @@
       "url": "https://x.com/physorg_com/status/2131955659176284169",
       "seen": "2026-12-13",
       "draft": "A big step for quantum repeaters, which need memories that store light efficiently and hold it long enough for distant links to line up. How long could this one keep a pulse before the efficiency started to drop?",
+      "status": "skipped"
+    },
+    {
+      "account": "@NASAGoddard",
+      "post": "✨ In @NASARoman’s new images of the universe, some points of light are surrounded by 12 rays. These are diffraction spik",
+      "url": "https://x.com/NASAGoddard/status/2132512069580652948",
+      "seen": "2026-12-14",
+      "draft": "Love that every star in a Roman image carries a tiny fingerprint of the telescope's mirror mount. Do the 12 spikes make it harder to study faint galaxies sitting right next to bright stars?",
+      "status": "drafted"
+    },
+    {
+      "account": "@JAXA_en",
+      "post": "[Press Release] Separation of the Mercury Magnetospheric Orbiter, Mio",
+      "url": "https://x.com/JAXA_en/status/2132414891692859854",
+      "seen": "2026-12-14",
+      "draft": "Congratulations on a clean separation after the long stacked journey to Mercury! Each pair of Mio's wire antennas will span 30 m, longer than a basketball court; how long will the deployment take?",
+      "status": "drafted"
+    },
+    {
+      "account": "@SkyandTelescope",
+      "post": "If you're in western or central North America, get your telescope on Jupiter Tuesday morning between 2:22 and 3:45 a.m. ",
+      "url": "https://x.com/SkyandTelescope/status/2132522940340060259",
+      "seen": "2026-12-14",
+      "draft": "Fun thought: anyone floating in Jupiter's clouds inside those two dark dots would be watching a total solar eclipse, two on one planet at the same time.",
+      "status": "drafted"
+    },
+    {
+      "account": "@SPACEdotcom",
+      "post": "If life ever existed on Venus, it may only have lasted 300 million years, early in the planet's history.",
+      "url": "https://x.com/SPACEdotcom/status/2132523518801953063",
+      "seen": "2026-12-14",
+      "draft": "A loop where climate changes the spin and the spin changes the climate is a fascinating idea: faster rotation broke up the reflective clouds and the oceans boiled away. Could the same test help rank which Venus-like exoplanets deserve a closer look?",
       "status": "drafted"
     }
   ]
