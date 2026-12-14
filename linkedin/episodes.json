@@ -1,3 +1,12 @@
 {
-  "posted": []
+  "posted": [
+    {
+      "episode": "001",
+      "title": "When GPUs Meet Quantum Computing",
+      "youtube_url": "https://youtu.be/xQNSC8A-gUE",
+      "scheduled_at": "2026-12-14T13:00:00+01:00",
+      "typefully_draft_id": 12658331,
+      "note": "Weekly LinkedIn episode series, first post. Facts from enterimagine.com episode page (YouTube watch page was rate-limited). Disclosure included (page mentions IonQ)."
+    }
+  ]
 }
