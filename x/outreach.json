@@ -726,7 +726,7 @@
       "url": "https://x.com/NASAGoddard/status/2132512069580652948",
       "seen": "2026-12-14",
       "draft": "Love that every star in a Roman image carries a tiny fingerprint of the telescope's mirror mount. Do the 12 spikes make it harder to study faint galaxies sitting right next to bright stars?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@JAXA_en",
@@ -734,7 +734,7 @@
       "url": "https://x.com/JAXA_en/status/2132414891692859854",
       "seen": "2026-12-14",
       "draft": "Congratulations on a clean separation after the long stacked journey to Mercury! Each pair of Mio's wire antennas will span 30 m, longer than a basketball court; how long will the deployment take?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@SkyandTelescope",
@@ -742,7 +742,7 @@
       "url": "https://x.com/SkyandTelescope/status/2132522940340060259",
       "seen": "2026-12-14",
       "draft": "Fun thought: anyone floating in Jupiter's clouds inside those two dark dots would be watching a total solar eclipse, two on one planet at the same time.",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@SPACEdotcom",
@@ -750,6 +750,30 @@
       "url": "https://x.com/SPACEdotcom/status/2132523518801953063",
       "seen": "2026-12-14",
       "draft": "A loop where climate changes the spin and the spin changes the climate is a fascinating idea: faster rotation broke up the reflective clouds and the oceans boiled away. Could the same test help rank which Venus-like exoplanets deserve a closer look?",
+      "status": "skipped"
+    },
+    {
+      "account": "@NASAKennedy",
+      "post": "Preparations for NASA’s Boeing Starliner-1 mission are underway as ULA began stacking the Atlas V rocket at Cape Canaver",
+      "url": "https://x.com/NASAKennedy/status/2132575753560547691",
+      "seen": "2026-12-15",
+      "draft": "Nice to see SLC-41 busy again. Flying Starliner-1 uncrewed with cargo first is a smart call: what it learns will shape the redesign needed before crew rotations, planned as early as 2028.",
+      "status": "drafted"
+    },
+    {
+      "account": "@NewsfromScience",
+      "post": "Scientists have recovered ancient DNA embedded in a solid rock—a 60-centimeter-long stalagmite from a cave in northern L",
+      "url": "https://x.com/NewsfromScience/status/2132858228882944140",
+      "seen": "2026-12-15",
+      "draft": "Using the DNA damage itself as the clock is such a neat idea: 61 slices of one dated stalagmite, with the fragments more broken in each older layer. I wonder how much that timer shifts in a colder cave than this one's steady 22°C.",
+      "status": "drafted"
+    },
+    {
+      "account": "@NASAArtemis",
+      "post": "@SpaceX’s Super Heavy Booster arrived at @NASAKennedy over the weekend. Next up: pad prep for the first Starship flight ",
+      "url": "https://x.com/NASAArtemis/status/2132574664538947875",
+      "seen": "2026-12-15",
+      "draft": "What a sight for the Space Coast. Curious: will the first Florida flights also start testing the in-orbit propellant transfer a lunar Starship needs, or does that come later in the Artemis III lead-up?",
       "status": "drafted"
     }
   ]
