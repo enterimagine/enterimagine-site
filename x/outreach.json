@@ -775,6 +775,30 @@
       "seen": "2026-12-15",
       "draft": "What a sight for the Space Coast. Curious: will the first Florida flights also start testing the in-orbit propellant transfer a lunar Starship needs, or does that come later in the Artemis III lead-up?",
       "status": "posted"
+    },
+    {
+      "account": "@NASASpaceflight",
+      "post": "Starship Flight 16 has its regulatory approval! FAA Launch and Reentry License. Launch is NET December 20.",
+      "url": "https://x.com/NASASpaceflight/status/2132907746559164575",
+      "seen": "2026-12-16",
+      "draft": "Huge if it works: catching both the ship and the booster would be the first full recovery of an orbital launch system. Love the detail that three of the Starlink satellites will photograph the ship's heat shield in orbit before it's cleared to return to the tower.",
+      "status": "drafted"
+    },
+    {
+      "account": "@SETIInstitute",
+      "post": "🎙️ One photon in ten trillion! SETI Institute scientist Dr. Pablo Sobron explores the challenges of using lasers to iden",
+      "url": "https://x.com/SETIInstitute/status/2132929514275586180",
+      "seen": "2026-12-16",
+      "draft": "One photon in ten trillion is a brutal budget. Perseverance's SuperCam already reads minerals with a green Raman laser from about 7 m (20 ft) away, so how far could that reach stretch for a probe that never lands?",
+      "status": "drafted"
+    },
+    {
+      "account": "@ESA_Webb",
+      "post": "🛎️ It's quiz time! Remember this technicolour dreamscape from earlier this year? 🎨 It was captured by the #NIRCam on Web",
+      "url": "https://x.com/ESA_Webb/status/2133124999598964800",
+      "seen": "2026-12-16",
+      "draft": "No spoilers on the distance, but one fun detail: the red, clumpy patches on the right are outflows from protostars still forming, while the stars in the golden region on the left are already more mature. Two life stages in one frame ✨",
+      "status": "drafted"
     }
   ]
 }
