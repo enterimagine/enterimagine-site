@@ -543,6 +543,24 @@
       "url": "https://enterimagine.com/universe/the-lattice-with-no-weakest-link/",
       "scheduled_at": "2026-12-14T08:45:00+01:00",
       "typefully_draft_id": 12628975
+    },
+    {
+      "log_number": 70,
+      "number": null,
+      "slug": "the-algorithm-that-paints-light-in-the-brain",
+      "title": "The Algorithm That Paints Light in the Brain",
+      "url": "https://enterimagine.com/universe/",
+      "scheduled_at": "2026-12-17T08:45:00+01:00",
+      "typefully_draft_id": 12742279
+    },
+    {
+      "log_number": 71,
+      "number": null,
+      "slug": "growing-magic-on-a-quantum-chip",
+      "title": "Growing Magic on a Quantum Chip",
+      "url": "https://enterimagine.com/universe/",
+      "scheduled_at": "2026-12-17T17:30:00+01:00",
+      "typefully_draft_id": 12742280
     }
   ]
 }
