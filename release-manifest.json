@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "e13a4c56e10351809bb2611fbc938bae1096e973",
-  "publicPolicySha256": "e180d5832415aa902f9c4e480d4ec4474a8cdc3225df12eccffdf65fe992b87b",
+  "sourceCommit": "9b1107e86747f738f0e0baf6a89525ed36f27ebb",
+  "publicPolicySha256": "8e5f41f6516e4a8373868d5839bf8f2ec2b64a10bb3ee10220e0f7ac569152a7",
   "nodeVersion": "v24.19.0",
-  "payloadId": "14e94859355cf5c25574ff4549b8cbb49456cd7e930a4c50eff5f0357e0ea0df",
+  "payloadId": "00b58689795fa536a9eae593f87db06aadf261a7bc56be39d231bf9dba7affaa",
   "files": [
     {
       "path": "404.html",
@@ -20,6 +20,11 @@
       "path": "assets/articles/batteries-in-waiting.webp",
       "size": 25260,
       "sha256": "e7d94125f6f5caa3f3fa8896319ffa59807064fe693d89523f74414214e906eb"
+    },
+    {
+      "path": "assets/articles/can-a-highway-be-a-charging-cable.webp",
+      "size": 56898,
+      "sha256": "dc397c66e1051291bb2461e5018bbe80db2abf37fb0debe37f7e933af3770cdd"
     },
     {
       "path": "assets/articles/can-a-neural-network-find-the-enzyme-that-eats-your-sneakers.webp",
@@ -42,6 +47,11 @@
       "sha256": "a00064074d2caa9f763aa9b41944398e2d5fc5a447071f75d4890f57d45662a3"
     },
     {
+      "path": "assets/articles/covers/can-a-highway-be-a-charging-cable.webp",
+      "size": 66080,
+      "sha256": "73b1cb7df09ef17bb4a853e1c8aea19f152a6cd419ff25a078b9496460b198a1"
+    },
+    {
       "path": "assets/articles/covers/can-a-neural-network-find-the-enzyme-that-eats-your-sneakers.webp",
       "size": 94602,
       "sha256": "4b01f35b364c62fbd89acf6a0866c52cc6ca8dd451d402084a5c83754efab835"
@@ -50,6 +60,11 @@
       "path": "assets/articles/covers/can-you-cool-a-data-center-in-space.webp",
       "size": 54532,
       "sha256": "394b859c22d16b151e53986bd7fb9634af29ffec534037e9408db26f73c35a22"
+    },
+    {
+      "path": "assets/articles/covers/growing-magic-on-a-quantum-chip.webp",
+      "size": 83870,
+      "sha256": "bb6bf970340d1af2c6fdfa68496b126a3df193c3ec789b2366d47d7fb806dee8"
     },
     {
       "path": "assets/articles/covers/heating-a-city-with-five-degree-water.webp",
@@ -80,6 +95,11 @@
       "path": "assets/articles/covers/running-out-of-cold.webp",
       "size": 56444,
       "sha256": "3ba0a7a7fc0d26ceaf61d913b1118c943c34138035ea211a0d6ee61c5163552c"
+    },
+    {
+      "path": "assets/articles/covers/the-algorithm-that-paints-light-in-the-brain.webp",
+      "size": 25762,
+      "sha256": "31cfdc5f47489f796b73aa9d674f2861bb7fadd937c9309c018aacfc3d1e34b5"
     },
     {
       "path": "assets/articles/covers/the-archive-that-fits-in-a-pill.webp",
@@ -125,6 +145,11 @@
       "path": "assets/articles/covers/the-coastline-that-slid-two-feet.webp",
       "size": 76860,
       "sha256": "e098d6b58a97ada6b63a96a5aa8e6243fdea8b7dc2b4e18fefcd0b401b376fe0"
+    },
+    {
+      "path": "assets/articles/covers/the-desert-battery-made-of-liquid-air.webp",
+      "size": 106522,
+      "sha256": "f03691c4e7d6e97d99e86dd324d7d3a813e2fdd279f225bb44e0b827e0036eaa"
     },
     {
       "path": "assets/articles/covers/the-diamond-that-checks-the-grids-arithmetic.webp",
@@ -372,6 +397,16 @@
       "sha256": "a4a0447ab8bb1b6f82f719fc85525166d37296f62cb1fd0177cab74f06cbd307"
     },
     {
+      "path": "assets/articles/covers/why-barcelona-is-setting-mosquitoes-free.webp",
+      "size": 71718,
+      "sha256": "e168234fb9c243a52a59bf99cbd2a81e6c9dd29126fcd51e2cbaee3f2699cce7"
+    },
+    {
+      "path": "assets/articles/growing-magic-on-a-quantum-chip.webp",
+      "size": 42140,
+      "sha256": "5404673a0c3909af092405db60f2160e25104de35d33b46b7aa9b86f31015e0a"
+    },
+    {
       "path": "assets/articles/heating-a-city-with-five-degree-water.webp",
       "size": 56260,
       "sha256": "f9e03acaf682ec97851735fc51e10c19b5dc29484b546fba97d640ce3348f8c5"
@@ -412,6 +447,11 @@
       "sha256": "c8874c5b9689b62cc461ceba716af7a351f47de7974d721b54cf12ce9f19c5fb"
     },
     {
+      "path": "assets/articles/share/can-a-highway-be-a-charging-cable.jpg",
+      "size": 134751,
+      "sha256": "827f2ac83f35590c90d33a81a4dd83f314273ce064a9a482749816e3e9dfcaae"
+    },
+    {
       "path": "assets/articles/share/can-a-neural-network-find-the-enzyme-that-eats-your-sneakers.jpg",
       "size": 169515,
       "sha256": "52b05005f62d688f13d3c46f9ee6455dfd2bf1a17a9fe3d0a16e7c99f106cb41"
@@ -420,6 +460,11 @@
       "path": "assets/articles/share/can-you-cool-a-data-center-in-space.jpg",
       "size": 111994,
       "sha256": "8dc4acff74457fac9654a4a9a61a4e9a2923c3f4487ebfce7b778361f4e65529"
+    },
+    {
+      "path": "assets/articles/share/growing-magic-on-a-quantum-chip.jpg",
+      "size": 155810,
+      "sha256": "486f5c28ea979500352b5363d66cc55fa068bed5ba5afb64c01e0b63d50f15bf"
     },
     {
       "path": "assets/articles/share/heating-a-city-with-five-degree-water.jpg",
@@ -450,6 +495,11 @@
       "path": "assets/articles/share/running-out-of-cold.jpg",
       "size": 101745,
       "sha256": "ebd162971ea8751af297a412611824fcf6fa3b23634995b08e4a18ab3b78f4b1"
+    },
+    {
+      "path": "assets/articles/share/the-algorithm-that-paints-light-in-the-brain.jpg",
+      "size": 79295,
+      "sha256": "0a86397f96b31ef98366f82bd8e9930f18da1cac9311464c043544ab42215829"
     },
     {
       "path": "assets/articles/share/the-archive-that-fits-in-a-pill.jpg",
@@ -495,6 +545,11 @@
       "path": "assets/articles/share/the-coastline-that-slid-two-feet.jpg",
       "size": 151084,
       "sha256": "43d0af620db6dc4cb533582083447baa61a7a1b71f62bc5d0222812e2cac59bd"
+    },
+    {
+      "path": "assets/articles/share/the-desert-battery-made-of-liquid-air.jpg",
+      "size": 191857,
+      "sha256": "e96840fd48c0b8c52fdc452ee65e3bfd0557593b898cc4df75c05472cf0f4685"
     },
     {
       "path": "assets/articles/share/the-diamond-that-checks-the-grids-arithmetic.jpg",
@@ -742,6 +797,16 @@
       "sha256": "b914a3f431b397afdfb7106ec66a0408a892b7366a88ad82a2f7d8bc7074c13d"
     },
     {
+      "path": "assets/articles/share/why-barcelona-is-setting-mosquitoes-free.jpg",
+      "size": 137345,
+      "sha256": "4b33dab58ff93a490e15ab9aad2243da0fc63c99aeaf2ed84568d3e72b3a5b03"
+    },
+    {
+      "path": "assets/articles/the-algorithm-that-paints-light-in-the-brain.webp",
+      "size": 42272,
+      "sha256": "6c24cef2ab778566f0e6f6fbf6408b269bcf598a6787c21d1c571f0ab6dc9c08"
+    },
+    {
       "path": "assets/articles/the-archive-that-fits-in-a-pill.webp",
       "size": 43262,
       "sha256": "6dd7a9487f499d97e53f67d2cc460ecca238a4d36c8df1cbf1c6034fa035bcd4"
@@ -785,6 +850,11 @@
       "path": "assets/articles/the-coastline-that-slid-two-feet.webp",
       "size": 46608,
       "sha256": "08c2a848785b72230274b718638fba446fdb5199f420a14494543414175c1026"
+    },
+    {
+      "path": "assets/articles/the-desert-battery-made-of-liquid-air.webp",
+      "size": 46132,
+      "sha256": "c8e3235c42c8714f681de625b4d8ecae78308f7ad7412b289d96903adfe5b4df"
     },
     {
       "path": "assets/articles/the-diamond-that-checks-the-grids-arithmetic.webp",
@@ -1032,6 +1102,11 @@
       "sha256": "c77d42e959d2af16ab2c0b6c2c7e9bd93ad377a2b2d5fb6e6692691c56145609"
     },
     {
+      "path": "assets/articles/why-barcelona-is-setting-mosquitoes-free.webp",
+      "size": 61868,
+      "sha256": "a180c65b69c3318b23095c794bb7c18d61d15c12e2a116d4efdfab2e196de445"
+    },
+    {
       "path": "assets/episodes/when-data-centers-heat-our-homes.webp",
       "size": 123200,
       "sha256": "7e83b08aec9cc0f7ebcaf9ebc5110324d4433b619acf7c5ac1168fa8c6673711"
@@ -1223,18 +1298,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 38505,
-      "sha256": "77bb85dad15f574a480160e473ff0f72bb92aaf538901d2e4d1d53803dddf9ca"
+      "size": 40665,
+      "sha256": "d8dbe92a064bf530cc6391db08c50c461051207ee956ecd4ee062377b6c8f214"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 26448,
-      "sha256": "22027f7d9278f38dad9b0775225a2e67a39c8f951adaaddb1f30b0f8562bf9e7"
+      "size": 27882,
+      "sha256": "0e8a1a9d65c4de74bb8cd38ec0f1b7cffb2638b85c49f00ceb16f82a831e2fea"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 34734,
-      "sha256": "6e5fae3ecab1a4a39de32d880e9df0fff7e998a5a4c75674f95085eb519de7db"
+      "size": 36166,
+      "sha256": "4e9dbb4623cd7a6c4f4a046482595e228b2a94fa21c1b0c42873a2d69481cc48"
     },
     {
       "path": "explore/index.html",
@@ -1243,13 +1318,13 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 29408,
-      "sha256": "02e72d66fe84317f44b5984e11c1284be312c75e5d1909682440bee864df5d52"
+      "size": 32307,
+      "sha256": "3160dfa0ac38acb28513abc180e10b686b1860437b6f603b178ffea4d031c5ec"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 27801,
-      "sha256": "f3b82e801822e9401eed0cb0d1f08209a1be35fe6169023521ce059e94cb3c6a"
+      "size": 28527,
+      "sha256": "44081774ad8f66e648d01674f31f427233cc3708d6e59d332b7168eb444574f4"
     },
     {
       "path": "explore/robotics/index.html",
@@ -1258,13 +1333,13 @@
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 24219,
-      "sha256": "fad68e22ddb362a013588fedfa8da203dc68f60ed411943bd1956a4b038b7750"
+      "size": 25644,
+      "sha256": "02cd304aa0a1e812122a808b714daf2211523d5391fe526e96f5585ff41b7797"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 25538,
-      "sha256": "19dd805a2628b8746b0d0270c85fa72ecce40df55548799ff60f8d12323bc070"
+      "size": 26238,
+      "sha256": "11403dff7f91b0f6cedcf6a4e929800040b8291775d41ef16dd270e703d8c1b3"
     },
     {
       "path": "explore/space/index.html",
@@ -1432,6 +1507,11 @@
       "sha256": "8efae89c3423e25f4e722100e92cda10850d7236005f9ae53b4cedba195c3781"
     },
     {
+      "path": "universe/can-a-highway-be-a-charging-cable/index.html",
+      "size": 22899,
+      "sha256": "942b86fc3d83092cdc982ab60faa93722eeb360a4acdeb76b68ae4e96295de85"
+    },
+    {
       "path": "universe/can-a-neural-network-find-the-enzyme-that-eats-your-sneakers/index.html",
       "size": 25611,
       "sha256": "3845ab51bf44880a0b9200151f58da9f6157f0df72c35f9d8ce9d2c7e924fab7"
@@ -1440,6 +1520,11 @@
       "path": "universe/can-you-cool-a-data-center-in-space/index.html",
       "size": 19448,
       "sha256": "2e5276cf29489cbddb23c311aeef50f56bde0a323b765701a09576fc7937377b"
+    },
+    {
+      "path": "universe/growing-magic-on-a-quantum-chip/index.html",
+      "size": 22486,
+      "sha256": "9012cc637f4ca6e1a8d608abfe46ccbec5cc31c75f284b2e62519dd382423332"
     },
     {
       "path": "universe/heating-a-city-with-five-degree-water/index.html",
@@ -1453,8 +1538,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 115738,
-      "sha256": "46a9f3e4519ced63266e2f0bbfbb5d2689b9c74aff5c8fa208e58c68f45daed5"
+      "size": 123280,
+      "sha256": "e310ae56aeb7e9462620366a3836c3c625f9d5944e4b44e10d333efbaff571c8"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -1475,6 +1560,11 @@
       "path": "universe/running-out-of-cold/index.html",
       "size": 25334,
       "sha256": "3a09e3a740dbad87d8495cbf58cad4cec9720ec5a45bb68a6b67a223b6abbc5a"
+    },
+    {
+      "path": "universe/the-algorithm-that-paints-light-in-the-brain/index.html",
+      "size": 21722,
+      "sha256": "07d2f38650f48bdb188e411ed8ed74a8f99081765074c7ba1a2f8cae522f984a"
     },
     {
       "path": "universe/the-archive-that-fits-in-a-pill/index.html",
@@ -1522,6 +1612,11 @@
       "sha256": "79ed48fa65d5a05e0e02e75dc74bddcfed5899544fc58c4891e7a4546c202123"
     },
     {
+      "path": "universe/the-desert-battery-made-of-liquid-air/index.html",
+      "size": 22568,
+      "sha256": "2c86d48cfc894ee32a22eb4c6c89be91d7fbd6f6e06b5ac396cea281d15664f7"
+    },
+    {
       "path": "universe/the-diamond-that-checks-the-grids-arithmetic/index.html",
       "size": 24537,
       "sha256": "3d6b12397e2e25c1e0dc81c311ab280adc6af54584605cc269865c8f4c74a4e7"
@@ -1543,8 +1638,8 @@
     },
     {
       "path": "universe/the-enzyme-that-needed-a-leash/index.html",
-      "size": 27459,
-      "sha256": "fff8cc0a08cd8fc6e3344023856ccb6f33f5124212c5d0e559f934c15f417470"
+      "size": 27437,
+      "sha256": "2047c32c69c31f0d86b66c31ae2ecb0369b695099040391425e9786f59706ca2"
     },
     {
       "path": "universe/the-factory-that-falls-from-the-sky/index.html",
@@ -1578,8 +1673,8 @@
     },
     {
       "path": "universe/the-lattice-with-no-weakest-link/index.html",
-      "size": 23204,
-      "sha256": "e67dbb26806b8ac34b22d6cf9b0e7103faa78d547bd30c2a5499c7b8dcdb8924"
+      "size": 23392,
+      "sha256": "86ccae3a99f604844dfa705e0b62ae727546254c533bfc08895251a98cec24b0"
     },
     {
       "path": "universe/the-lunch-break-that-refuels-a-big-rig/index.html",
@@ -1767,6 +1862,11 @@
       "sha256": "eafdcd3cf20b3d68a104422c0e7e5c30b5fb138159200f5b132ea15ff11b9ce7"
     },
     {
+      "path": "universe/why-barcelona-is-setting-mosquitoes-free/index.html",
+      "size": 24630,
+      "sha256": "b94e3ab0b92dc8e8f8a055184ff199eb08261c4ed8f0b68230d16297f12a0ef9"
+    },
+    {
       "path": "what-if/index.html",
       "size": 9385,
       "sha256": "62b32db9d750ed70062a616b85fce77647c2fba3bc8f7cc6bcbcafbf41d0662a"
@@ -1917,7 +2017,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "e180d5832415aa902f9c4e480d4ec4474a8cdc3225df12eccffdf65fe992b87b"
+      "sha256": "8e5f41f6516e4a8373868d5839bf8f2ec2b64a10bb3ee10220e0f7ac569152a7"
     },
     {
       "path": "tools/recovery-kit.mjs",
