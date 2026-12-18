@@ -561,6 +561,24 @@
       "url": "https://enterimagine.com/universe/",
       "scheduled_at": "2026-12-17T17:30:00+01:00",
       "typefully_draft_id": 12742280
+    },
+    {
+      "log_number": 72,
+      "number": 71,
+      "slug": "the-desert-battery-made-of-liquid-air",
+      "title": "The Desert Battery Made of Liquid Air",
+      "url": "https://enterimagine.com/universe/the-desert-battery-made-of-liquid-air/",
+      "scheduled_at": "2026-12-18T08:45:00+01:00",
+      "typefully_draft_id": 12770509
+    },
+    {
+      "log_number": 73,
+      "number": 72,
+      "slug": "why-barcelona-is-setting-mosquitoes-free",
+      "title": "Why Barcelona Is Setting Mosquitoes Free",
+      "url": "https://enterimagine.com/universe/why-barcelona-is-setting-mosquitoes-free/",
+      "scheduled_at": "2026-12-18T17:30:00+01:00",
+      "typefully_draft_id": 12770510
     }
   ]
 }
