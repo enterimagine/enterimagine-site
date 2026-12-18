@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "9b1107e86747f738f0e0baf6a89525ed36f27ebb",
-  "publicPolicySha256": "8e5f41f6516e4a8373868d5839bf8f2ec2b64a10bb3ee10220e0f7ac569152a7",
+  "sourceCommit": "24cafafc4cd5866d9c01132553266315fbec755c",
+  "publicPolicySha256": "6464274b1e37225c9c2e268469496ce140a171d64a37d43b1fc453d5fab6c6a4",
   "nodeVersion": "v24.19.0",
-  "payloadId": "00b58689795fa536a9eae593f87db06aadf261a7bc56be39d231bf9dba7affaa",
+  "payloadId": "c2f651e04048ed026f0efe968d90cc8d61f440d8e4d61c548c60076b381d3efc",
   "files": [
     {
       "path": "404.html",
@@ -60,6 +60,16 @@
       "path": "assets/articles/covers/can-you-cool-a-data-center-in-space.webp",
       "size": 54532,
       "sha256": "394b859c22d16b151e53986bd7fb9634af29ffec534037e9408db26f73c35a22"
+    },
+    {
+      "path": "assets/articles/covers/five-qubits-one-wire.webp",
+      "size": 62154,
+      "sha256": "faa54e2b81466542dbbd906e0793d10f767fbb60911e08444bfc70e36588e34f"
+    },
+    {
+      "path": "assets/articles/covers/growing-blood-one-teaspoon-at-a-time.webp",
+      "size": 56920,
+      "sha256": "1a532a2f3ea67dbc25a8e9f9e33691592c6a6b85a471e876d79b08e55cc152e8"
     },
     {
       "path": "assets/articles/covers/growing-magic-on-a-quantum-chip.webp",
@@ -125,6 +135,11 @@
       "path": "assets/articles/covers/the-building-that-arrives-flat.webp",
       "size": 112850,
       "sha256": "111d33fccdbac00f0307874ddb604286f75768f86e683e449d3cc2121496345b"
+    },
+    {
+      "path": "assets/articles/covers/the-chatbot-that-took-the-history-first.webp",
+      "size": 56760,
+      "sha256": "1ba67cbafcc4369dae776e1dc0a9fde59fcdfc1f2bbc1bc85d4675bf3adbcb04"
     },
     {
       "path": "assets/articles/covers/the-chip-that-asks-which-hand-life-uses.webp",
@@ -195,6 +210,11 @@
       "path": "assets/articles/covers/the-germs-that-know-where-the-pipes-will-fail.webp",
       "size": 91516,
       "sha256": "278988e7120e36f13ec5a8164f5af92e8e3b44692798e6f45ed8abc0d0ba1dfb"
+    },
+    {
+      "path": "assets/articles/covers/the-invisible-traffic-lights-over-dallas.webp",
+      "size": 98764,
+      "sha256": "49dd2d8c1e26944d39976d919f066484461ccd243dda3623227e44ce859e0811"
     },
     {
       "path": "assets/articles/covers/the-lab-that-never-sleeps.webp",
@@ -295,6 +315,11 @@
       "path": "assets/articles/covers/the-satellite-that-hides-behind-the-moon.webp",
       "size": 74154,
       "sha256": "c4bf51b85e99f57d2b60b0d550142da5a177e167d013f041d7696467fc339f61"
+    },
+    {
+      "path": "assets/articles/covers/the-satellites-that-hum-without-meaning-to.webp",
+      "size": 92044,
+      "sha256": "9e4eb9ee0798d8cf093750598a494a07ca960ec88df9162db10431522694f830"
     },
     {
       "path": "assets/articles/covers/the-server-farm-that-warms-your-living-room.webp",
@@ -402,6 +427,16 @@
       "sha256": "e168234fb9c243a52a59bf99cbd2a81e6c9dd29126fcd51e2cbaee3f2699cce7"
     },
     {
+      "path": "assets/articles/five-qubits-one-wire.webp",
+      "size": 44854,
+      "sha256": "f8226d3c76ae98ef5c651749ea2de30b526547050dc76a57109172b8c04103e8"
+    },
+    {
+      "path": "assets/articles/growing-blood-one-teaspoon-at-a-time.webp",
+      "size": 54314,
+      "sha256": "a13eb02d1ad1d279d2f8e37e29da8914bd23a8f642b4ced49115e53b9b8faf49"
+    },
+    {
       "path": "assets/articles/growing-magic-on-a-quantum-chip.webp",
       "size": 42140,
       "sha256": "5404673a0c3909af092405db60f2160e25104de35d33b46b7aa9b86f31015e0a"
@@ -460,6 +495,16 @@
       "path": "assets/articles/share/can-you-cool-a-data-center-in-space.jpg",
       "size": 111994,
       "sha256": "8dc4acff74457fac9654a4a9a61a4e9a2923c3f4487ebfce7b778361f4e65529"
+    },
+    {
+      "path": "assets/articles/share/five-qubits-one-wire.jpg",
+      "size": 129875,
+      "sha256": "b3bbca8fa8514f395a414876184ddcdea894beb99029ddab40bdd4a4cd227ee9"
+    },
+    {
+      "path": "assets/articles/share/growing-blood-one-teaspoon-at-a-time.jpg",
+      "size": 124080,
+      "sha256": "53bfd0b1dca7b522d54cf63b60961ba27aa006779110d5907384b7d30d6fccdd"
     },
     {
       "path": "assets/articles/share/growing-magic-on-a-quantum-chip.jpg",
@@ -525,6 +570,11 @@
       "path": "assets/articles/share/the-building-that-arrives-flat.jpg",
       "size": 198284,
       "sha256": "0be3d0582704e7e57a0aa72dda1305f6e87628c56bcc4088b3684d7f667921fc"
+    },
+    {
+      "path": "assets/articles/share/the-chatbot-that-took-the-history-first.jpg",
+      "size": 133238,
+      "sha256": "aa3ee9da32a192926add5da2f7e02c97e595fce2f4d2067be3fb3522fe3b00e0"
     },
     {
       "path": "assets/articles/share/the-chip-that-asks-which-hand-life-uses.jpg",
@@ -595,6 +645,11 @@
       "path": "assets/articles/share/the-germs-that-know-where-the-pipes-will-fail.jpg",
       "size": 169857,
       "sha256": "969308e08e0f297f06a5f9e9c6808f6ab3dbf2b61c4b6d009bb2d3fdc1da5720"
+    },
+    {
+      "path": "assets/articles/share/the-invisible-traffic-lights-over-dallas.jpg",
+      "size": 189208,
+      "sha256": "e4a984be2cf1f93eca15078ad29a4aa7ce4b919b77b82a2a75fcf197bf47bcda"
     },
     {
       "path": "assets/articles/share/the-lab-that-never-sleeps.jpg",
@@ -695,6 +750,11 @@
       "path": "assets/articles/share/the-satellite-that-hides-behind-the-moon.jpg",
       "size": 148588,
       "sha256": "ffed07b62245298dec2937cc38e0a193183f73c0cbb3cce70081d5f0db7eed6e"
+    },
+    {
+      "path": "assets/articles/share/the-satellites-that-hum-without-meaning-to.jpg",
+      "size": 172668,
+      "sha256": "f36d6d04e88be12516e0acc19dd61d6e5cbf70f27a2df0ea47d8b9bc8b3c2ea2"
     },
     {
       "path": "assets/articles/share/the-server-farm-that-warms-your-living-room.jpg",
@@ -832,6 +892,11 @@
       "sha256": "7fc5356789c714d5c350c897689eae7f5c366fd789ca02ef4fb00b2ad4c93972"
     },
     {
+      "path": "assets/articles/the-chatbot-that-took-the-history-first.webp",
+      "size": 44638,
+      "sha256": "a24ffd208a9e4764bc72f132a016e4f55c408b522f2c3dd9cd53f5300240a2ab"
+    },
+    {
       "path": "assets/articles/the-chip-that-asks-which-hand-life-uses.webp",
       "size": 43178,
       "sha256": "616e5d1a703f27a4c8ac7853e0ca329bd001a11a752a9707a0fe9cae9e8579af"
@@ -900,6 +965,11 @@
       "path": "assets/articles/the-germs-that-know-where-the-pipes-will-fail.webp",
       "size": 56462,
       "sha256": "5b279a0553a3eb7df591ee0fbbccfcc69bddf336d6653faef7ba74a0a08bf58a"
+    },
+    {
+      "path": "assets/articles/the-invisible-traffic-lights-over-dallas.webp",
+      "size": 74244,
+      "sha256": "bae01628cd32a5ee1818bde307dd71f3deda0238bc69faedb50c9bcec6436c95"
     },
     {
       "path": "assets/articles/the-lab-that-never-sleeps.webp",
@@ -1000,6 +1070,11 @@
       "path": "assets/articles/the-satellite-that-hides-behind-the-moon.webp",
       "size": 30482,
       "sha256": "1c0a82e890dbdda163cb49d5beb1d7778ae05f8570a87bb8a66701cc66804eaf"
+    },
+    {
+      "path": "assets/articles/the-satellites-that-hum-without-meaning-to.webp",
+      "size": 50112,
+      "sha256": "7ba53a103593ec3e4f2f0304f6ad6ae578e52ea6bf5e94a9757a63ec610c5c2f"
     },
     {
       "path": "assets/articles/the-server-farm-that-warms-your-living-room.webp",
@@ -1298,13 +1373,13 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 40665,
-      "sha256": "d8dbe92a064bf530cc6391db08c50c461051207ee956ecd4ee062377b6c8f214"
+      "size": 42948,
+      "sha256": "0748acf051522a6fa2b1ed4318e3f9e4f81350a54948218fc4c883473b72091e"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 27882,
-      "sha256": "0e8a1a9d65c4de74bb8cd38ec0f1b7cffb2638b85c49f00ceb16f82a831e2fea"
+      "size": 29323,
+      "sha256": "239445d9e4c647540f9c3a9d26f08610c802c05f3bca900074ccc73b7d9a1363"
     },
     {
       "path": "explore/energy/index.html",
@@ -1318,33 +1393,33 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 32307,
-      "sha256": "3160dfa0ac38acb28513abc180e10b686b1860437b6f603b178ffea4d031c5ec"
+      "size": 34522,
+      "sha256": "0712810f1f70bc9313f8ec8fff72c237db276237f525963c0c38f3a4258b17c8"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 28527,
-      "sha256": "44081774ad8f66e648d01674f31f427233cc3708d6e59d332b7168eb444574f4"
+      "size": 29258,
+      "sha256": "a159c49a9f6551643ae1d07bc6b4fc90738cbcfb870910bf3ef0431fec8fc98c"
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 26586,
-      "sha256": "5a954b32e716ede232a0bf378b6ccd4b18548b0d9692d955c2f9eca5d8a931e7"
+      "size": 27342,
+      "sha256": "48938fb641c359f67c2782837a1d8eaf027fe6c297b3f37ee01991e0c4b57e8f"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 25644,
-      "sha256": "02cd304aa0a1e812122a808b714daf2211523d5391fe526e96f5585ff41b7797"
+      "size": 26400,
+      "sha256": "e305cb4866d82393d21d199a2802095ef36b2992f77b71da23f8252f25cc483b"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 26238,
-      "sha256": "11403dff7f91b0f6cedcf6a4e929800040b8291775d41ef16dd270e703d8c1b3"
+      "size": 26937,
+      "sha256": "3ae09a1a570fb389a7c68ac4649005adcdfeed38dacc49c64246020fc4c391e1"
     },
     {
       "path": "explore/space/index.html",
-      "size": 26696,
-      "sha256": "3f6da7e3766682af159f17622b5c124f2085807bf7b46f175fa84c563d6f9ab5"
+      "size": 27481,
+      "sha256": "b6c179b1dea1d2ff62b9debeb76bb378036b1d529e63dc9bc00e7285bfa05d0a"
     },
     {
       "path": "index.html",
@@ -1508,8 +1583,8 @@
     },
     {
       "path": "universe/can-a-highway-be-a-charging-cable/index.html",
-      "size": 22899,
-      "sha256": "942b86fc3d83092cdc982ab60faa93722eeb360a4acdeb76b68ae4e96295de85"
+      "size": 23072,
+      "sha256": "c002a7cb4be0647c30b495e6393265474cf1298596bccd02adc954918ba2b662"
     },
     {
       "path": "universe/can-a-neural-network-find-the-enzyme-that-eats-your-sneakers/index.html",
@@ -1520,6 +1595,16 @@
       "path": "universe/can-you-cool-a-data-center-in-space/index.html",
       "size": 19448,
       "sha256": "2e5276cf29489cbddb23c311aeef50f56bde0a323b765701a09576fc7937377b"
+    },
+    {
+      "path": "universe/five-qubits-one-wire/index.html",
+      "size": 23569,
+      "sha256": "08728da28163e2edff2ba03da9b8dc202692f3ff8314721f44ec534d985bf15e"
+    },
+    {
+      "path": "universe/growing-blood-one-teaspoon-at-a-time/index.html",
+      "size": 21768,
+      "sha256": "eeb23943f91dfe018b6384cda2b813837748000e707a6c1f47c648194e915504"
     },
     {
       "path": "universe/growing-magic-on-a-quantum-chip/index.html",
@@ -1538,8 +1623,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 123280,
-      "sha256": "e310ae56aeb7e9462620366a3836c3c625f9d5944e4b44e10d333efbaff571c8"
+      "size": 130583,
+      "sha256": "19101e0ef83f8a437012f7401e1467f1017f07ab026dc89cd29f6787992f7ec0"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -1590,6 +1675,11 @@
       "path": "universe/the-building-that-arrives-flat/index.html",
       "size": 22480,
       "sha256": "e92ff22ba0920c497eeb695ffd3172c2beaa1ac9f3b959c569fba58f2d72845f"
+    },
+    {
+      "path": "universe/the-chatbot-that-took-the-history-first/index.html",
+      "size": 21560,
+      "sha256": "e69c4e492b4b183fd516435db5b2c3c88357a74a64c8bbcd51af5fc0dc0dd961"
     },
     {
       "path": "universe/the-chip-that-asks-which-hand-life-uses/index.html",
@@ -1660,6 +1750,11 @@
       "path": "universe/the-germs-that-know-where-the-pipes-will-fail/index.html",
       "size": 22979,
       "sha256": "578f72223dff635221a52ebb3fa2977b4e709572ebdfaaa93f9e482977f4118e"
+    },
+    {
+      "path": "universe/the-invisible-traffic-lights-over-dallas/index.html",
+      "size": 24607,
+      "sha256": "a24a7e77cd11ba482ada2dafc2a7252548282a7694c1bf1016ee911f7b476578"
     },
     {
       "path": "universe/the-lab-that-never-sleeps/index.html",
@@ -1760,6 +1855,11 @@
       "path": "universe/the-satellite-that-hides-behind-the-moon/index.html",
       "size": 23133,
       "sha256": "a1ed0aad28287c65e795db27e5c46aecca157b14da6c71d38c8831644d6cbe99"
+    },
+    {
+      "path": "universe/the-satellites-that-hum-without-meaning-to/index.html",
+      "size": 24593,
+      "sha256": "1c848ff4490850dfc941c0c9214df52844757461265c03691f4ed761cecd4a2f"
     },
     {
       "path": "universe/the-server-farm-that-warms-your-living-room/index.html",
@@ -2017,7 +2117,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "8e5f41f6516e4a8373868d5839bf8f2ec2b64a10bb3ee10220e0f7ac569152a7"
+      "sha256": "6464274b1e37225c9c2e268469496ce140a171d64a37d43b1fc453d5fab6c6a4"
     },
     {
       "path": "tools/recovery-kit.mjs",
