@@ -830,7 +830,7 @@
       "url": "https://x.com/NASAWebb/status/2133930929382883769",
       "seen": "2026-12-18",
       "draft": "Fun detail from NASA's write-up: Hebe likely orbits the giant galaxy GN-z11 the way ultra-faint dwarfs orbit our Milky Way, with two star clusters that are at least half Population III. Could Webb ever catch one of these 100-solar-mass giants exploding?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@newscientist",
@@ -838,7 +838,7 @@
       "url": "https://x.com/newscientist/status/2133963113397416371",
       "seen": "2026-12-18",
       "draft": "Nicknamed \"Dalmatian\" for the centimeter-sized olivine clasts spotting it, it was one of 10 rocks SLIM studied right at its landing site. Could the SELENE orbiter maps the team used to spot similar mantle material elsewhere guide a future sample return?",
-      "status": "drafted"
+      "status": "skipped"
     },
     {
       "account": "@esaoperations",
@@ -846,6 +846,30 @@
       "url": "https://x.com/esaoperations/status/2133850799381864876",
       "seen": "2026-12-18",
       "draft": "Good to hear the spacecraft is safe heading into the long eclipse season and solar conjunction. Out of curiosity, what kind of indirect observables gave it away: attitude control behavior, thermal readings or something else?",
+      "status": "skipped"
+    },
+    {
+      "account": "@Caltech",
+      "post": "The LIGO–Virgo–KAGRA Collaboration has released results from its most recent observing run, bringing the network's total",
+      "url": "https://x.com/Caltech/status/2134046510610325525",
+      "seen": "2026-12-19",
+      "draft": "Those two misaligned-spin signals are the fun part: tilted spins hint the black holes formed apart, maybe in a crowded star cluster, before being pushed together. Will the six-month IR1 run in 2027 be long enough to catch more of them?",
+      "status": "drafted"
+    },
+    {
+      "account": "@NASASolarSystem",
+      "post": "Another instrument is in place for NASA’s Dragonfly! The Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS) will help",
+      "url": "https://x.com/NASASolarSystem/status/2134028051927155109",
+      "seen": "2026-12-19",
+      "draft": "Love that Titan does the cryocooler's job: at about minus 290°F, the DraGNS germanium detector stays cold by convection alone, saving size, weight and power. How deep could it sense that near-surface water-ice layer?",
+      "status": "drafted"
+    },
+    {
+      "account": "@QuantaMagazine",
+      "post": "Asteroids like these shouldn’t exist: These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "url": "https://x.com/QuantaMagazine/status/2134035982747857245",
+      "seen": "2026-12-19",
+      "draft": "Picture it: a 2.5 km asteroid turning once every 4.18 minutes means its equator races along at about 70 mph, highway speed. If these really are shards of early protoplanets, which one would you send a probe to first?",
       "status": "drafted"
     }
   ]
