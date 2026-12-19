@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "586d6d0710f9b908361741a63cbfc441531f8758",
-  "publicPolicySha256": "03969d98ba1cb76438e2950d65b00419af2978756c3b2172baedb34454d4f74a",
+  "sourceCommit": "5574bdd0a7f364231ba27297be7642924fd182f8",
+  "publicPolicySha256": "cb3f86f96e19f3e4571978c54ac92b26510e6cd0855cbd052c0b72a09530781f",
   "nodeVersion": "v24.19.0",
-  "payloadId": "522ca9b2c2140c15a6280c2b3f93e57d7ba76198c6a6a620a731fba3254c0346",
+  "payloadId": "7b4d838584e0feaf0853eb823f737be0ea39d994f99e84e4a2c804f90ac6f9d4",
   "files": [
     {
       "path": "404.html",
@@ -1257,6 +1257,16 @@
       "sha256": "a180c65b69c3318b23095c794bb7c18d61d15c12e2a116d4efdfab2e196de445"
     },
     {
+      "path": "assets/episodes/the-city-we-build-for-our-children.webp",
+      "size": 89150,
+      "sha256": "3595890e7e49db0bc1655d7c9cbf073db89d98e98e26b3700b571ca3186748ca"
+    },
+    {
+      "path": "assets/episodes/when-cars-feel-the-road.webp",
+      "size": 192842,
+      "sha256": "122e15edf4351cd7274ecafed7f13493b3ec1aa5e5d62b529ef4a5c18ec38416"
+    },
+    {
       "path": "assets/episodes/when-data-centers-heat-our-homes.webp",
       "size": 123200,
       "sha256": "7e83b08aec9cc0f7ebcaf9ebc5110324d4433b619acf7c5ac1168fa8c6673711"
@@ -1280,6 +1290,11 @@
       "path": "assets/episodes/when-parking-goes-underground.webp",
       "size": 86742,
       "sha256": "d38da3a3d5b5bc0790a8e55f0800945de436e7ea1fbd2dacb5d2dd62957cfae8"
+    },
+    {
+      "path": "assets/episodes/when-roads-repair-themselves.webp",
+      "size": 192736,
+      "sha256": "bb4020d0b2134287dba68fabe7022968d8e4dad5674359529fbd6b4fdddd92fc"
     },
     {
       "path": "assets/episodes/when-stations-become-a-network.webp",
@@ -1408,8 +1423,18 @@
     },
     {
       "path": "episodes/index.html",
-      "size": 14284,
-      "sha256": "37e4781562835df55218f2f1d437a265fe560381a1e8ec28c66b9ac8759a0d78"
+      "size": 18333,
+      "sha256": "7002a702cb74a96caa299bf84db8b7cd772f8e7ee1fc6aeaf237d55bc83c2569"
+    },
+    {
+      "path": "episodes/the-city-we-build-for-our-children/index.html",
+      "size": 17022,
+      "sha256": "bc7e20f2020d2982c71cf13b3f94eafec0985045815029ba9705b5ba5127e7ed"
+    },
+    {
+      "path": "episodes/when-cars-feel-the-road/index.html",
+      "size": 17978,
+      "sha256": "cf5ba66f27ee8d36fb52dd5e9a8c6c8dc3398cf07b5f8fb6c913d8211c31a0c2"
     },
     {
       "path": "episodes/when-data-centers-heat-our-homes/index.html",
@@ -1428,13 +1453,18 @@
     },
     {
       "path": "episodes/when-nothing-goes-to-waste/index.html",
-      "size": 18402,
-      "sha256": "68e2894ef32d711569be544757dc52808ec1b6b9e7a28027e3bba5a29c39a446"
+      "size": 18894,
+      "sha256": "ed6e7d03a2da376214d4e623e622042a72c793576716bfafbd36a4ac2f55d56a"
     },
     {
       "path": "episodes/when-parking-goes-underground/index.html",
       "size": 16493,
       "sha256": "5a3af39c8d460bd4b79b503eb529963bad8d304f9c3da7a3c5e0be50806bb90d"
+    },
+    {
+      "path": "episodes/when-roads-repair-themselves/index.html",
+      "size": 17271,
+      "sha256": "e1714ae0b5272aba6448975e6ba85cb42a05a09bccbe6292fc14433436690594"
     },
     {
       "path": "episodes/when-stations-become-a-network/index.html",
@@ -1448,8 +1478,8 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 43708,
-      "sha256": "df967a135a36dc2682ed0caa25f91192853eaf510243034951af831021a0900a"
+      "size": 45442,
+      "sha256": "85e02cc53effac6548e5c8fdc8651f603b2e6536d477fc47ff2c95a255dcd4d0"
     },
     {
       "path": "explore/biotech/index.html",
@@ -1458,8 +1488,8 @@
     },
     {
       "path": "explore/energy/index.html",
-      "size": 37621,
-      "sha256": "4e3c237d8740ba95db8b0d51c2171d7a1ac1846d36027e43ee7ccc6b02741098"
+      "size": 38493,
+      "sha256": "37508f7a8d42483f38780fdc86640516a20d0d3a01992f13b75ea2f5a068297f"
     },
     {
       "path": "explore/index.html",
@@ -1468,8 +1498,8 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 36002,
-      "sha256": "a0e2336f16bdc9fdedf361a67fef663cc8777201d32fb6dcdfd5c82ecdc261c3"
+      "size": 36868,
+      "sha256": "234972e8bd0327ee4a5dc6d563083d65ef944bd360e533c828e5e09eb0654649"
     },
     {
       "path": "explore/quantum-computing/index.html",
@@ -1478,18 +1508,18 @@
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 28077,
-      "sha256": "ab50c62dd982ecf1becd59015209b0363b4b58c3bd085588d98d8be27673469e"
+      "size": 28943,
+      "sha256": "311c2225bed8cf007f0de28c5324219049c0d402a7c9167ebda4ef6567b3457a"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 27856,
-      "sha256": "f2334ab45f24913f3ce2309a0d897e478de3b7c2609185d24d3c26995a0b7ae6"
+      "size": 30456,
+      "sha256": "308690f1017fa9969d55b03dba3cc293e4880871c85c4578d28582b6c441de9a"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 28432,
-      "sha256": "69fcf6af570bed03d17e39ce9668469282985d63fed3403f2542445dbaeeb862"
+      "size": 29336,
+      "sha256": "3c034f8b722c735e313a8b419be19c275742260fc5fb2895d093d0c48010fc03"
     },
     {
       "path": "explore/space/index.html",
@@ -1508,13 +1538,13 @@
     },
     {
       "path": "minds/dali/index.html",
-      "size": 13970,
-      "sha256": "e4fb9ae25ef5ee368a22bac4786aa11be687c673649d5d5ef15df5bdb66fb170"
+      "size": 16570,
+      "sha256": "ef77efa3921479c121c2fb7f2242df56d0e0731b2b586adf58672a02e56bbed1"
     },
     {
       "path": "minds/ethan/index.html",
-      "size": 14521,
-      "sha256": "013cb0c0be6e0024abaa9ba0c47f9fe1ea152653e38878de87de418cc34dc08b"
+      "size": 17121,
+      "sha256": "2424ecb30359240ee427b6d2abcfa61c747ee78f8da4e152b6f4350d2c99129d"
     },
     {
       "path": "minds/index.html",
@@ -1533,8 +1563,8 @@
     },
     {
       "path": "minds/sofia/index.html",
-      "size": 9882,
-      "sha256": "992ab1ddfe2b7947a7674554662b07d5baf6ef0eafb3b75394a972a259675538"
+      "size": 12482,
+      "sha256": "9f3b8aeaf721e20d0d3d688d6d38a9515da2ca8afb410223e6f53b312b29c892"
     },
     {
       "path": "moderate/index.html",
@@ -1563,8 +1593,8 @@
     },
     {
       "path": "src/content.js",
-      "size": 23897,
-      "sha256": "35c7351476a7c860be5d8b533aaba5c89bf6207e5a799cd8472013ae3688f722"
+      "size": 32728,
+      "sha256": "4c7512b6fbe70427ebb346035ab7eb4f122c1dba16d4e2655ffe9534bd9c5fbd"
     },
     {
       "path": "src/idea-main.js",
@@ -1598,8 +1628,8 @@
     },
     {
       "path": "src/routes.js",
-      "size": 801,
-      "sha256": "6c6f8eabd12c6ccb1f7f4241a0f028315e197574c5a5d765e1f7ec98f253ea14"
+      "size": 898,
+      "sha256": "a1da1d8b534cae28d4aa5fa0c594942ef6e90b6cd9edbbdc95c4f10103f0bfe5"
     },
     {
       "path": "src/styles.css",
@@ -1618,8 +1648,8 @@
     },
     {
       "path": "src/universe.js",
-      "size": 10882,
-      "sha256": "2a632df3d35865c09a777904168f57634173194484ef3cb647318296628e8ef0"
+      "size": 12703,
+      "sha256": "b2739a8371df9f0595b8dde31a8f676e94533dc5506553dadc3f1fdd2a9c8874"
     },
     {
       "path": "src/what-if-components.js",
@@ -1703,8 +1733,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 137784,
-      "sha256": "87d2a858e165b75e73acfd1b1c5bb2fde596cc7fafbd96a2859bf7768ce81af7"
+      "size": 139329,
+      "sha256": "fdd868214a39b04e1c224bda52410d35d687a7ce4beb2662ba91be92ea77d8be"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2018,8 +2048,8 @@
     },
     {
       "path": "universe/when-cars-feel-the-road/index.html",
-      "size": 20053,
-      "sha256": "529a82ec58f01de738ed89fd6eb262242395a212632c57ea8bad5b25397cbc98"
+      "size": 21077,
+      "sha256": "1b5853241e262575821a2258223efd6af2dbee1917b7d360165c2c760553e780"
     },
     {
       "path": "universe/when-the-robot-picks-up-the-surgeons-tools/index.html",
@@ -2217,7 +2247,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "03969d98ba1cb76438e2950d65b00419af2978756c3b2172baedb34454d4f74a"
+      "sha256": "cb3f86f96e19f3e4571978c54ac92b26510e6cd0855cbd052c0b72a09530781f"
     },
     {
       "path": "tools/recovery-kit.mjs",

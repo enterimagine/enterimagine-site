@@ -86,6 +86,23 @@ export const episodeCapabilities = {
     capability('established','Robots that take products apart for recycling','Operating for some products; most products are not yet designed to be taken apart.'),
     capability('emerging','Concrete that stores captured carbon dioxide','Available today; how much carbon it stores varies by mix and project.'),
     capability('imagined','One robot loop for deliveries and returns with a recovery hub','An IMAGINE concept, not an existing project; tunnel cost and funding are real challenges.')
+  ],
+  'the-city-we-build-for-our-children': [
+    capability('established','Car-free city centers where children walk to school','Operating in Pontevedra, Spain; car traffic in the center fell by about seventy percent.'),
+    capability('emerging','Data centers that shift work to match the power supply','Used by some operators today; how much they can shift varies.'),
+    capability('emerging','Test cities for connected living','Toyota’s Woven City has just welcomed its first residents.'),
+    capability('imagined','One small city with every loop closed and an AI conductor','An IMAGINE blueprint, not an existing project; privacy, security and a backup for the AI are real challenges.')
+  ],
+  'when-cars-feel-the-road': [
+    capability('established','Suspensions that read the road beneath the car','In production cars today; each carmaker keeps its own data.'),
+    capability('emerging','Robotaxis that report potholes to road departments','Since April 2026 in five US metro areas, through Waze for Cities.'),
+    capability('imagined','One shared live map of the road surface from every car','An IMAGINE scenario, not an existing service; anonymity, consent and repair funding are real challenges.')
+  ],
+  'when-roads-repair-themselves': [
+    capability('established','AI cameras on council vehicles that find potholes','Operating in Moreton Bay, Australia.'),
+    capability('emerging','Robots that find and seal cracks','Small trials in England; rules still limit machines working alone on public roads.'),
+    capability('emerging','Self-healing asphalt','Test stretches and labs; not yet across whole cities.'),
+    capability('imagined','A repair loop that seals every crack before it becomes a pothole','An IMAGINE scenario, not an existing service; money and crews still decide what gets fixed.')
   ]
 };
 

@@ -19,18 +19,18 @@ export const assets = {
 };
 const episodeId = 'when-gpus-meet-quantum-computing';
 export const characters = [
-  { id: 'dali', name: 'Dali', role: 'The Systems Thinker', tagline: 'Connects the systems.', focus: ['Smart Mobility', 'Energy', 'Future Systems'], description: 'Connects technology, infrastructure and human needs to see the bigger picture.', perspective: 'What happens when technologies stop evolving separately and start working as one system?', technologies: ['smart-mobility', 'energy', 'smart-cities'], episodes: ['when-mobility-meets-energy', 'when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste'] },
-  { id: 'sofia', name: 'Sofia', role: 'The Intelligence Architect', tagline: 'Explores intelligence.', focus: ['AI', 'Data', 'Digital Intelligence'], description: 'Explores how intelligence, data and human creativity can work together to expand what is possible.', perspective: 'What happens when AI stops being just a tool and becomes a partner in how we think, create and solve problems?', technologies: ['ai-data', 'robotics', 'innovation'], episodes: [episodeId, 'when-data-centers-heat-our-homes', 'when-nothing-goes-to-waste'] },
+  { id: 'dali', name: 'Dali', role: 'The Systems Thinker', tagline: 'Connects the systems.', focus: ['Smart Mobility', 'Energy', 'Future Systems'], description: 'Connects technology, infrastructure and human needs to see the bigger picture.', perspective: 'What happens when technologies stop evolving separately and start working as one system?', technologies: ['smart-mobility', 'energy', 'smart-cities'], episodes: ['when-mobility-meets-energy', 'when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves'] },
+  { id: 'sofia', name: 'Sofia', role: 'The Intelligence Architect', tagline: 'Explores intelligence.', focus: ['AI', 'Data', 'Digital Intelligence'], description: 'Explores how intelligence, data and human creativity can work together to expand what is possible.', perspective: 'What happens when AI stops being just a tool and becomes a partner in how we think, create and solve problems?', technologies: ['ai-data', 'robotics', 'innovation'], episodes: [episodeId, 'when-data-centers-heat-our-homes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves'] },
   { id: 'leo', name: 'Leo', role: 'The Quantum Explorer', tagline: 'Tests the science.', focus: ['Quantum Computing', 'Advanced Science', 'Future Computing'], description: 'Looks beyond the limits of classical computing to explore entirely new ways of solving the impossible.', perspective: 'What becomes possible when computing is no longer limited by the rules we know today?', technologies: ['quantum-computing', 'space'], episodes: [episodeId] },
   { id: 'maya', name: 'Maya', role: 'The Life Innovator', tagline: 'Considers life and humanity.', focus: ['Biotech', 'Health', 'Human Longevity'], description: 'Explores how science and technology can help us live longer, healthier lives while working with nature rather than against it.', perspective: 'What happens when we learn not only to treat disease, but to understand and redesign the biology of life itself?', technologies: ['biotech'], episodes: ['when-the-city-breathes'] },
-  { id: 'ethan', name: 'Ethan', role: 'The Challenger', tagline: 'Challenges the assumptions.', focus: ['Risk & Ethics', 'Economics & Scalability', 'Technology Adoption', 'Critical Thinking'], description: 'Challenges assumptions and brings a practical perspective to ambitious ideas. He questions assumptions, exposes trade-offs and tests whether an idea can work responsibly in the real world.', perspective: 'But what are we missing?', technologies: ['innovation'], episodes: [episodeId, 'when-mobility-meets-energy', 'when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste'] }
+  { id: 'ethan', name: 'Ethan', role: 'The Challenger', tagline: 'Challenges the assumptions.', focus: ['Risk & Ethics', 'Economics & Scalability', 'Technology Adoption', 'Critical Thinking'], description: 'Challenges assumptions and brings a practical perspective to ambitious ideas. He questions assumptions, exposes trade-offs and tests whether an idea can work responsibly in the real world.', perspective: 'But what are we missing?', technologies: ['innovation'], episodes: [episodeId, 'when-mobility-meets-energy', 'when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves'] }
 ].map(character => ({ ...character, portrait: assets[character.id], path: '/minds/' + character.id + '/' }));
 
 // Broad editorial labels, not predictions of deployment dates.
 const domain = (id, name, shortDescription, characters, relatedTechnologies, maturity, horizon) => ({
   id, name, shortDescription, description: shortDescription, image: assets[id],
   characters, relatedTechnologies, maturity, horizon,
-  episodes: ({ 'ai-data': [episodeId, 'when-data-centers-heat-our-homes'], 'quantum-computing': [episodeId], energy: ['when-mobility-meets-energy', 'when-stations-become-a-network', 'when-data-centers-heat-our-homes', 'when-the-city-breathes'], 'smart-mobility': ['when-mobility-meets-energy', 'when-parking-goes-underground'], 'smart-cities': ['when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste'], biotech: ['when-the-city-breathes'], robotics: ['when-nothing-goes-to-waste'], innovation: ['when-nothing-goes-to-waste'] })[id] || [],
+  episodes: ({ 'ai-data': [episodeId, 'when-data-centers-heat-our-homes', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road'], 'quantum-computing': [episodeId], energy: ['when-mobility-meets-energy', 'when-stations-become-a-network', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'the-city-we-build-for-our-children'], 'smart-mobility': ['when-mobility-meets-energy', 'when-parking-goes-underground', 'when-cars-feel-the-road'], 'smart-cities': ['when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves'], biotech: ['when-the-city-breathes'], robotics: ['when-nothing-goes-to-waste', 'when-roads-repair-themselves'], innovation: ['when-nothing-goes-to-waste', 'when-roads-repair-themselves'] })[id] || [],
   path: '/explore/' + id + '/'
 });
 export const technologies = [
@@ -352,9 +352,168 @@ export const episodes = [{
   },
   "relatedEpisodes": [
     "when-the-city-breathes",
-    "when-parking-goes-underground"
+    "the-city-we-build-for-our-children"
   ],
   "path": "/episodes/when-nothing-goes-to-waste/"
+},
+{
+  "id": "the-city-we-build-for-our-children",
+  "slug": "the-city-we-build-for-our-children",
+  "number": 8,
+  "title": "The City We Build for Our Children",
+  "hook": "What city would you build for your children?",
+  "summary": "Over seven episodes we imagined a city piece by piece. Episode 008 puts it all together: we follow Mia through one day in 2050 in a small city of five thousand people where every loop is closed.",
+  "videoProvider": "youtube",
+  "videoId": "wEknSOCv54Y",
+  "videoUrl": "https://youtu.be/wEknSOCv54Y",
+  "status": "Published on YouTube",
+  "artwork": "/assets/episodes/the-city-we-build-for-our-children.webp",
+  "artworkAlt": "Illustrative view at sunrise from a child’s bedroom window over a green city of planted towers and a car-free park, from IMAGINE Episode 008",
+  "perspectiveLabel": "Editorial perspectives",
+  "characters": [
+    "dali",
+    "sofia"
+  ],
+  "supportingCharacters": [
+    "ethan"
+  ],
+  "technologies": [
+    "smart-cities",
+    "energy",
+    "ai-data"
+  ],
+  "classification": {
+    "maturity": "Car-free centers and test cities exist; the closed-loop city is a blueprint",
+    "horizon": "Today and future possibilities"
+  },
+  "applications": [
+    "Car-free city centers",
+    "Flexible data center power",
+    "Shared heat and water loops",
+    "An AI conductor with people in charge"
+  ],
+  "currentReality": "In Pontevedra, Spain, the center gave its streets back to people: car traffic fell by about seventy percent and most children walk to school, many of them on their own. Test cities such as Toyota’s Woven City in Japan have just welcomed their first residents.",
+  "futurePossibility": "Could one small city join computing, movement, power, heat, water and materials into loops that close, with one AI conductor balancing them hour by hour?",
+  "realismNotes": "No city works like this yet. A city like this needs strong privacy and security, a backup for when the AI fails and residents who decide together how it runs. The city shown here is an IMAGINE blueprint to aim for, not an existing project.",
+  "whatIfQuestion": "What city would you build for your children?",
+  "musicCredit": {
+    "attribution": "“Discovery” by Scott Buckley. Released under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+    "website": "https://www.scottbuckley.com.au/",
+    "trackUrl": "https://www.scottbuckley.com.au/library/discovery/",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Music excerpt edited, ducked beneath narration, and faded."
+  },
+  "relatedEpisodes": [
+    "when-nothing-goes-to-waste",
+    "when-cars-feel-the-road"
+  ],
+  "path": "/episodes/the-city-we-build-for-our-children/"
+},
+{
+  "id": "when-cars-feel-the-road",
+  "slug": "when-cars-feel-the-road",
+  "number": 9,
+  "title": "When Cars Feel the Road",
+  "hook": "What if every car helped fix the road?",
+  "summary": "A car hits a pothole it never saw coming and the repair crew comes weeks later. Episode 009 starts the road network arc: cars that already feel every bump share what they find, building one live map of the road surface for the city.",
+  "videoProvider": "youtube",
+  "videoId": "-DfnZyEwDgs",
+  "videoUrl": "https://youtu.be/-DfnZyEwDgs",
+  "status": "Published on YouTube",
+  "artwork": "/assets/episodes/when-cars-feel-the-road.webp",
+  "artworkAlt": "Illustrative rainy night street where a car splashes through a pothole under old streetlights, from IMAGINE Episode 009",
+  "perspectiveLabel": "Editorial perspectives",
+  "characters": [
+    "dali",
+    "sofia"
+  ],
+  "supportingCharacters": [
+    "ethan"
+  ],
+  "technologies": [
+    "smart-mobility",
+    "smart-cities",
+    "ai-data"
+  ],
+  "classification": {
+    "maturity": "Road-scanning suspensions and pothole reporting exist; the shared road map is a concept",
+    "horizon": "Today and future possibilities"
+  },
+  "applications": [
+    "Road-reading suspensions",
+    "Pothole reporting by robotaxis",
+    "A live road-surface map",
+    "Early crack sealing"
+  ],
+  "currentReality": "Since 2013 some luxury cars have scanned the road ahead with a stereo camera to prepare their suspension. Since April 2026, Waymo robotaxis in five US metro areas flag potholes to road departments through Waze for Cities.",
+  "futurePossibility": "Could every car add to one live map of the road surface, so crews seal a crack weeks before it becomes a hole?",
+  "realismNotes": "The building blocks exist, but nobody has joined them yet. Carmakers each keep their own road data. A road map is also a map of where people drive, so it must stay anonymous and shared only with consent. Finding damage is easier than paying to fix it. The shared road map is an IMAGINE scenario, not an existing service.",
+  "whatIfQuestion": "What if every car helped fix the road?",
+  "musicCredit": {
+    "attribution": "“Discovery” by Scott Buckley. Released under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+    "website": "https://www.scottbuckley.com.au/",
+    "trackUrl": "https://www.scottbuckley.com.au/library/discovery/",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Music excerpt edited, ducked beneath narration, and faded."
+  },
+  "relatedEpisodes": [
+    "the-city-we-build-for-our-children",
+    "when-roads-repair-themselves"
+  ],
+  "path": "/episodes/when-cars-feel-the-road/"
+},
+{
+  "id": "when-roads-repair-themselves",
+  "slug": "when-roads-repair-themselves",
+  "number": 10,
+  "title": "When Roads Repair Themselves",
+  "hook": "What if roads could repair themselves?",
+  "summary": "Every pothole starts as a crack. Episode 010 continues the road network arc: trucks and robots that find and seal cracks, asphalt that heals when heated and a repair loop that fixes the road before the pothole ever forms.",
+  "videoProvider": "youtube",
+  "videoId": "vMWfAR8mA7c",
+  "videoUrl": "https://youtu.be/vMWfAR8mA7c",
+  "status": "Published on YouTube",
+  "artwork": "/assets/episodes/when-roads-repair-themselves.webp",
+  "artworkAlt": "Illustrative quiet street at night where a glowing line runs along a crack in the asphalt as it closes, from IMAGINE Episode 010",
+  "perspectiveLabel": "Editorial perspectives",
+  "characters": [
+    "dali",
+    "sofia"
+  ],
+  "supportingCharacters": [
+    "ethan"
+  ],
+  "technologies": [
+    "smart-cities",
+    "robotics",
+    "innovation"
+  ],
+  "classification": {
+    "maturity": "Crack-sealing robots and self-healing asphalt are in trials; the repair loop is a concept",
+    "horizon": "Today and future possibilities"
+  },
+  "applications": [
+    "AI pothole detection",
+    "Crack-sealing robots",
+    "Self-healing asphalt",
+    "Early, low-cost repair"
+  ],
+  "currentReality": "In Moreton Bay, Australia, cameras on the council’s recycling trucks spot potholes and send them to the repair crews. In England, a robot called ARRES finds cracks with AI and seals them. In the Netherlands, a test road was laid with asphalt containing fine steel fibers that an induction coil can heat to close the cracks.",
+  "futurePossibility": "Could a crack felt by a car tonight be sealed by a small robot the same night, before winter frost turns it into a hole?",
+  "realismNotes": "The robot trials are small and rules still limit machines working alone on public roads. Self-healing asphalt works on test stretches and in labs, not yet across whole cities. Britain alone has a road repair backlog of about £16 billion, so money and crews still decide what gets fixed. The repair loop is an IMAGINE scenario, not an existing service.",
+  "whatIfQuestion": "What if roads could repair themselves?",
+  "musicCredit": {
+    "attribution": "“Discovery” by Scott Buckley. Released under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+    "website": "https://www.scottbuckley.com.au/",
+    "trackUrl": "https://www.scottbuckley.com.au/library/discovery/",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Music excerpt edited, ducked beneath narration, and faded."
+  },
+  "relatedEpisodes": [
+    "when-cars-feel-the-road",
+    "the-city-we-build-for-our-children"
+  ],
+  "path": "/episodes/when-roads-repair-themselves/"
 }];
 export const characterById = Object.fromEntries(characters.map(item => [item.id, item]));
 export const technologyById = Object.fromEntries(technologies.map(item => [item.id, item]));
