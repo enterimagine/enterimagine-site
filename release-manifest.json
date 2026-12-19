@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "24cafafc4cd5866d9c01132553266315fbec755c",
-  "publicPolicySha256": "6464274b1e37225c9c2e268469496ce140a171d64a37d43b1fc453d5fab6c6a4",
+  "sourceCommit": "586d6d0710f9b908361741a63cbfc441531f8758",
+  "publicPolicySha256": "03969d98ba1cb76438e2950d65b00419af2978756c3b2172baedb34454d4f74a",
   "nodeVersion": "v24.19.0",
-  "payloadId": "c2f651e04048ed026f0efe968d90cc8d61f440d8e4d61c548c60076b381d3efc",
+  "payloadId": "522ca9b2c2140c15a6280c2b3f93e57d7ba76198c6a6a620a731fba3254c0346",
   "files": [
     {
       "path": "404.html",
@@ -37,6 +37,11 @@
       "sha256": "4266c8a0a3b9a6a7453079807508172087bd13457d4ed56f18311dbddf842720"
     },
     {
+      "path": "assets/articles/counting-the-crashes-that-never-happened.webp",
+      "size": 40776,
+      "sha256": "a83dfd76f2b07a457bd5d07f93efd8ffbba77d1f607edcc95b7a8a37634f04da"
+    },
+    {
       "path": "assets/articles/covers/a-power-bank-with-a-trailer-hitch.webp",
       "size": 66354,
       "sha256": "6a6145fa6380f305d86d526ecb39ccffc254fab908ab6fcd9854e9d8d69a366c"
@@ -60,6 +65,11 @@
       "path": "assets/articles/covers/can-you-cool-a-data-center-in-space.webp",
       "size": 54532,
       "sha256": "394b859c22d16b151e53986bd7fb9634af29ffec534037e9408db26f73c35a22"
+    },
+    {
+      "path": "assets/articles/covers/counting-the-crashes-that-never-happened.webp",
+      "size": 102240,
+      "sha256": "fd4f661988b339f60057c5d9769ddd26d9facbafab34f787b306fe535a33d134"
     },
     {
       "path": "assets/articles/covers/five-qubits-one-wire.webp",
@@ -107,6 +117,11 @@
       "sha256": "3ba0a7a7fc0d26ceaf61d913b1118c943c34138035ea211a0d6ee61c5163552c"
     },
     {
+      "path": "assets/articles/covers/saving-summer-in-a-gravel-pit.webp",
+      "size": 125942,
+      "sha256": "77a280a0eca796efdb71d8e6fc8ea1c0446487cb9455e7158e4273ace1eacefa"
+    },
+    {
       "path": "assets/articles/covers/the-algorithm-that-paints-light-in-the-brain.webp",
       "size": 25762,
       "sha256": "31cfdc5f47489f796b73aa9d674f2861bb7fadd937c9309c018aacfc3d1e34b5"
@@ -125,6 +140,11 @@
       "path": "assets/articles/covers/the-bacteria-that-never-touch-the-battery.webp",
       "size": 62308,
       "sha256": "d582f92d4f1b8a0599fef98fc9f78837aacf99ac12e467a632ba037ffdcd33ab"
+    },
+    {
+      "path": "assets/articles/covers/the-bacteria-that-scrub-the-rust-off-sand.webp",
+      "size": 87732,
+      "sha256": "fdabafbdfe612eaadfd43ba7fa5b33a402ba48173fdde1b528d48bd3d1c06d4a"
     },
     {
       "path": "assets/articles/covers/the-brain-scanner-that-lets-you-fidget.webp",
@@ -217,6 +237,11 @@
       "sha256": "49dd2d8c1e26944d39976d919f066484461ccd243dda3623227e44ce859e0811"
     },
     {
+      "path": "assets/articles/covers/the-kidney-that-flew-out-of-sight.webp",
+      "size": 51812,
+      "sha256": "27299c2a8a441ed7a2e5a50cf81e373b66531bae3569bb9dd3dea3a7fa919065"
+    },
+    {
       "path": "assets/articles/covers/the-lab-that-never-sleeps.webp",
       "size": 48904,
       "sha256": "b329a852be6ef2862b98a0fa316c70d05ef54201eacb24e143dd1f039cf99651"
@@ -285,6 +310,11 @@
       "path": "assets/articles/covers/the-power-plant-that-drills-sideways.webp",
       "size": 126830,
       "sha256": "2eb1a89e6ffc98e10e638cd6091c37229c2f5d6dff134812aa4e36b24b4580d5"
+    },
+    {
+      "path": "assets/articles/covers/the-quantum-chip-that-remembers-in-sound.webp",
+      "size": 53668,
+      "sha256": "ab3693b13fe8398ab1e1df193dd2898d39c8558ec1671e642216d722ab4c0330"
     },
     {
       "path": "assets/articles/covers/the-quantum-computers-secret-partner.webp",
@@ -472,6 +502,11 @@
       "sha256": "2d2f276d2866e90b6dd4a837e86ed85c6bd287245edc13e8e12550304264f61f"
     },
     {
+      "path": "assets/articles/saving-summer-in-a-gravel-pit.webp",
+      "size": 35130,
+      "sha256": "3fea4fd0fd82764861098a36d4c8cff56981adfc21bcd04ecd6b6b5ae117ea18"
+    },
+    {
       "path": "assets/articles/share/a-power-bank-with-a-trailer-hitch.jpg",
       "size": 143146,
       "sha256": "b4e6168da608927989678bf9bccba68d619f4c8bb108d9ed464786b19d39e0a3"
@@ -495,6 +530,11 @@
       "path": "assets/articles/share/can-you-cool-a-data-center-in-space.jpg",
       "size": 111994,
       "sha256": "8dc4acff74457fac9654a4a9a61a4e9a2923c3f4487ebfce7b778361f4e65529"
+    },
+    {
+      "path": "assets/articles/share/counting-the-crashes-that-never-happened.jpg",
+      "size": 192515,
+      "sha256": "5e43f0fe4031b215608419db24c10fe8cfa3872c4109ed5c21d93ecd0aae89d4"
     },
     {
       "path": "assets/articles/share/five-qubits-one-wire.jpg",
@@ -542,6 +582,11 @@
       "sha256": "ebd162971ea8751af297a412611824fcf6fa3b23634995b08e4a18ab3b78f4b1"
     },
     {
+      "path": "assets/articles/share/saving-summer-in-a-gravel-pit.jpg",
+      "size": 210828,
+      "sha256": "eff7ba0cf265e6cb007e2bdb9b425242f894c5f2c9219e132d64afd2253631ea"
+    },
+    {
       "path": "assets/articles/share/the-algorithm-that-paints-light-in-the-brain.jpg",
       "size": 79295,
       "sha256": "0a86397f96b31ef98366f82bd8e9930f18da1cac9311464c043544ab42215829"
@@ -560,6 +605,11 @@
       "path": "assets/articles/share/the-bacteria-that-never-touch-the-battery.jpg",
       "size": 132960,
       "sha256": "f451c1b0dea2a490bbff67ef44ec80e94f45fb733e9bd8ad75ff63e5560792f6"
+    },
+    {
+      "path": "assets/articles/share/the-bacteria-that-scrub-the-rust-off-sand.jpg",
+      "size": 166799,
+      "sha256": "1b6d3b0d66b41e5acdeb27672c9124e673f00475d4b6d1d80d2eeb36e2b902db"
     },
     {
       "path": "assets/articles/share/the-brain-scanner-that-lets-you-fidget.jpg",
@@ -652,6 +702,11 @@
       "sha256": "e4a984be2cf1f93eca15078ad29a4aa7ce4b919b77b82a2a75fcf197bf47bcda"
     },
     {
+      "path": "assets/articles/share/the-kidney-that-flew-out-of-sight.jpg",
+      "size": 118877,
+      "sha256": "af42468c058781859857d559f2b25ac6c614bf2837e9629b706385d840d5ba25"
+    },
+    {
       "path": "assets/articles/share/the-lab-that-never-sleeps.jpg",
       "size": 110481,
       "sha256": "cc29e2c57aa1f9d6cc96ec8792412a853b685968eb73b5073e93f2099e7408e6"
@@ -720,6 +775,11 @@
       "path": "assets/articles/share/the-power-plant-that-drills-sideways.jpg",
       "size": 212393,
       "sha256": "7cdad1318ec460abf4dfe5ddcd62a77cc4185fbb23583f58d8cd58dd1aade81c"
+    },
+    {
+      "path": "assets/articles/share/the-quantum-chip-that-remembers-in-sound.jpg",
+      "size": 116679,
+      "sha256": "b19f66d12e97ca181296afefeae837267cdbede8355817ea9ac5bf113054eaeb"
     },
     {
       "path": "assets/articles/share/the-quantum-computers-secret-partner.jpg",
@@ -882,6 +942,11 @@
       "sha256": "6efcdc680d3bc58e5d4087a32ca472c9a53cc205842f020e13a50f84e05e141b"
     },
     {
+      "path": "assets/articles/the-bacteria-that-scrub-the-rust-off-sand.webp",
+      "size": 48674,
+      "sha256": "a647e28c6d656154533f6b93688bee4980014f18dfed80a9a0d7821400fb3448"
+    },
+    {
       "path": "assets/articles/the-brain-scanner-that-lets-you-fidget.webp",
       "size": 42700,
       "sha256": "9e98298b390acc51e6c6b9f42325d1520f30f1f5eaffed735b95d3132d434ad2"
@@ -972,6 +1037,11 @@
       "sha256": "bae01628cd32a5ee1818bde307dd71f3deda0238bc69faedb50c9bcec6436c95"
     },
     {
+      "path": "assets/articles/the-kidney-that-flew-out-of-sight.webp",
+      "size": 41664,
+      "sha256": "0db6cf6844ca5ec281881528c9a380319dfd9be50d6c95df99aefe1f06a728ae"
+    },
+    {
       "path": "assets/articles/the-lab-that-never-sleeps.webp",
       "size": 17302,
       "sha256": "b6d30767ace364d2f9f8c2783378aee7c8edd12db5c0276cff671d35888167b2"
@@ -1040,6 +1110,11 @@
       "path": "assets/articles/the-power-plant-that-drills-sideways.webp",
       "size": 44550,
       "sha256": "44eeefc998ce3b4d1e52c6310162b8c3fb9e772bcdbe51a828956056a8984f16"
+    },
+    {
+      "path": "assets/articles/the-quantum-chip-that-remembers-in-sound.webp",
+      "size": 36418,
+      "sha256": "e8b7a888c245efbec3ca84c4d1522c1b7c82f8f244fe0de4e7df68c826071fb3"
     },
     {
       "path": "assets/articles/the-quantum-computers-secret-partner.webp",
@@ -1373,18 +1448,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 42948,
-      "sha256": "0748acf051522a6fa2b1ed4318e3f9e4f81350a54948218fc4c883473b72091e"
+      "size": 43708,
+      "sha256": "df967a135a36dc2682ed0caa25f91192853eaf510243034951af831021a0900a"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 29323,
-      "sha256": "239445d9e4c647540f9c3a9d26f08610c802c05f3bca900074ccc73b7d9a1363"
+      "size": 30817,
+      "sha256": "7f49c0c5bc0e711501d78914a0843f1bb48a537baaaeaec4d46576a1c6db4569"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 36166,
-      "sha256": "4e9dbb4623cd7a6c4f4a046482595e228b2a94fa21c1b0c42873a2d69481cc48"
+      "size": 37621,
+      "sha256": "4e3c237d8740ba95db8b0d51c2171d7a1ac1846d36027e43ee7ccc6b02741098"
     },
     {
       "path": "explore/index.html",
@@ -1393,28 +1468,28 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 34522,
-      "sha256": "0712810f1f70bc9313f8ec8fff72c237db276237f525963c0c38f3a4258b17c8"
+      "size": 36002,
+      "sha256": "a0e2336f16bdc9fdedf361a67fef663cc8777201d32fb6dcdfd5c82ecdc261c3"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 29258,
-      "sha256": "a159c49a9f6551643ae1d07bc6b4fc90738cbcfb870910bf3ef0431fec8fc98c"
+      "size": 29979,
+      "sha256": "32390faaf96c07eda5239a87b0aa306a7a7e33a5a9d966c3845aa04d32b16e79"
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 27342,
-      "sha256": "48938fb641c359f67c2782837a1d8eaf027fe6c297b3f37ee01991e0c4b57e8f"
+      "size": 28077,
+      "sha256": "ab50c62dd982ecf1becd59015209b0363b4b58c3bd085588d98d8be27673469e"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 26400,
-      "sha256": "e305cb4866d82393d21d199a2802095ef36b2992f77b71da23f8252f25cc483b"
+      "size": 27856,
+      "sha256": "f2334ab45f24913f3ce2309a0d897e478de3b7c2609185d24d3c26995a0b7ae6"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 26937,
-      "sha256": "3ae09a1a570fb389a7c68ac4649005adcdfeed38dacc49c64246020fc4c391e1"
+      "size": 28432,
+      "sha256": "69fcf6af570bed03d17e39ce9668469282985d63fed3403f2542445dbaeeb862"
     },
     {
       "path": "explore/space/index.html",
@@ -1597,6 +1672,11 @@
       "sha256": "2e5276cf29489cbddb23c311aeef50f56bde0a323b765701a09576fc7937377b"
     },
     {
+      "path": "universe/counting-the-crashes-that-never-happened/index.html",
+      "size": 22578,
+      "sha256": "0753d2f49bf75742ccf4785e5cb5681dd3475b333baa8165ab79a8b7e22cfa00"
+    },
+    {
       "path": "universe/five-qubits-one-wire/index.html",
       "size": 23569,
       "sha256": "08728da28163e2edff2ba03da9b8dc202692f3ff8314721f44ec534d985bf15e"
@@ -1623,8 +1703,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 130583,
-      "sha256": "19101e0ef83f8a437012f7401e1467f1017f07ab026dc89cd29f6787992f7ec0"
+      "size": 137784,
+      "sha256": "87d2a858e165b75e73acfd1b1c5bb2fde596cc7fafbd96a2859bf7768ce81af7"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -1647,6 +1727,11 @@
       "sha256": "3a09e3a740dbad87d8495cbf58cad4cec9720ec5a45bb68a6b67a223b6abbc5a"
     },
     {
+      "path": "universe/saving-summer-in-a-gravel-pit/index.html",
+      "size": 21927,
+      "sha256": "c4959d250cd8bc27f6d729d80c353fc384072b4ac3bda4f94746110a7d2f776b"
+    },
+    {
       "path": "universe/the-algorithm-that-paints-light-in-the-brain/index.html",
       "size": 21722,
       "sha256": "07d2f38650f48bdb188e411ed8ed74a8f99081765074c7ba1a2f8cae522f984a"
@@ -1667,6 +1752,11 @@
       "sha256": "4eafc7076d077f52b1c632c4bc56c898535d91c253398de8a75fd66dd04662f9"
     },
     {
+      "path": "universe/the-bacteria-that-scrub-the-rust-off-sand/index.html",
+      "size": 23433,
+      "sha256": "98760d6d64d8db582a39c1235332cb5bec87cdca1056739ec7c0b05567c25710"
+    },
+    {
       "path": "universe/the-brain-scanner-that-lets-you-fidget/index.html",
       "size": 22031,
       "sha256": "80d86d54d7c411b156d69ecf4d4423c7ee58c287d1ff1b1ad814332d8d91ac52"
@@ -1678,8 +1768,8 @@
     },
     {
       "path": "universe/the-chatbot-that-took-the-history-first/index.html",
-      "size": 21560,
-      "sha256": "e69c4e492b4b183fd516435db5b2c3c88357a74a64c8bbcd51af5fc0dc0dd961"
+      "size": 21740,
+      "sha256": "e94914fc8f120cde6ff3589ca0481166d145c5c1346aa6b78ec7dcbfed713b77"
     },
     {
       "path": "universe/the-chip-that-asks-which-hand-life-uses/index.html",
@@ -1757,6 +1847,11 @@
       "sha256": "a24a7e77cd11ba482ada2dafc2a7252548282a7694c1bf1016ee911f7b476578"
     },
     {
+      "path": "universe/the-kidney-that-flew-out-of-sight/index.html",
+      "size": 22434,
+      "sha256": "168ebf86971b07c6268864c52b83c605443545201d29217029c8036835e67dec"
+    },
+    {
       "path": "universe/the-lab-that-never-sleeps/index.html",
       "size": 22398,
       "sha256": "c04319e8c7cbd4c1f978d74c87b7e7581a0cdafef6fdc16ae14e4a9f68d5dfee"
@@ -1825,6 +1920,11 @@
       "path": "universe/the-power-plant-that-drills-sideways/index.html",
       "size": 23286,
       "sha256": "c07082be778503f9e8ea8174f2e4d9237ac8e835a56bee7114300a338c0e7ae7"
+    },
+    {
+      "path": "universe/the-quantum-chip-that-remembers-in-sound/index.html",
+      "size": 22571,
+      "sha256": "4a79d34d044ee7604fe9627edadd3436d998769fc290c28c13e2729c59e4d4ce"
     },
     {
       "path": "universe/the-quantum-computers-secret-partner/index.html",
@@ -2117,7 +2217,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "6464274b1e37225c9c2e268469496ce140a171d64a37d43b1fc453d5fab6c6a4"
+      "sha256": "03969d98ba1cb76438e2950d65b00419af2978756c3b2172baedb34454d4f74a"
     },
     {
       "path": "tools/recovery-kit.mjs",
