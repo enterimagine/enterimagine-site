@@ -44,6 +44,7 @@ for (const slug of dirs) {
 // Links that fail only for cloud servers but were opened by hand and work. Listed with the date of that check;
 // they count as warnings, so a red job always means a new problem. Re-check them now and then.
 const verifiedByHand = new Map([
+  ['https://battery-tech.net/battery-markets-news/catl-rolls-out-supercharging-and-battery-swap-network/', '2026-12-20'],
   ['https://www.fhwa.dot.gov/publications/research/safety/08051/', '2026-12-19'],
   ['https://www.fhwa.dot.gov/publications/research/safety/03050/02.cfm', '2026-12-19'],
   ['https://svs.gsfc.nasa.gov/14774/', '2026-11-25'],

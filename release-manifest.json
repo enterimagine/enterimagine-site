@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "5574bdd0a7f364231ba27297be7642924fd182f8",
-  "publicPolicySha256": "cb3f86f96e19f3e4571978c54ac92b26510e6cd0855cbd052c0b72a09530781f",
+  "sourceCommit": "0b2041585aa4650416756a712c3a21f9f0c45a3d",
+  "publicPolicySha256": "16c6a6ca28808a5cfb11cfafa0ded68cad1206a415c22630a20ee426f1b29382",
   "nodeVersion": "v24.19.0",
-  "payloadId": "7b4d838584e0feaf0853eb823f737be0ea39d994f99e84e4a2c804f90ac6f9d4",
+  "payloadId": "cace2cba1a21b5bf1ea0c19d5c649b1f4f35717e2d05574cbab7658a6ec56f81",
   "files": [
     {
       "path": "404.html",
@@ -37,6 +37,11 @@
       "sha256": "4266c8a0a3b9a6a7453079807508172087bd13457d4ed56f18311dbddf842720"
     },
     {
+      "path": "assets/articles/can-your-gps-tell-how-risky-you-drive.webp",
+      "size": 63736,
+      "sha256": "0ba999843359502f98ce774b2b6fd62b5a49dbe90c40de8fa0270aefb0455634"
+    },
+    {
       "path": "assets/articles/counting-the-crashes-that-never-happened.webp",
       "size": 40776,
       "sha256": "a83dfd76f2b07a457bd5d07f93efd8ffbba77d1f607edcc95b7a8a37634f04da"
@@ -65,6 +70,11 @@
       "path": "assets/articles/covers/can-you-cool-a-data-center-in-space.webp",
       "size": 54532,
       "sha256": "394b859c22d16b151e53986bd7fb9634af29ffec534037e9408db26f73c35a22"
+    },
+    {
+      "path": "assets/articles/covers/can-your-gps-tell-how-risky-you-drive.webp",
+      "size": 56062,
+      "sha256": "0f1414688c9e74d8b74f2795aa220b626bf19f933354adeb9e4bc395359f72c7"
     },
     {
       "path": "assets/articles/covers/counting-the-crashes-that-never-happened.webp",
@@ -257,6 +267,11 @@
       "sha256": "db5f6d1365e2914e677e5adac30d66d40d1400d51f9fc804569fad664cd3fe1e"
     },
     {
+      "path": "assets/articles/covers/the-lightning-inside-a-raindrop.webp",
+      "size": 63342,
+      "sha256": "8689fb0c5078b720f95c34c0ead7d2a55e244b043dc9737051c21a3409988fb4"
+    },
+    {
       "path": "assets/articles/covers/the-lunch-break-that-refuels-a-big-rig.webp",
       "size": 109210,
       "sha256": "633706216a55dbf7e40f164bb4785c1b0f5fe22d444b6db964d7d3a29d865791"
@@ -292,6 +307,11 @@
       "sha256": "3608d7e74cdafa096617f85c77f7ffd98ebb0299305b7b843eed28de2b577bbc"
     },
     {
+      "path": "assets/articles/covers/the-one-dollar-fuel-door-for-satellites.webp",
+      "size": 84754,
+      "sha256": "e1c83d3ddd0bb01af2c0f0aaa0b1037c18dfd9cc1ab2e92cad55765b1b6f0221"
+    },
+    {
       "path": "assets/articles/covers/the-pear-that-heat-couldnt-find.webp",
       "size": 63650,
       "sha256": "0cd528b2d8b9b0ffb7b1b7b15b03ebaa7c9aaf268ea35b89043774c056061ed7"
@@ -320,6 +340,11 @@
       "path": "assets/articles/covers/the-quantum-computers-secret-partner.webp",
       "size": 48642,
       "sha256": "3e66c757e25ebd5f4f4b60b95f51a7ad9a8957e8852fabab551120a1e74814a2"
+    },
+    {
+      "path": "assets/articles/covers/the-quantum-simulator-that-learned-to-say-give-or-take.webp",
+      "size": 73874,
+      "sha256": "9db016c3b564e27fd414a346ec3cbdaa532c4c33c62dc9d9c0924b387db77738"
     },
     {
       "path": "assets/articles/covers/the-reaction-that-chose-a-hand.webp",
@@ -457,6 +482,11 @@
       "sha256": "e168234fb9c243a52a59bf99cbd2a81e6c9dd29126fcd51e2cbaee3f2699cce7"
     },
     {
+      "path": "assets/articles/covers/why-the-robot-gave-up-its-little-finger.webp",
+      "size": 55082,
+      "sha256": "14dbd2dec338020bb994e1501fca71c819b5d2ba0637f86c64aa0bf7963bc886"
+    },
+    {
       "path": "assets/articles/five-qubits-one-wire.webp",
       "size": 44854,
       "sha256": "f8226d3c76ae98ef5c651749ea2de30b526547050dc76a57109172b8c04103e8"
@@ -530,6 +560,11 @@
       "path": "assets/articles/share/can-you-cool-a-data-center-in-space.jpg",
       "size": 111994,
       "sha256": "8dc4acff74457fac9654a4a9a61a4e9a2923c3f4487ebfce7b778361f4e65529"
+    },
+    {
+      "path": "assets/articles/share/can-your-gps-tell-how-risky-you-drive.jpg",
+      "size": 124032,
+      "sha256": "d1373e47100c8b66af2142111d975e9f0d9ba7844764e4dc456553c4a0bdac5c"
     },
     {
       "path": "assets/articles/share/counting-the-crashes-that-never-happened.jpg",
@@ -722,6 +757,11 @@
       "sha256": "6dc0323abd8860a378b404671a5ca513b33cd5c3b1eae09698bb67f92f1d2fa8"
     },
     {
+      "path": "assets/articles/share/the-lightning-inside-a-raindrop.jpg",
+      "size": 127432,
+      "sha256": "ec6b13c9f64d39be673fab4ddd5e381af490c65cc190488fa4f3927c2af8c121"
+    },
+    {
       "path": "assets/articles/share/the-lunch-break-that-refuels-a-big-rig.jpg",
       "size": 195694,
       "sha256": "85230ee78399b45761956fb0247fc9cd551f597b14c1b1c8e5ec13143f0d7167"
@@ -757,6 +797,11 @@
       "sha256": "73cf466ba2d2b412eec7f8584ea6a1d81f3bfd27bb917e255288f9c385378a8c"
     },
     {
+      "path": "assets/articles/share/the-one-dollar-fuel-door-for-satellites.jpg",
+      "size": 163205,
+      "sha256": "40b0374dfa4cedcc4c76cf05530e7e37eaf761b18c113e964205272814680f98"
+    },
+    {
       "path": "assets/articles/share/the-pear-that-heat-couldnt-find.jpg",
       "size": 132381,
       "sha256": "0c6c306abe60a7af045b587c9028d7a0b217910a6b4161664b01f63f1575b361"
@@ -785,6 +830,11 @@
       "path": "assets/articles/share/the-quantum-computers-secret-partner.jpg",
       "size": 105460,
       "sha256": "257adbf98c7d9514db3386b12b7c4d34bd508c0784604e77298cf4f928932672"
+    },
+    {
+      "path": "assets/articles/share/the-quantum-simulator-that-learned-to-say-give-or-take.jpg",
+      "size": 143880,
+      "sha256": "3a7e62f676470d16ad63ac6171811b839e33f918238d06c24d3eecfe43c42391"
     },
     {
       "path": "assets/articles/share/the-reaction-that-chose-a-hand.jpg",
@@ -922,6 +972,11 @@
       "sha256": "4b33dab58ff93a490e15ab9aad2243da0fc63c99aeaf2ed84568d3e72b3a5b03"
     },
     {
+      "path": "assets/articles/share/why-the-robot-gave-up-its-little-finger.jpg",
+      "size": 119741,
+      "sha256": "0a1cd3b463185b32270d2312c5ae59b6ca4cfebb0a9fcc52036b027971ba6111"
+    },
+    {
       "path": "assets/articles/the-algorithm-that-paints-light-in-the-brain.webp",
       "size": 42272,
       "sha256": "6c24cef2ab778566f0e6f6fbf6408b269bcf598a6787c21d1c571f0ab6dc9c08"
@@ -1057,6 +1112,11 @@
       "sha256": "c17a0a17f843a4a1b91b0681187314d3d001a93294a7ab7daf35d5fd3f1dbc80"
     },
     {
+      "path": "assets/articles/the-lightning-inside-a-raindrop.webp",
+      "size": 40378,
+      "sha256": "a3044e8cd56567011c383aaaaddd81e6d5eb49d38f1813944b67b3463df11599"
+    },
+    {
       "path": "assets/articles/the-lunch-break-that-refuels-a-big-rig.webp",
       "size": 46890,
       "sha256": "c0d5f5eed6f78e11d8dfe464062a6688b3a5e427cda2753930885a496358e1dc"
@@ -1092,6 +1152,11 @@
       "sha256": "4c83f8ab80c7e90fad612886ef4cbfed2798a2b23f4adf31034bb4192761353d"
     },
     {
+      "path": "assets/articles/the-one-dollar-fuel-door-for-satellites.webp",
+      "size": 59814,
+      "sha256": "24c442bc586dbc36e9c73fac3cf82540c48c4ce0f591ffa3de2464e48d40725c"
+    },
+    {
       "path": "assets/articles/the-pear-that-heat-couldnt-find.webp",
       "size": 61870,
       "sha256": "1abdf153e437fa14adc0ce72fc9e2e8361f9e3db935b004ba32e306d3fa21daf"
@@ -1120,6 +1185,11 @@
       "path": "assets/articles/the-quantum-computers-secret-partner.webp",
       "size": 25404,
       "sha256": "1c843fe5ced00299738a23867054e44bfaacfdbbb67883c330dc9966dc6de8f1"
+    },
+    {
+      "path": "assets/articles/the-quantum-simulator-that-learned-to-say-give-or-take.webp",
+      "size": 51252,
+      "sha256": "0fda166b138b25163df3f910bd8869128e8914c04106fe7c5aad8891e6f0c07d"
     },
     {
       "path": "assets/articles/the-reaction-that-chose-a-hand.webp",
@@ -1255,6 +1325,11 @@
       "path": "assets/articles/why-barcelona-is-setting-mosquitoes-free.webp",
       "size": 61868,
       "sha256": "a180c65b69c3318b23095c794bb7c18d61d15c12e2a116d4efdfab2e196de445"
+    },
+    {
+      "path": "assets/articles/why-the-robot-gave-up-its-little-finger.webp",
+      "size": 51938,
+      "sha256": "103663cbe2fb99b5baabdd930eceb3b37183f368a8436cb45d5afab16b652e96"
     },
     {
       "path": "assets/episodes/the-city-we-build-for-our-children.webp",
@@ -1478,8 +1553,8 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 45442,
-      "sha256": "85e02cc53effac6548e5c8fdc8651f603b2e6536d477fc47ff2c95a255dcd4d0"
+      "size": 47706,
+      "sha256": "0d0ee6cc0a0841867b8d34d7cfed27a17d375bbbd877524fb6ab302d8cb080ea"
     },
     {
       "path": "explore/biotech/index.html",
@@ -1488,8 +1563,8 @@
     },
     {
       "path": "explore/energy/index.html",
-      "size": 38493,
-      "sha256": "37508f7a8d42483f38780fdc86640516a20d0d3a01992f13b75ea2f5a068297f"
+      "size": 39222,
+      "sha256": "3f0e5f77a9067c7c310aeaf5178c762d46b683ec917c0258eb9b6d3bde2928f0"
     },
     {
       "path": "explore/index.html",
@@ -1498,33 +1573,33 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 36868,
-      "sha256": "234972e8bd0327ee4a5dc6d563083d65ef944bd360e533c828e5e09eb0654649"
+      "size": 38388,
+      "sha256": "e5d3580542f81c6cdd3f2a84e7be4647d51f62d732a5f4286821c0ceddd51202"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 29979,
-      "sha256": "32390faaf96c07eda5239a87b0aa306a7a7e33a5a9d966c3845aa04d32b16e79"
+      "size": 30752,
+      "sha256": "831f5dd90c52c3144a1bf9f377eeb09dc32e91d8c3e45fff2b4acf44003ec678"
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 28943,
-      "sha256": "311c2225bed8cf007f0de28c5324219049c0d402a7c9167ebda4ef6567b3457a"
+      "size": 30416,
+      "sha256": "e0041828adb9e6d84d413e4b868b25f7ff2774212763e20cc05f8b078249a24f"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 30456,
-      "sha256": "308690f1017fa9969d55b03dba3cc293e4880871c85c4578d28582b6c441de9a"
+      "size": 31979,
+      "sha256": "6995eb7401a5c5775a68386d4c80fdbfb2520559ed4b2d27e6f534d4de721273"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 29336,
-      "sha256": "3c034f8b722c735e313a8b419be19c275742260fc5fb2895d093d0c48010fc03"
+      "size": 30859,
+      "sha256": "0ba703ace8713477d9da6beb51d0b619d07fc47da6c721e427cd1ff022a30cfa"
     },
     {
       "path": "explore/space/index.html",
-      "size": 27481,
-      "sha256": "b6c179b1dea1d2ff62b9debeb76bb378036b1d529e63dc9bc00e7285bfa05d0a"
+      "size": 28210,
+      "sha256": "bdb904d49bc6f4ef61b15cd8662d897769574b8ca7394a3ffa4be2c0331382c7"
     },
     {
       "path": "index.html",
@@ -1702,6 +1777,11 @@
       "sha256": "2e5276cf29489cbddb23c311aeef50f56bde0a323b765701a09576fc7937377b"
     },
     {
+      "path": "universe/can-your-gps-tell-how-risky-you-drive/index.html",
+      "size": 22436,
+      "sha256": "30e395fc2520a995c7e2b36dc1c76841282a74a32c6e48b8aa5b3e21eb2c17b5"
+    },
+    {
       "path": "universe/counting-the-crashes-that-never-happened/index.html",
       "size": 22578,
       "sha256": "0753d2f49bf75742ccf4785e5cb5681dd3475b333baa8165ab79a8b7e22cfa00"
@@ -1733,8 +1813,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 139329,
-      "sha256": "fdd868214a39b04e1c224bda52410d35d687a7ce4beb2662ba91be92ea77d8be"
+      "size": 147129,
+      "sha256": "5195276968685ad3e8dc590681b7b3a8c3d4134837cd2f7acd2836c04ce298bf"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -1783,8 +1863,8 @@
     },
     {
       "path": "universe/the-bacteria-that-scrub-the-rust-off-sand/index.html",
-      "size": 23433,
-      "sha256": "98760d6d64d8db582a39c1235332cb5bec87cdca1056739ec7c0b05567c25710"
+      "size": 23611,
+      "sha256": "8aabba89c42ea31dd54bb1e399ba14e3f0e36990821e8aef878556c5a5a5a00b"
     },
     {
       "path": "universe/the-brain-scanner-that-lets-you-fidget/index.html",
@@ -1897,6 +1977,11 @@
       "sha256": "86ccae3a99f604844dfa705e0b62ae727546254c533bfc08895251a98cec24b0"
     },
     {
+      "path": "universe/the-lightning-inside-a-raindrop/index.html",
+      "size": 21333,
+      "sha256": "655670b80e118ca01929de6044e8c4ef697ebb7e1015aaf1104e2f3c59edfde0"
+    },
+    {
       "path": "universe/the-lunch-break-that-refuels-a-big-rig/index.html",
       "size": 23299,
       "sha256": "59a6a0458e5885e9319c38395f3ecb29d5eafdbd7999640e1f895f70ccf63315"
@@ -1932,6 +2017,11 @@
       "sha256": "0f9e403a490f2c6e8da16f3965775df56aeeb853091ec0939d581a7e2ad8ecb9"
     },
     {
+      "path": "universe/the-one-dollar-fuel-door-for-satellites/index.html",
+      "size": 23245,
+      "sha256": "c924771e48fa4f923402b388ff4ee0a27d2da144f490adfe7a81f6ed4e9bc42b"
+    },
+    {
       "path": "universe/the-pear-that-heat-couldnt-find/index.html",
       "size": 22203,
       "sha256": "dd0fdb157856b1e9ab10811814bb4609bf8c735cfb8b9b118c9239276730eeaa"
@@ -1960,6 +2050,11 @@
       "path": "universe/the-quantum-computers-secret-partner/index.html",
       "size": 22750,
       "sha256": "e2d9a5c55ddf0bd258176c7c9d34a67ff9c96c57b0fdace0f9138e8b7c0c571d"
+    },
+    {
+      "path": "universe/the-quantum-simulator-that-learned-to-say-give-or-take/index.html",
+      "size": 20886,
+      "sha256": "ecc59121b927df2d1fd57b0a5a386c1a1483442c72f513e37b2a226bb7657c9a"
     },
     {
       "path": "universe/the-reaction-that-chose-a-hand/index.html",
@@ -2095,6 +2190,11 @@
       "path": "universe/why-barcelona-is-setting-mosquitoes-free/index.html",
       "size": 24630,
       "sha256": "b94e3ab0b92dc8e8f8a055184ff199eb08261c4ed8f0b68230d16297f12a0ef9"
+    },
+    {
+      "path": "universe/why-the-robot-gave-up-its-little-finger/index.html",
+      "size": 22101,
+      "sha256": "f38f4d655e6b052d0120f22a67fc431e041ec95b290fd47c8c01d39beddec813"
     },
     {
       "path": "what-if/index.html",
@@ -2247,7 +2347,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "cb3f86f96e19f3e4571978c54ac92b26510e6cd0855cbd052c0b72a09530781f"
+      "sha256": "16c6a6ca28808a5cfb11cfafa0ded68cad1206a415c22630a20ee426f1b29382"
     },
     {
       "path": "tools/recovery-kit.mjs",
