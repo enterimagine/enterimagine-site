@@ -7,6 +7,14 @@
       "scheduled_at": "2026-12-14T13:00:00+01:00",
       "typefully_draft_id": 12658331,
       "note": "Weekly LinkedIn episode series, first post. Facts from enterimagine.com episode page (YouTube watch page was rate-limited). Disclosure included (page mentions IonQ)."
+    },
+    {
+      "episode": "002",
+      "title": "When Mobility Meets Energy",
+      "youtube_url": "https://youtu.be/P87-QVoEYeo",
+      "scheduled_at": "2026-12-21T13:00:00+01:00",
+      "typefully_draft_id": 12852141,
+      "note": "Weekly LinkedIn episode series. Facts from enterimagine.com episode page (YouTube description could not be read; page has no figures). Disclosure included as a precaution: the episode page does not mention NIO or IonQ, but the companion article mentions NIO."
     }
   ]
 }
