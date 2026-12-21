@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "993ee545337efefd4af9ee3fa13573ed18f5bd40",
-  "publicPolicySha256": "16c6a6ca28808a5cfb11cfafa0ded68cad1206a415c22630a20ee426f1b29382",
+  "sourceCommit": "dcf2c0674e986ed28b36f00b9bdf3f6fc21b8bb3",
+  "publicPolicySha256": "8de4201c2a6ce9f89ebe2687e2a5dea2d09d2262b1fa6d92abe3cc1038183086",
   "nodeVersion": "v24.19.0",
-  "payloadId": "cace2cba1a21b5bf1ea0c19d5c649b1f4f35717e2d05574cbab7658a6ec56f81",
+  "payloadId": "3c83cc7a02aa2d79db94fab9b1d716daa6a53f932cd0d8678f322324271a8d97",
   "files": [
     {
       "path": "404.html",
@@ -102,6 +102,11 @@
       "sha256": "b184a4782c78337897877ba8ed8e0f7f0f1db2b7e705414b9d84709e91a85c00"
     },
     {
+      "path": "assets/articles/covers/hotter-than-boiling-100-meters-down.webp",
+      "size": 111256,
+      "sha256": "bc6caa4db113df87f685db30d2cd8226ce2fdccd050c723bbb95e150364660fb"
+    },
+    {
       "path": "assets/articles/covers/how-cold-does-a-quantum-computer-need-to-be.webp",
       "size": 115292,
       "sha256": "240fcfff2b26e7feea8f9c48c01cb573abf5561822859c5c05d5cff4c6df7306"
@@ -165,6 +170,11 @@
       "path": "assets/articles/covers/the-building-that-arrives-flat.webp",
       "size": 112850,
       "sha256": "111d33fccdbac00f0307874ddb604286f75768f86e683e449d3cc2121496345b"
+    },
+    {
+      "path": "assets/articles/covers/the-bus-that-was-stopped-by-a-bike-path.webp",
+      "size": 85796,
+      "sha256": "c2f91a205890e09c108979c8b7b9616197a030cef4652cf427ced225abe46e58"
     },
     {
       "path": "assets/articles/covers/the-chatbot-that-took-the-history-first.webp",
@@ -307,6 +317,11 @@
       "sha256": "3608d7e74cdafa096617f85c77f7ffd98ebb0299305b7b843eed28de2b577bbc"
     },
     {
+      "path": "assets/articles/covers/the-oil-hiding-in-yesterdays-espresso.webp",
+      "size": 54936,
+      "sha256": "149519733795720793efb3c26987a53a82a3bb260e1a6fcf627a0e6bc6c41a30"
+    },
+    {
       "path": "assets/articles/covers/the-one-dollar-fuel-door-for-satellites.webp",
       "size": 84754,
       "sha256": "e1c83d3ddd0bb01af2c0f0aaa0b1037c18dfd9cc1ab2e92cad55765b1b6f0221"
@@ -360,6 +375,11 @@
       "path": "assets/articles/covers/the-robot-in-the-next-aisle.webp",
       "size": 47146,
       "sha256": "e56cf6dff7fae611bbb032c3e92a6c7551cd51c32bf3b0c75c2f0fff9fdea6ca"
+    },
+    {
+      "path": "assets/articles/covers/the-robot-that-reads-steel-through-paint.webp",
+      "size": 76616,
+      "sha256": "af7c1d52728c85c675d7cd3985b671465d2d8e361952c381161ce917afeb5972"
     },
     {
       "path": "assets/articles/covers/the-robots-that-walk-on-what-they-build.webp",
@@ -425,6 +445,11 @@
       "path": "assets/articles/covers/what-the-plane-left-behind.webp",
       "size": 57344,
       "sha256": "4d90417d532a60d0691432c9545cc10a1ae81b6adb9f6707cffc0b8a57aebc09"
+    },
+    {
+      "path": "assets/articles/covers/what-the-river-mud-knows-about-old-tights.webp",
+      "size": 50488,
+      "sha256": "44d9d44eac1802c54ba072fc5480b5da53681bd87dc9ff39cc73688f44314636"
     },
     {
       "path": "assets/articles/covers/what-the-sewer-knew-first.webp",
@@ -505,6 +530,11 @@
       "path": "assets/articles/heating-a-city-with-five-degree-water.webp",
       "size": 56260,
       "sha256": "f9e03acaf682ec97851735fc51e10c19b5dc29484b546fba97d640ce3348f8c5"
+    },
+    {
+      "path": "assets/articles/hotter-than-boiling-100-meters-down.webp",
+      "size": 50326,
+      "sha256": "78e7d73c00dcb2aa950486c12f338c218ec437ece80e563c542c8c7dee81d9c8"
     },
     {
       "path": "assets/articles/how-cold-does-a-quantum-computer-need-to-be.webp",
@@ -592,6 +622,11 @@
       "sha256": "37ec82dc5747e6736b27a966838b65c5b20e18a4406407322c204137f0d88cac"
     },
     {
+      "path": "assets/articles/share/hotter-than-boiling-100-meters-down.jpg",
+      "size": 188441,
+      "sha256": "98e5576b9afad1ebbc1f03b3884490bba0f6aacc20db6ada993b1db7bc88357e"
+    },
+    {
       "path": "assets/articles/share/how-cold-does-a-quantum-computer-need-to-be.jpg",
       "size": 201556,
       "sha256": "e9833c99da27d8621a1cebc7baf1d2f3cf7ac47bf2e568cdb32bfe9b2554335a"
@@ -655,6 +690,11 @@
       "path": "assets/articles/share/the-building-that-arrives-flat.jpg",
       "size": 198284,
       "sha256": "0be3d0582704e7e57a0aa72dda1305f6e87628c56bcc4088b3684d7f667921fc"
+    },
+    {
+      "path": "assets/articles/share/the-bus-that-was-stopped-by-a-bike-path.jpg",
+      "size": 166003,
+      "sha256": "9321a5f7b80f5ec4a94588c5d5939e6c864512d023c056444fa8d9768097c423"
     },
     {
       "path": "assets/articles/share/the-chatbot-that-took-the-history-first.jpg",
@@ -797,6 +837,11 @@
       "sha256": "73cf466ba2d2b412eec7f8584ea6a1d81f3bfd27bb917e255288f9c385378a8c"
     },
     {
+      "path": "assets/articles/share/the-oil-hiding-in-yesterdays-espresso.jpg",
+      "size": 116248,
+      "sha256": "4c805856d13baf3b33845b6428a7b75e1807e4f31088e17c0b586e1f8431834a"
+    },
+    {
       "path": "assets/articles/share/the-one-dollar-fuel-door-for-satellites.jpg",
       "size": 163205,
       "sha256": "40b0374dfa4cedcc4c76cf05530e7e37eaf761b18c113e964205272814680f98"
@@ -850,6 +895,11 @@
       "path": "assets/articles/share/the-robot-in-the-next-aisle.jpg",
       "size": 115366,
       "sha256": "40af5710683abb1d2b55e87186f80ea7533284f618ec64d668bd21e3915a9655"
+    },
+    {
+      "path": "assets/articles/share/the-robot-that-reads-steel-through-paint.jpg",
+      "size": 158260,
+      "sha256": "27825dbe3cfe819416925c20d6a5ca936a55724c3d8647b7e991aca286ba43de"
     },
     {
       "path": "assets/articles/share/the-robots-that-walk-on-what-they-build.jpg",
@@ -915,6 +965,11 @@
       "path": "assets/articles/share/what-the-plane-left-behind.jpg",
       "size": 127558,
       "sha256": "5d7d1a23f0182293fb3f2de237ec20b6171cfade67046b6a32d565ab03750f37"
+    },
+    {
+      "path": "assets/articles/share/what-the-river-mud-knows-about-old-tights.jpg",
+      "size": 111728,
+      "sha256": "825df21126366a72a0391822bf666a2ade6094531512dea3cc978fad8e4db79f"
     },
     {
       "path": "assets/articles/share/what-the-sewer-knew-first.jpg",
@@ -1010,6 +1065,11 @@
       "path": "assets/articles/the-building-that-arrives-flat.webp",
       "size": 35814,
       "sha256": "7fc5356789c714d5c350c897689eae7f5c366fd789ca02ef4fb00b2ad4c93972"
+    },
+    {
+      "path": "assets/articles/the-bus-that-was-stopped-by-a-bike-path.webp",
+      "size": 38428,
+      "sha256": "bbed03d695ca61faafe2fa1154f01b2044c86e67353eb552ed939677d4694abc"
     },
     {
       "path": "assets/articles/the-chatbot-that-took-the-history-first.webp",
@@ -1152,6 +1212,11 @@
       "sha256": "4c83f8ab80c7e90fad612886ef4cbfed2798a2b23f4adf31034bb4192761353d"
     },
     {
+      "path": "assets/articles/the-oil-hiding-in-yesterdays-espresso.webp",
+      "size": 56652,
+      "sha256": "069e7fcaa460f666f8670130bbf2ce8f6605b157d6424b7f2aa063349266b968"
+    },
+    {
       "path": "assets/articles/the-one-dollar-fuel-door-for-satellites.webp",
       "size": 59814,
       "sha256": "24c442bc586dbc36e9c73fac3cf82540c48c4ce0f591ffa3de2464e48d40725c"
@@ -1205,6 +1270,11 @@
       "path": "assets/articles/the-robot-in-the-next-aisle.webp",
       "size": 31218,
       "sha256": "a98b34bbe9942a7fe52b59760e9b99993e075999da410675fb656c50de2fdd23"
+    },
+    {
+      "path": "assets/articles/the-robot-that-reads-steel-through-paint.webp",
+      "size": 46496,
+      "sha256": "4054593acaab871f56948d71aa08ce750c002c0b20edfd7fa236100bc697808c"
     },
     {
       "path": "assets/articles/the-robots-that-walk-on-what-they-build.webp",
@@ -1270,6 +1340,11 @@
       "path": "assets/articles/what-the-plane-left-behind.webp",
       "size": 45532,
       "sha256": "e4a6e3735b184d66b2b0673e4706077766e34d33da157edf31091489da0402dc"
+    },
+    {
+      "path": "assets/articles/what-the-river-mud-knows-about-old-tights.webp",
+      "size": 41112,
+      "sha256": "58b16bacd8d76789b229693c161647344c1b6a9043e44c2e2537ea5f3708af69"
     },
     {
       "path": "assets/articles/what-the-sewer-knew-first.webp",
@@ -1553,18 +1628,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 47706,
-      "sha256": "0d0ee6cc0a0841867b8d34d7cfed27a17d375bbbd877524fb6ab302d8cb080ea"
+      "size": 49202,
+      "sha256": "7a81ed8c026b71ef4c24b38e2d03204eeb6dc74598da208b1320687718ca3e31"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 30817,
-      "sha256": "7f49c0c5bc0e711501d78914a0843f1bb48a537baaaeaec4d46576a1c6db4569"
+      "size": 31594,
+      "sha256": "e4c0b7d6590f91cbdbbb8040a2495c2e311b1fc3a92168c45fa3712d11b511a1"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 39222,
-      "sha256": "3f0e5f77a9067c7c310aeaf5178c762d46b683ec917c0258eb9b6d3bde2928f0"
+      "size": 40717,
+      "sha256": "5cafe0f489e6db9a289c48a5998cc359f9b1bbd90b7e52960ea82588bf6bc09c"
     },
     {
       "path": "explore/index.html",
@@ -1573,8 +1648,8 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 38388,
-      "sha256": "e5d3580542f81c6cdd3f2a84e7be4647d51f62d732a5f4286821c0ceddd51202"
+      "size": 40660,
+      "sha256": "900c3a9dc51db82936b816b9bec6f647f949a6045ae633fa8829d73cc9b2f4e3"
     },
     {
       "path": "explore/quantum-computing/index.html",
@@ -1583,18 +1658,18 @@
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 30416,
-      "sha256": "e0041828adb9e6d84d413e4b868b25f7ff2774212763e20cc05f8b078249a24f"
+      "size": 31881,
+      "sha256": "5dea966cfa2cb1bb42ca190cb1f24b769eeb291b5c9e3a94baaedb61cc854c53"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 31979,
-      "sha256": "6995eb7401a5c5775a68386d4c80fdbfb2520559ed4b2d27e6f534d4de721273"
+      "size": 34220,
+      "sha256": "f031ddaec839b466aaec05add91563fcc0d7706212c959a5d8d0a7a9aebada49"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 30859,
-      "sha256": "0ba703ace8713477d9da6beb51d0b619d07fc47da6c721e427cd1ff022a30cfa"
+      "size": 32324,
+      "sha256": "1e81447f3e45de065b7731a7af8058eb72e719f4a577ff020ce820320e633301"
     },
     {
       "path": "explore/space/index.html",
@@ -1807,14 +1882,19 @@
       "sha256": "d1d8a09259b006bfb498a9359c26d862e65fb10916f78737ff4dd39c342b0af1"
     },
     {
+      "path": "universe/hotter-than-boiling-100-meters-down/index.html",
+      "size": 22012,
+      "sha256": "c5e3d74ba62636da94c447ef5290eb75daee8e0a4680a2d0b1dc33a6fd409c28"
+    },
+    {
       "path": "universe/how-cold-does-a-quantum-computer-need-to-be/index.html",
       "size": 22688,
       "sha256": "4c9e2c6cf37002050491e26292e712b5a3a5493f02c73f4f73012aede3930a3d"
     },
     {
       "path": "universe/index.html",
-      "size": 147129,
-      "sha256": "5195276968685ad3e8dc590681b7b3a8c3d4134837cd2f7acd2836c04ce298bf"
+      "size": 154950,
+      "sha256": "53712e8ae69265d8843c1c36e1ae409892f2140567372a4f3022ebb0a401b5b7"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -1875,6 +1955,11 @@
       "path": "universe/the-building-that-arrives-flat/index.html",
       "size": 22480,
       "sha256": "e92ff22ba0920c497eeb695ffd3172c2beaa1ac9f3b959c569fba58f2d72845f"
+    },
+    {
+      "path": "universe/the-bus-that-was-stopped-by-a-bike-path/index.html",
+      "size": 24092,
+      "sha256": "be263c1d3437616c021234862a6119918e711c2ffd28f909cf4eca9afa8bd91d"
     },
     {
       "path": "universe/the-chatbot-that-took-the-history-first/index.html",
@@ -2017,6 +2102,11 @@
       "sha256": "0f9e403a490f2c6e8da16f3965775df56aeeb853091ec0939d581a7e2ad8ecb9"
     },
     {
+      "path": "universe/the-oil-hiding-in-yesterdays-espresso/index.html",
+      "size": 21800,
+      "sha256": "3ccec07558c132824f7f63ef495e5ae2513bea49aacd7359b89bc31a4d1a5d80"
+    },
+    {
       "path": "universe/the-one-dollar-fuel-door-for-satellites/index.html",
       "size": 23245,
       "sha256": "c924771e48fa4f923402b388ff4ee0a27d2da144f490adfe7a81f6ed4e9bc42b"
@@ -2053,8 +2143,8 @@
     },
     {
       "path": "universe/the-quantum-simulator-that-learned-to-say-give-or-take/index.html",
-      "size": 20886,
-      "sha256": "ecc59121b927df2d1fd57b0a5a386c1a1483442c72f513e37b2a226bb7657c9a"
+      "size": 21065,
+      "sha256": "75559469ce7873056ad3ec0c2895c16f8741aec3a1b1b6ad267988fcc2c66742"
     },
     {
       "path": "universe/the-reaction-that-chose-a-hand/index.html",
@@ -2070,6 +2160,11 @@
       "path": "universe/the-robot-in-the-next-aisle/index.html",
       "size": 19718,
       "sha256": "e47beb46262982494a8877269254a20063320f04ce1b7bf0e0ef11487451c817"
+    },
+    {
+      "path": "universe/the-robot-that-reads-steel-through-paint/index.html",
+      "size": 22883,
+      "sha256": "71861d6c4a12b46f0eaf4d9bc8be993f41f1dad77fd3a1c3e12e2c7d2423a49d"
     },
     {
       "path": "universe/the-robots-that-walk-on-what-they-build/index.html",
@@ -2135,6 +2230,11 @@
       "path": "universe/what-the-plane-left-behind/index.html",
       "size": 25334,
       "sha256": "18f4be2c812ba47031d8ccc9f528da8b6475af5cf17614f4b4992b1162b6b176"
+    },
+    {
+      "path": "universe/what-the-river-mud-knows-about-old-tights/index.html",
+      "size": 21258,
+      "sha256": "67124baabaec943d092e9d6b8f4ef81bc809db4ff7d3e61b8caf7d74dff7d83c"
     },
     {
       "path": "universe/what-the-sewer-knew-first/index.html",
@@ -2347,7 +2447,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "16c6a6ca28808a5cfb11cfafa0ded68cad1206a415c22630a20ee426f1b29382"
+      "sha256": "8de4201c2a6ce9f89ebe2687e2a5dea2d09d2262b1fa6d92abe3cc1038183086"
     },
     {
       "path": "tools/recovery-kit.mjs",
