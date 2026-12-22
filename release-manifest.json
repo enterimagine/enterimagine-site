@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "dcf2c0674e986ed28b36f00b9bdf3f6fc21b8bb3",
-  "publicPolicySha256": "8de4201c2a6ce9f89ebe2687e2a5dea2d09d2262b1fa6d92abe3cc1038183086",
+  "sourceCommit": "9d8a7690457016731b8c0bde142f3176e74b6927",
+  "publicPolicySha256": "93505d55e92b45f2c1d10b334c66dc1f1671377cee637eb0e90b5f6a98f7cb49",
   "nodeVersion": "v24.19.0",
-  "payloadId": "3c83cc7a02aa2d79db94fab9b1d716daa6a53f932cd0d8678f322324271a8d97",
+  "payloadId": "ba358ba986aea9c808d61b12ad6e0d6a2cc5ac7beb38ff652f4828de506eb70d",
   "files": [
     {
       "path": "404.html",
@@ -252,6 +252,11 @@
       "sha256": "278988e7120e36f13ec5a8164f5af92e8e3b44692798e6f45ed8abc0d0ba1dfb"
     },
     {
+      "path": "assets/articles/covers/the-gripper-that-forgives-a-clumsy-grab.webp",
+      "size": 54454,
+      "sha256": "7a0f513e59765e0d087ed2a14c17c97c2812f433b24faeb89b0cfb2e847c56f0"
+    },
+    {
       "path": "assets/articles/covers/the-invisible-traffic-lights-over-dallas.webp",
       "size": 98764,
       "sha256": "49dd2d8c1e26944d39976d919f066484461ccd243dda3623227e44ce859e0811"
@@ -347,6 +352,11 @@
       "sha256": "2eb1a89e6ffc98e10e638cd6091c37229c2f5d6dff134812aa4e36b24b4580d5"
     },
     {
+      "path": "assets/articles/covers/the-protein-that-bound-the-wrong-thing.webp",
+      "size": 54700,
+      "sha256": "53fbb99d0032b2c9212b039e73dc5c265ea41f66d511a11f1ee179731880a864"
+    },
+    {
       "path": "assets/articles/covers/the-quantum-chip-that-remembers-in-sound.webp",
       "size": 53668,
       "sha256": "ab3693b13fe8398ab1e1df193dd2898d39c8558ec1671e642216d722ab4c0330"
@@ -407,6 +417,11 @@
       "sha256": "f1946d9273411c4157aa66bb66cff9db4c1e2f9575f1ea727bc40e30b7067459"
     },
     {
+      "path": "assets/articles/covers/the-space-blanket-that-learned-to-carry-weight.webp",
+      "size": 144054,
+      "sha256": "7925410c82ec37f4a5cfb5d745baca3fe687bc3700630cacce2d22d0cb7c3a0c"
+    },
+    {
       "path": "assets/articles/covers/the-spacesuit-swatches-that-waited-on-mars.webp",
       "size": 48482,
       "sha256": "c4a49ed6e1015e7d0762f4f54b1a76fa7831f04ad0f9c3b9ce02a7359a11f94b"
@@ -430,6 +445,11 @@
       "path": "assets/articles/covers/the-whisper-behind-the-milky-way.webp",
       "size": 113978,
       "sha256": "ab228dd0e3607810eea1b2f85a36e9f0df036a6b1c18eda22ac2c0578b9712ae"
+    },
+    {
+      "path": "assets/articles/covers/twenty-kilowatts-through-354-hours-of-dark.webp",
+      "size": 87796,
+      "sha256": "474576e2debf7025de4af5858ac1fbb77c8b7493c4703594bdf9aadf0c30383f"
     },
     {
       "path": "assets/articles/covers/two-drills-one-volcano.webp",
@@ -490,6 +510,11 @@
       "path": "assets/articles/covers/who-grades-the-machines-homework.webp",
       "size": 48406,
       "sha256": "07d8d291d25fbe23e3a740c6c939e02643ff5e84c362858af67bff3ac544938d"
+    },
+    {
+      "path": "assets/articles/covers/who-referees-the-quantum-grid.webp",
+      "size": 70554,
+      "sha256": "929768970a8f5817767c18669d03d697a23166c0d9b43b2004839f6a24d76801"
     },
     {
       "path": "assets/articles/covers/who-sets-out-the-triangles-when-no-one-is-driving.webp",
@@ -772,6 +797,11 @@
       "sha256": "969308e08e0f297f06a5f9e9c6808f6ab3dbf2b61c4b6d009bb2d3fdc1da5720"
     },
     {
+      "path": "assets/articles/share/the-gripper-that-forgives-a-clumsy-grab.jpg",
+      "size": 120813,
+      "sha256": "1cfe9c7927fd39ada3dac083079f35776f0255c843f6eda1faf04fb0923638c7"
+    },
+    {
       "path": "assets/articles/share/the-invisible-traffic-lights-over-dallas.jpg",
       "size": 189208,
       "sha256": "e4a984be2cf1f93eca15078ad29a4aa7ce4b919b77b82a2a75fcf197bf47bcda"
@@ -867,6 +897,11 @@
       "sha256": "7cdad1318ec460abf4dfe5ddcd62a77cc4185fbb23583f58d8cd58dd1aade81c"
     },
     {
+      "path": "assets/articles/share/the-protein-that-bound-the-wrong-thing.jpg",
+      "size": 114726,
+      "sha256": "a18ae435288470316399f0017dc632e7e2eaf9304e0a753f45eb16fb9f0c104b"
+    },
+    {
       "path": "assets/articles/share/the-quantum-chip-that-remembers-in-sound.jpg",
       "size": 116679,
       "sha256": "b19f66d12e97ca181296afefeae837267cdbede8355817ea9ac5bf113054eaeb"
@@ -927,6 +962,11 @@
       "sha256": "3375ef4006e3ff677f7569ee62d0e023ab68b3f397a068fb90cc4b7108b451d1"
     },
     {
+      "path": "assets/articles/share/the-space-blanket-that-learned-to-carry-weight.jpg",
+      "size": 236231,
+      "sha256": "c5b0cf734211568a2e072b89b5f30e3e7470caa0eafb59f08e318baea6d92af5"
+    },
+    {
       "path": "assets/articles/share/the-spacesuit-swatches-that-waited-on-mars.jpg",
       "size": 107883,
       "sha256": "837de6e93d355021f44222d586bae8f2f54d9940dcaddba1bb54f721c21ed44f"
@@ -950,6 +990,11 @@
       "path": "assets/articles/share/the-whisper-behind-the-milky-way.jpg",
       "size": 195904,
       "sha256": "788bef3f143faa2debd894eb6e7bfedc880480759f8df98f8f3f20f0a6ab0060"
+    },
+    {
+      "path": "assets/articles/share/twenty-kilowatts-through-354-hours-of-dark.jpg",
+      "size": 161621,
+      "sha256": "43a4b1e3ed59e8850f9a08a36879f019f2bbb69211be7b68deb85f3fa25419b2"
     },
     {
       "path": "assets/articles/share/two-drills-one-volcano.jpg",
@@ -1010,6 +1055,11 @@
       "path": "assets/articles/share/who-grades-the-machines-homework.jpg",
       "size": 109047,
       "sha256": "cf5c51397f87427698b37c976ca25c4921b609a42cd22305f785e2d065cf40ca"
+    },
+    {
+      "path": "assets/articles/share/who-referees-the-quantum-grid.jpg",
+      "size": 148324,
+      "sha256": "40f82e0b26c5637566ec4bed74688145ebe91cff12e25bb1a84f6772fd071ccf"
     },
     {
       "path": "assets/articles/share/who-sets-out-the-triangles-when-no-one-is-driving.jpg",
@@ -1147,6 +1197,11 @@
       "sha256": "5b279a0553a3eb7df591ee0fbbccfcc69bddf336d6653faef7ba74a0a08bf58a"
     },
     {
+      "path": "assets/articles/the-gripper-that-forgives-a-clumsy-grab.webp",
+      "size": 41394,
+      "sha256": "829256b7b83bed7b9ffd9edca3942e89a71ea5619805bd3b687835979194d3c1"
+    },
+    {
       "path": "assets/articles/the-invisible-traffic-lights-over-dallas.webp",
       "size": 74244,
       "sha256": "bae01628cd32a5ee1818bde307dd71f3deda0238bc69faedb50c9bcec6436c95"
@@ -1242,6 +1297,11 @@
       "sha256": "44eeefc998ce3b4d1e52c6310162b8c3fb9e772bcdbe51a828956056a8984f16"
     },
     {
+      "path": "assets/articles/the-protein-that-bound-the-wrong-thing.webp",
+      "size": 65686,
+      "sha256": "99213930bd9bc98db88a2d2d901e31bf5800853c77f8df199fa37c711cf45f3e"
+    },
+    {
       "path": "assets/articles/the-quantum-chip-that-remembers-in-sound.webp",
       "size": 36418,
       "sha256": "e8b7a888c245efbec3ca84c4d1522c1b7c82f8f244fe0de4e7df68c826071fb3"
@@ -1302,6 +1362,11 @@
       "sha256": "5e48de7ddcc80ad62d87564d720a96eca0987b1947988e86ec1742862843ac4b"
     },
     {
+      "path": "assets/articles/the-space-blanket-that-learned-to-carry-weight.webp",
+      "size": 45188,
+      "sha256": "6a147de74aac5f480fbc29dd274eb1e97fc8121216297ef275ac9422200b353a"
+    },
+    {
       "path": "assets/articles/the-spacesuit-swatches-that-waited-on-mars.webp",
       "size": 60202,
       "sha256": "ee8e44b61da47aeae0c8fc7084514822e041bb93823916a50754aaa277b2ce9e"
@@ -1325,6 +1390,11 @@
       "path": "assets/articles/the-whisper-behind-the-milky-way.webp",
       "size": 61100,
       "sha256": "d3e0c49addcb2ae62d04e3db27546f2c9e30ad9ff8a21d637c78732ca79b7446"
+    },
+    {
+      "path": "assets/articles/twenty-kilowatts-through-354-hours-of-dark.webp",
+      "size": 43698,
+      "sha256": "436db073163cd0c9ca45e96b52489b13ee2bded4358480da1154f452bcb86166"
     },
     {
       "path": "assets/articles/two-drills-one-volcano.webp",
@@ -1385,6 +1455,11 @@
       "path": "assets/articles/who-grades-the-machines-homework.webp",
       "size": 39218,
       "sha256": "ce2dcae628872cbb9338ce89b0190b9eedfd67f309661bbf5acaafc62e4d2829"
+    },
+    {
+      "path": "assets/articles/who-referees-the-quantum-grid.webp",
+      "size": 42556,
+      "sha256": "ccbcdcb0f02503131b84372f8fe4f530737d3c46379b007898ff6f2e9b2adf95"
     },
     {
       "path": "assets/articles/who-sets-out-the-triangles-when-no-one-is-driving.webp",
@@ -1628,18 +1703,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 49202,
-      "sha256": "7a81ed8c026b71ef4c24b38e2d03204eeb6dc74598da208b1320687718ca3e31"
+      "size": 51303,
+      "sha256": "c1f5ced76195d355ac80ae0f0b4a426c0ffbd6f6c8429eaf882cb49021a42dcf"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 31594,
-      "sha256": "e4c0b7d6590f91cbdbbb8040a2495c2e311b1fc3a92168c45fa3712d11b511a1"
+      "size": 32269,
+      "sha256": "7b99946c116fbe820ab39517a2680e880d40932ef7b73dd7cc2a6d78b94b92cd"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 40717,
-      "sha256": "5cafe0f489e6db9a289c48a5998cc359f9b1bbd90b7e52960ea82588bf6bc09c"
+      "size": 42870,
+      "sha256": "d386f177a875cee1480a9afaca86b106f9a7b010ec2e182088362f25626d1972"
     },
     {
       "path": "explore/index.html",
@@ -1648,18 +1723,18 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 40660,
-      "sha256": "900c3a9dc51db82936b816b9bec6f647f949a6045ae633fa8829d73cc9b2f4e3"
+      "size": 43530,
+      "sha256": "385a19a018d829115a934e9855bd288d5b4fd59dc1bbdfee5eba895d0063b4ae"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 30752,
-      "sha256": "831f5dd90c52c3144a1bf9f377eeb09dc32e91d8c3e45fff2b4acf44003ec678"
+      "size": 31444,
+      "sha256": "cdda0075eebb2eaca9e00fe396841c55f8eab179d6f0faea50468703336f687c"
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 31881,
-      "sha256": "5dea966cfa2cb1bb42ca190cb1f24b769eeb291b5c9e3a94baaedb61cc854c53"
+      "size": 32615,
+      "sha256": "d95362f78b6a401be82774a9d40eba66fce65aa3a8665b8efe281470535079c8"
     },
     {
       "path": "explore/smart-cities/index.html",
@@ -1673,8 +1748,8 @@
     },
     {
       "path": "explore/space/index.html",
-      "size": 28210,
-      "sha256": "bdb904d49bc6f4ef61b15cd8662d897769574b8ca7394a3ffa4be2c0331382c7"
+      "size": 29671,
+      "sha256": "a23d555cc1c0e5e06455b50a4b90caf3365b0bc6cbd0cef9d74ffe48e85424b4"
     },
     {
       "path": "index.html",
@@ -1893,8 +1968,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 154950,
-      "sha256": "53712e8ae69265d8843c1c36e1ae409892f2140567372a4f3022ebb0a401b5b7"
+      "size": 162542,
+      "sha256": "f892c40787dd0af5f225907be4eb545f0c0c9d3cd84ddf2974fb060490e13042"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2037,6 +2112,11 @@
       "sha256": "578f72223dff635221a52ebb3fa2977b4e709572ebdfaaa93f9e482977f4118e"
     },
     {
+      "path": "universe/the-gripper-that-forgives-a-clumsy-grab/index.html",
+      "size": 20353,
+      "sha256": "b97bc61ae93c5ec0b0dd30fe3675c433294537aa4d206f47c8da2efb4139fbe7"
+    },
+    {
       "path": "universe/the-invisible-traffic-lights-over-dallas/index.html",
       "size": 24607,
       "sha256": "a24a7e77cd11ba482ada2dafc2a7252548282a7694c1bf1016ee911f7b476578"
@@ -2132,6 +2212,11 @@
       "sha256": "c07082be778503f9e8ea8174f2e4d9237ac8e835a56bee7114300a338c0e7ae7"
     },
     {
+      "path": "universe/the-protein-that-bound-the-wrong-thing/index.html",
+      "size": 22132,
+      "sha256": "13faf48061f4ccdbffd7b5c68cb3bc6c5a284d953a095a2bd09c16cf3403d015"
+    },
+    {
       "path": "universe/the-quantum-chip-that-remembers-in-sound/index.html",
       "size": 22571,
       "sha256": "4a79d34d044ee7604fe9627edadd3436d998769fc290c28c13e2729c59e4d4ce"
@@ -2163,8 +2248,8 @@
     },
     {
       "path": "universe/the-robot-that-reads-steel-through-paint/index.html",
-      "size": 22883,
-      "sha256": "71861d6c4a12b46f0eaf4d9bc8be993f41f1dad77fd3a1c3e12e2c7d2423a49d"
+      "size": 23075,
+      "sha256": "a9d603aea50a110ab8da6ea4fb9e37fd1b7ccd6ed5f0a5e0fafa512192af582f"
     },
     {
       "path": "universe/the-robots-that-walk-on-what-they-build/index.html",
@@ -2192,6 +2277,11 @@
       "sha256": "3742a680d6f96f256d445c492a7db4702d9ca87fdf4d5fed66d69b4b5c86465f"
     },
     {
+      "path": "universe/the-space-blanket-that-learned-to-carry-weight/index.html",
+      "size": 21928,
+      "sha256": "01f5136f785a9054a29f471f5908dbb84ff1f146923f6681abb1e109ee808fc3"
+    },
+    {
       "path": "universe/the-spacesuit-swatches-that-waited-on-mars/index.html",
       "size": 22870,
       "sha256": "499dc53df90cebf5157c66cd287c8ae6b0f4917d20ccde4015834bfac656dbea"
@@ -2215,6 +2305,11 @@
       "path": "universe/the-whisper-behind-the-milky-way/index.html",
       "size": 25022,
       "sha256": "a6efa0f229cd648be4e85fb8924d5f6eba0e3ab84ac5fc15d88e8c076d040d6c"
+    },
+    {
+      "path": "universe/twenty-kilowatts-through-354-hours-of-dark/index.html",
+      "size": 22204,
+      "sha256": "c369b4cdbf84836a373b33e58b33291732eadb5d66e23ccebe34079c52c9649a"
     },
     {
       "path": "universe/two-drills-one-volcano/index.html",
@@ -2275,6 +2370,11 @@
       "path": "universe/who-grades-the-machines-homework/index.html",
       "size": 24501,
       "sha256": "d7af7e8777bfe805e048e4e6b0a0d769bdf9f8b12e133b3bb2170e714e772dc3"
+    },
+    {
+      "path": "universe/who-referees-the-quantum-grid/index.html",
+      "size": 22522,
+      "sha256": "e39ff31fe9366ec693dd072d17f8539950ed800bcdb99a2040dae79f161314e8"
     },
     {
       "path": "universe/who-sets-out-the-triangles-when-no-one-is-driving/index.html",
@@ -2447,7 +2547,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "8de4201c2a6ce9f89ebe2687e2a5dea2d09d2262b1fa6d92abe3cc1038183086"
+      "sha256": "93505d55e92b45f2c1d10b334c66dc1f1671377cee637eb0e90b5f6a98f7cb49"
     },
     {
       "path": "tools/recovery-kit.mjs",
