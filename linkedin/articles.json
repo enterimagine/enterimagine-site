@@ -633,6 +633,24 @@
       "url": "https://enterimagine.com/universe/the-chatbot-that-took-the-history-first/",
       "scheduled_at": "2026-12-21T17:30:00+01:00",
       "typefully_draft_id": 12849290
+    },
+    {
+      "log_number": 80,
+      "number": 79,
+      "slug": "the-quantum-chip-that-remembers-in-sound",
+      "title": "The Quantum Chip That Remembers in Sound",
+      "url": "https://enterimagine.com/universe/the-quantum-chip-that-remembers-in-sound/",
+      "scheduled_at": "2026-12-22T08:45:00+01:00",
+      "typefully_draft_id": 12880245
+    },
+    {
+      "log_number": 81,
+      "number": 80,
+      "slug": "saving-summer-in-a-gravel-pit",
+      "title": "Saving Summer in a Gravel Pit",
+      "url": "https://enterimagine.com/universe/saving-summer-in-a-gravel-pit/",
+      "scheduled_at": "2026-12-22T17:30:00+01:00",
+      "typefully_draft_id": 12880246
     }
   ]
 }
