@@ -651,6 +651,24 @@
       "url": "https://enterimagine.com/universe/saving-summer-in-a-gravel-pit/",
       "scheduled_at": "2026-12-22T17:30:00+01:00",
       "typefully_draft_id": 12880246
+    },
+    {
+      "log_number": 82,
+      "number": 81,
+      "slug": "the-kidney-that-flew-out-of-sight",
+      "title": "The Kidney That Flew Out of Sight",
+      "url": "https://enterimagine.com/universe/the-kidney-that-flew-out-of-sight/",
+      "scheduled_at": "2026-12-23T08:45:00+01:00",
+      "typefully_draft_id": 12908998
+    },
+    {
+      "log_number": 83,
+      "number": 82,
+      "slug": "counting-the-crashes-that-never-happened",
+      "title": "Counting the Crashes That Never Happened",
+      "url": "https://enterimagine.com/universe/counting-the-crashes-that-never-happened/",
+      "scheduled_at": "2026-12-23T17:30:00+01:00",
+      "typefully_draft_id": 12908999
     }
   ]
 }
