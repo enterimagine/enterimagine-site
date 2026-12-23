@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "9d8a7690457016731b8c0bde142f3176e74b6927",
-  "publicPolicySha256": "93505d55e92b45f2c1d10b334c66dc1f1671377cee637eb0e90b5f6a98f7cb49",
+  "sourceCommit": "6cb5a9b33f90ff348671956cc9d59012362a16aa",
+  "publicPolicySha256": "6e83a492c9f65676d3352c912a2d50a42080b84705cf672f9feb3c8bdab1425c",
   "nodeVersion": "v24.19.0",
-  "payloadId": "ba358ba986aea9c808d61b12ad6e0d6a2cc5ac7beb38ff652f4828de506eb70d",
+  "payloadId": "a2c0c924f474e3687c8777d4c7f15ebeed1580eb1a7f07ddb115b9c597376d88",
   "files": [
     {
       "path": "404.html",
@@ -172,6 +172,11 @@
       "sha256": "111d33fccdbac00f0307874ddb604286f75768f86e683e449d3cc2121496345b"
     },
     {
+      "path": "assets/articles/covers/the-bus-driver-who-moved-indoors.webp",
+      "size": 62304,
+      "sha256": "d1ab4a63f2928f1b34270d6e3cedce6b36140d0fb1ff3e525d5c6534e13b867a"
+    },
+    {
       "path": "assets/articles/covers/the-bus-that-was-stopped-by-a-bike-path.webp",
       "size": 85796,
       "sha256": "c2f91a205890e09c108979c8b7b9616197a030cef4652cf427ced225abe46e58"
@@ -225,6 +230,11 @@
       "path": "assets/articles/covers/the-dust-that-leaves-on-its-own.webp",
       "size": 63330,
       "sha256": "ca9989607472bad093c3b4334260295ec3d2ecd1838662fe1432f7fe88d2acf7"
+    },
+    {
+      "path": "assets/articles/covers/the-engine-that-could-run-on-smoke-detector-fuel.webp",
+      "size": 74572,
+      "sha256": "68c31b5277830a921e0a26c7a9e221f205201947e67af5886d4d5ae5e812bce0"
     },
     {
       "path": "assets/articles/covers/the-enzyme-that-needed-a-leash.webp",
@@ -432,6 +442,11 @@
       "sha256": "5ac642e006b19c35c483061f2b6eca8b7dfb0ab6fa8cc9f735b1c81cb8566fb3"
     },
     {
+      "path": "assets/articles/covers/the-streetlight-that-waits-up-for-you.webp",
+      "size": 48474,
+      "sha256": "20b358abbbc8230f44ac50c5045d554befe43bd2fffd7abef73627e46de674c4"
+    },
+    {
       "path": "assets/articles/covers/the-swimmer-grown-in-a-dish.webp",
       "size": 48526,
       "sha256": "c350ca953eaa042d52f1bfaca262e280ab0d8d69209a15bf538694c6b093e99c"
@@ -445,6 +460,11 @@
       "path": "assets/articles/covers/the-whisper-behind-the-milky-way.webp",
       "size": 113978,
       "sha256": "ab228dd0e3607810eea1b2f85a36e9f0df036a6b1c18eda22ac2c0578b9712ae"
+    },
+    {
+      "path": "assets/articles/covers/the-worms-that-eat-the-climate-sand.webp",
+      "size": 82146,
+      "sha256": "36ccea3bb4752e7e79c4f36365bb32d3ab87e3a194c81af9eb65e6f35fd8155f"
     },
     {
       "path": "assets/articles/covers/twenty-kilowatts-through-354-hours-of-dark.webp",
@@ -530,6 +550,11 @@
       "path": "assets/articles/covers/why-barcelona-is-setting-mosquitoes-free.webp",
       "size": 71718,
       "sha256": "e168234fb9c243a52a59bf99cbd2a81e6c9dd29126fcd51e2cbaee3f2699cce7"
+    },
+    {
+      "path": "assets/articles/covers/why-cant-a-robotaxi-read-a-row-of-cones.webp",
+      "size": 44666,
+      "sha256": "4a27f0aeaeac6a15446fd948cc08fb5aafa69819818d976a99c672486ec04b33"
     },
     {
       "path": "assets/articles/covers/why-the-robot-gave-up-its-little-finger.webp",
@@ -717,6 +742,11 @@
       "sha256": "0be3d0582704e7e57a0aa72dda1305f6e87628c56bcc4088b3684d7f667921fc"
     },
     {
+      "path": "assets/articles/share/the-bus-driver-who-moved-indoors.jpg",
+      "size": 141960,
+      "sha256": "b71db8ac8c05715b7e25a9cf6757f2a0e1c713a023fae99f887a60ac59f7815c"
+    },
+    {
       "path": "assets/articles/share/the-bus-that-was-stopped-by-a-bike-path.jpg",
       "size": 166003,
       "sha256": "9321a5f7b80f5ec4a94588c5d5939e6c864512d023c056444fa8d9768097c423"
@@ -770,6 +800,11 @@
       "path": "assets/articles/share/the-dust-that-leaves-on-its-own.jpg",
       "size": 138528,
       "sha256": "c304986b501c28181eceb599b9bd5b2532a36ea98850927cae3cf0a1a913e1e3"
+    },
+    {
+      "path": "assets/articles/share/the-engine-that-could-run-on-smoke-detector-fuel.jpg",
+      "size": 147720,
+      "sha256": "087556d9a13d00a8bac44f24d542b6b8f288e253f55e93b70bfb8504b2b2d23b"
     },
     {
       "path": "assets/articles/share/the-enzyme-that-needed-a-leash.jpg",
@@ -977,6 +1012,11 @@
       "sha256": "076f52f6613695f6898138b9dc29832bf9728f96aae3a682c13843763a58ffb3"
     },
     {
+      "path": "assets/articles/share/the-streetlight-that-waits-up-for-you.jpg",
+      "size": 113598,
+      "sha256": "0a9240665d02ee6efa3b9c3ecc27ddd7d1d191b10b95f25459eb98c9bc0b4d18"
+    },
+    {
       "path": "assets/articles/share/the-swimmer-grown-in-a-dish.jpg",
       "size": 109923,
       "sha256": "b50dc463aefeca71750280790206c4470fec4a9fb918d8e09ef069701555c768"
@@ -990,6 +1030,11 @@
       "path": "assets/articles/share/the-whisper-behind-the-milky-way.jpg",
       "size": 195904,
       "sha256": "788bef3f143faa2debd894eb6e7bfedc880480759f8df98f8f3f20f0a6ab0060"
+    },
+    {
+      "path": "assets/articles/share/the-worms-that-eat-the-climate-sand.jpg",
+      "size": 162701,
+      "sha256": "b1df7c5cbf114d75962fc3123222f75480adc5e526c041af4b18880d4300e8dd"
     },
     {
       "path": "assets/articles/share/twenty-kilowatts-through-354-hours-of-dark.jpg",
@@ -1077,6 +1122,11 @@
       "sha256": "4b33dab58ff93a490e15ab9aad2243da0fc63c99aeaf2ed84568d3e72b3a5b03"
     },
     {
+      "path": "assets/articles/share/why-cant-a-robotaxi-read-a-row-of-cones.jpg",
+      "size": 111882,
+      "sha256": "d5d7f10b534b47ec2dd10a47a09ed796d16a217abf87fdc7e5f42d2055c6e984"
+    },
+    {
       "path": "assets/articles/share/why-the-robot-gave-up-its-little-finger.jpg",
       "size": 119741,
       "sha256": "0a1cd3b463185b32270d2312c5ae59b6ca4cfebb0a9fcc52036b027971ba6111"
@@ -1115,6 +1165,11 @@
       "path": "assets/articles/the-building-that-arrives-flat.webp",
       "size": 35814,
       "sha256": "7fc5356789c714d5c350c897689eae7f5c366fd789ca02ef4fb00b2ad4c93972"
+    },
+    {
+      "path": "assets/articles/the-bus-driver-who-moved-indoors.webp",
+      "size": 46796,
+      "sha256": "02b591a5bfa33cd649ffee389514d3aba9a6e0d729ba26218feeda5105234ebb"
     },
     {
       "path": "assets/articles/the-bus-that-was-stopped-by-a-bike-path.webp",
@@ -1170,6 +1225,11 @@
       "path": "assets/articles/the-dust-that-leaves-on-its-own.webp",
       "size": 37734,
       "sha256": "b9b1b88cca4e1d643c6d39ed40933db25606b32a2db2a37772b9276e368711b7"
+    },
+    {
+      "path": "assets/articles/the-engine-that-could-run-on-smoke-detector-fuel.webp",
+      "size": 35742,
+      "sha256": "dc9ccec65baaecbf8c631825b5cb538ca1a7d39b49de67df5bf234feab77ae29"
     },
     {
       "path": "assets/articles/the-enzyme-that-needed-a-leash.webp",
@@ -1377,6 +1437,11 @@
       "sha256": "19d31072ba6185d4b748760dd534d3a8b4715d2b311a9b58621e0c2a5d7f4fb3"
     },
     {
+      "path": "assets/articles/the-streetlight-that-waits-up-for-you.webp",
+      "size": 46300,
+      "sha256": "993a8600cb5d0d3e6028b49ae2589be05ac419fb2d456fd55a2a9311c4378c30"
+    },
+    {
       "path": "assets/articles/the-swimmer-grown-in-a-dish.webp",
       "size": 28204,
       "sha256": "3ceed0bfb516c0a0d3ab27f398bbac92628b44495790ec1c9fd458e344ac18af"
@@ -1390,6 +1455,11 @@
       "path": "assets/articles/the-whisper-behind-the-milky-way.webp",
       "size": 61100,
       "sha256": "d3e0c49addcb2ae62d04e3db27546f2c9e30ad9ff8a21d637c78732ca79b7446"
+    },
+    {
+      "path": "assets/articles/the-worms-that-eat-the-climate-sand.webp",
+      "size": 52236,
+      "sha256": "4ece6da620bc21136b950ac0547f293b2cea5e63e791390e261e64c2c955c128"
     },
     {
       "path": "assets/articles/twenty-kilowatts-through-354-hours-of-dark.webp",
@@ -1475,6 +1545,11 @@
       "path": "assets/articles/why-barcelona-is-setting-mosquitoes-free.webp",
       "size": 61868,
       "sha256": "a180c65b69c3318b23095c794bb7c18d61d15c12e2a116d4efdfab2e196de445"
+    },
+    {
+      "path": "assets/articles/why-cant-a-robotaxi-read-a-row-of-cones.webp",
+      "size": 49774,
+      "sha256": "8f6f99ef3ad8d7701618e2178a953f802d7c8b9451b46c8200e0fae26ebd32e8"
     },
     {
       "path": "assets/articles/why-the-robot-gave-up-its-little-finger.webp",
@@ -1703,18 +1778,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 51303,
-      "sha256": "c1f5ced76195d355ac80ae0f0b4a426c0ffbd6f6c8429eaf882cb49021a42dcf"
+      "size": 53594,
+      "sha256": "9096437e0eee3c1f9a190417a238c14b0b0a884eaf76e50c1a7bffef17f5448f"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 32269,
-      "sha256": "7b99946c116fbe820ab39517a2680e880d40932ef7b73dd7cc2a6d78b94b92cd"
+      "size": 33004,
+      "sha256": "08275a8f57aa348a339b17783aac2c37346ab3fd0d6481c61c4d88d5c4fe8d01"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 42870,
-      "sha256": "d386f177a875cee1480a9afaca86b106f9a7b010ec2e182088362f25626d1972"
+      "size": 45105,
+      "sha256": "7efd818a6e91039f60bd364f838ec987f8cbaae133d25e5110bf0417795d1dd7"
     },
     {
       "path": "explore/index.html",
@@ -1723,8 +1798,8 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 43530,
-      "sha256": "385a19a018d829115a934e9855bd288d5b4fd59dc1bbdfee5eba895d0063b4ae"
+      "size": 44985,
+      "sha256": "6546c8da87119d91f85e5973e5d0176ae077e1a5e7ab9eca15f8112929ca209c"
     },
     {
       "path": "explore/quantum-computing/index.html",
@@ -1733,23 +1808,23 @@
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 32615,
-      "sha256": "d95362f78b6a401be82774a9d40eba66fce65aa3a8665b8efe281470535079c8"
+      "size": 33382,
+      "sha256": "4c7d348a6c7d06b4ebb67a3f5680205a46a585eaa2a26c4aa647e24cf52842d9"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 34220,
-      "sha256": "f031ddaec839b466aaec05add91563fcc0d7706212c959a5d8d0a7a9aebada49"
+      "size": 36511,
+      "sha256": "31b8cedce9d13eb2d9eea72eba366d7b76bad4b23fb65b8270ea5de67aa3b328"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 32324,
-      "sha256": "1e81447f3e45de065b7731a7af8058eb72e719f4a577ff020ce820320e633301"
+      "size": 33835,
+      "sha256": "6d3bc8abb641ba72381ef3941012dc5e69eb866117943276c5762f5a9d794625"
     },
     {
       "path": "explore/space/index.html",
-      "size": 29671,
-      "sha256": "a23d555cc1c0e5e06455b50a4b90caf3365b0bc6cbd0cef9d74ffe48e85424b4"
+      "size": 30391,
+      "sha256": "018b750739a49fd64629910c95234811d016014a95f7e353228ad7b929c2ccd0"
     },
     {
       "path": "index.html",
@@ -1968,8 +2043,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 162542,
-      "sha256": "f892c40787dd0af5f225907be4eb545f0c0c9d3cd84ddf2974fb060490e13042"
+      "size": 171007,
+      "sha256": "5c657202aaa7a7d6c30e38d2964af9eb7aca30e70c0ddfdb26f449f4e08d48cb"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2032,6 +2107,11 @@
       "sha256": "e92ff22ba0920c497eeb695ffd3172c2beaa1ac9f3b959c569fba58f2d72845f"
     },
     {
+      "path": "universe/the-bus-driver-who-moved-indoors/index.html",
+      "size": 22479,
+      "sha256": "65882dc68c8d8eab8286877e6094cdfc7885457d9deff57c7aec48bb4af8b9c8"
+    },
+    {
       "path": "universe/the-bus-that-was-stopped-by-a-bike-path/index.html",
       "size": 24092,
       "sha256": "be263c1d3437616c021234862a6119918e711c2ffd28f909cf4eca9afa8bd91d"
@@ -2085,6 +2165,11 @@
       "path": "universe/the-dust-that-leaves-on-its-own/index.html",
       "size": 27399,
       "sha256": "9016154005e8314e2dedcb19a8c3749f0c23f470f831407b23014976aff832fd"
+    },
+    {
+      "path": "universe/the-engine-that-could-run-on-smoke-detector-fuel/index.html",
+      "size": 23829,
+      "sha256": "a55b35fbc13c5de67af42c0ae623f1e4ba2411bfbc3edf8d06c7761e2ab0243e"
     },
     {
       "path": "universe/the-enzyme-that-needed-a-leash/index.html",
@@ -2292,6 +2377,11 @@
       "sha256": "b309b106b1180cd0ae0d9aff3577ecc81d7923b44e014dc80128dda376fc0ad3"
     },
     {
+      "path": "universe/the-streetlight-that-waits-up-for-you/index.html",
+      "size": 20831,
+      "sha256": "c338ed90c9fb40f13506af644fe37205092bab2dde100bab4d6421c68915c598"
+    },
+    {
       "path": "universe/the-swimmer-grown-in-a-dish/index.html",
       "size": 23952,
       "sha256": "64ab52f5d4f29cf2de90eb3b5603e49942e413d929f12761357a8965951cb3e1"
@@ -2307,9 +2397,14 @@
       "sha256": "a6efa0f229cd648be4e85fb8924d5f6eba0e3ab84ac5fc15d88e8c076d040d6c"
     },
     {
+      "path": "universe/the-worms-that-eat-the-climate-sand/index.html",
+      "size": 21705,
+      "sha256": "b8930b69dcc5a8f8b232a01464d84e75f833056004b1d4eb20256c572795dea1"
+    },
+    {
       "path": "universe/twenty-kilowatts-through-354-hours-of-dark/index.html",
-      "size": 22204,
-      "sha256": "c369b4cdbf84836a373b33e58b33291732eadb5d66e23ccebe34079c52c9649a"
+      "size": 22368,
+      "sha256": "9f5da77021ef937bc02f55827124e02f0564179464702fc20263594b5433cc90"
     },
     {
       "path": "universe/two-drills-one-volcano/index.html",
@@ -2390,6 +2485,11 @@
       "path": "universe/why-barcelona-is-setting-mosquitoes-free/index.html",
       "size": 24630,
       "sha256": "b94e3ab0b92dc8e8f8a055184ff199eb08261c4ed8f0b68230d16297f12a0ef9"
+    },
+    {
+      "path": "universe/why-cant-a-robotaxi-read-a-row-of-cones/index.html",
+      "size": 24108,
+      "sha256": "f9150ffcd99a8029b7bc081d5e688eef21de1fd35f10e8da4b88b16f29fee0f4"
     },
     {
       "path": "universe/why-the-robot-gave-up-its-little-finger/index.html",
@@ -2547,7 +2647,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "93505d55e92b45f2c1d10b334c66dc1f1671377cee637eb0e90b5f6a98f7cb49"
+      "sha256": "6e83a492c9f65676d3352c912a2d50a42080b84705cf672f9feb3c8bdab1425c"
     },
     {
       "path": "tools/recovery-kit.mjs",
