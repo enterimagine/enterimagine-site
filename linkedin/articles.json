@@ -669,6 +669,24 @@
       "url": "https://enterimagine.com/universe/counting-the-crashes-that-never-happened/",
       "scheduled_at": "2026-12-23T17:30:00+01:00",
       "typefully_draft_id": 12908999
+    },
+    {
+      "log_number": 84,
+      "number": 83,
+      "slug": "the-bacteria-that-scrub-the-rust-off-sand",
+      "title": "The Bacteria That Scrub the Rust Off Sand",
+      "url": "https://enterimagine.com/universe/the-bacteria-that-scrub-the-rust-off-sand/",
+      "scheduled_at": "2026-12-24T08:45:00+01:00",
+      "typefully_draft_id": 12937394
+    },
+    {
+      "log_number": 85,
+      "number": 84,
+      "slug": "why-the-robot-gave-up-its-little-finger",
+      "title": "Why the Robot Gave Up Its Little Finger",
+      "url": "https://enterimagine.com/universe/why-the-robot-gave-up-its-little-finger/",
+      "scheduled_at": "2026-12-24T17:30:00+01:00",
+      "typefully_draft_id": 12937395
     }
   ]
 }
