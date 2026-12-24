@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "8edee88cd2b689265192c386d14499fc14c9d3ba",
+  "sourceCommit": "85cf1c7489c68582175c6c0b7592deec5aae3544",
   "publicPolicySha256": "ca5d58bde71c75fdb67e57dd0034f56d8f0dda6e359f852b1b7426103ddfe5b5",
   "nodeVersion": "v24.19.0",
-  "payloadId": "b0ecfd1adb7c63ccf2d2d1a75accc7e667ea5fed093bae421f392ff493478a08",
+  "payloadId": "600118db20175af8bbe01084e8edd0968c196049d605b890847156892557d33c",
   "files": [
     {
       "path": "404.html",
@@ -2448,8 +2448,8 @@
     },
     {
       "path": "universe/the-satellites-that-hum-without-meaning-to/index.html",
-      "size": 24593,
-      "sha256": "1c848ff4490850dfc941c0c9214df52844757461265c03691f4ed761cecd4a2f"
+      "size": 24639,
+      "sha256": "5516f611974a221008769f49ecbb4f4b90387b5e327f0cb65ae38aa3cb795c1d"
     },
     {
       "path": "universe/the-server-farm-that-warms-your-living-room/index.html",
