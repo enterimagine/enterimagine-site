@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "6cb5a9b33f90ff348671956cc9d59012362a16aa",
-  "publicPolicySha256": "6e83a492c9f65676d3352c912a2d50a42080b84705cf672f9feb3c8bdab1425c",
+  "sourceCommit": "4d044327ef792f96735733facd090428ba84d50c",
+  "publicPolicySha256": "ca5d58bde71c75fdb67e57dd0034f56d8f0dda6e359f852b1b7426103ddfe5b5",
   "nodeVersion": "v24.19.0",
-  "payloadId": "a2c0c924f474e3687c8777d4c7f15ebeed1580eb1a7f07ddb115b9c597376d88",
+  "payloadId": "d22ada2f973e771e7e290e2ff2b16170c2d209f917eaf2e043f2adabcdff6b49",
   "files": [
     {
       "path": "404.html",
@@ -162,6 +162,11 @@
       "sha256": "fdabafbdfe612eaadfd43ba7fa5b33a402ba48173fdde1b528d48bd3d1c06d4a"
     },
     {
+      "path": "assets/articles/covers/the-battery-clue-hidden-in-an-x-ray.webp",
+      "size": 46684,
+      "sha256": "acf81669387e370d7643feab0306077d5412af32110f77e5036c704119952dc7"
+    },
+    {
       "path": "assets/articles/covers/the-brain-scanner-that-lets-you-fidget.webp",
       "size": 52666,
       "sha256": "a9de10aa3aef3440113fd3bc7cd741bf6d1e6718d5fd59c443dc244924f72f6c"
@@ -222,6 +227,11 @@
       "sha256": "e2631632fa8ce7a79bcef6f3f1ca42d76a2908bd57828aad1e00a4675f8464af"
     },
     {
+      "path": "assets/articles/covers/the-drill-that-never-touches-the-rock.webp",
+      "size": 72634,
+      "sha256": "ea31625e30cae548c9520560ff8df4e2e67b8e7cda77b3e16cccb2cf66848b26"
+    },
+    {
       "path": "assets/articles/covers/the-drone-that-races-with-one-eye.webp",
       "size": 33430,
       "sha256": "5544693cf1ec681e0b5ed2e13e97d9ce2cbfba1c6ba183964bd43695111c3d58"
@@ -252,9 +262,19 @@
       "sha256": "480508c8b8042e5fb25454f802b3af9d57768ec9c1e2b7810b9d133da48daffd"
     },
     {
+      "path": "assets/articles/covers/the-forecast-that-broke-from-the-pack.webp",
+      "size": 55186,
+      "sha256": "88cdc85322f78535227d0f74ef3eeda26b5a30d839013fa7f14cce27a067304b"
+    },
+    {
       "path": "assets/articles/covers/the-fusion-fuel-that-slowly-turns-into-cold.webp",
       "size": 91454,
       "sha256": "d27e70fb2de93fe595b6474e77c5740e3e502ca52a6bb1e2e096027a07009777"
+    },
+    {
+      "path": "assets/articles/covers/the-gel-that-gets-tougher-every-time-you-bend-it.webp",
+      "size": 58788,
+      "sha256": "537f75466aa29aa94cdd9efefd5555e7c870b1685c62cb61f6f9c0815f2d7247"
     },
     {
       "path": "assets/articles/covers/the-germs-that-know-where-the-pipes-will-fail.webp",
@@ -355,6 +375,11 @@
       "path": "assets/articles/covers/the-planet-in-the-mirror.webp",
       "size": 31230,
       "sha256": "7e09b36e9fb097538b0e96dfb4ff9ceb1c11fa918d4bf2dfd8365d3036319970"
+    },
+    {
+      "path": "assets/articles/covers/the-plasma-that-rides-without-a-freezer.webp",
+      "size": 51664,
+      "sha256": "e7fccc8b6b5617b4cd8bb4187165fa446064a32562722ace81ec9ab13fb0eb0d"
     },
     {
       "path": "assets/articles/covers/the-power-plant-that-drills-sideways.webp",
@@ -732,6 +757,11 @@
       "sha256": "1b6d3b0d66b41e5acdeb27672c9124e673f00475d4b6d1d80d2eeb36e2b902db"
     },
     {
+      "path": "assets/articles/share/the-battery-clue-hidden-in-an-x-ray.jpg",
+      "size": 107490,
+      "sha256": "568f25f7187a127442b7d5599df79f950a90e1b98e40f12d6628c369451c30a1"
+    },
+    {
       "path": "assets/articles/share/the-brain-scanner-that-lets-you-fidget.jpg",
       "size": 116761,
       "sha256": "f75ed5d40b7a58034c980fd5f67df71c681a17aaf120cb1369fdd9ae3b018c38"
@@ -792,6 +822,11 @@
       "sha256": "22f1743173040a611fa14b6aeccc4126bff4cd065d9aee5c087a4f25cc830168"
     },
     {
+      "path": "assets/articles/share/the-drill-that-never-touches-the-rock.jpg",
+      "size": 145614,
+      "sha256": "3feb03fbedae7e5c698f44d5378e8523b7041768dcdf53bd2775d33ca2165dbe"
+    },
+    {
       "path": "assets/articles/share/the-drone-that-races-with-one-eye.jpg",
       "size": 83934,
       "sha256": "78049e8d1308bf0d9917dab53acc65a8aa198f40439d9f0716e72128f64077d7"
@@ -822,9 +857,19 @@
       "sha256": "6a69a9f688ef41c5302796260f469f14b9ffffcad0182a09547776f937d6bed4"
     },
     {
+      "path": "assets/articles/share/the-forecast-that-broke-from-the-pack.jpg",
+      "size": 123107,
+      "sha256": "cc0ef31365953cf05544b6906deca0499be5df487dbed220c0f7248446a43084"
+    },
+    {
       "path": "assets/articles/share/the-fusion-fuel-that-slowly-turns-into-cold.jpg",
       "size": 176097,
       "sha256": "c3ec6316e8f021a333e80238222e16d403cf462b0e9b4bb4a28bb221b4a7e8d0"
+    },
+    {
+      "path": "assets/articles/share/the-gel-that-gets-tougher-every-time-you-bend-it.jpg",
+      "size": 124412,
+      "sha256": "8f1c382bcc5757b9ca48840fdd5326e4da93cfa25b6a06b5058f7cbb661f9a96"
     },
     {
       "path": "assets/articles/share/the-germs-that-know-where-the-pipes-will-fail.jpg",
@@ -925,6 +970,11 @@
       "path": "assets/articles/share/the-planet-in-the-mirror.jpg",
       "size": 81897,
       "sha256": "c29222b6cb19979618eb606a43471a2dfa3cdd41c6df95d74258aa84dbad062f"
+    },
+    {
+      "path": "assets/articles/share/the-plasma-that-rides-without-a-freezer.jpg",
+      "size": 118129,
+      "sha256": "b6069beea2ce4c7c989ece80a6569756dd8523506a14afc308daa3bac472fb37"
     },
     {
       "path": "assets/articles/share/the-power-plant-that-drills-sideways.jpg",
@@ -1157,6 +1207,11 @@
       "sha256": "a647e28c6d656154533f6b93688bee4980014f18dfed80a9a0d7821400fb3448"
     },
     {
+      "path": "assets/articles/the-battery-clue-hidden-in-an-x-ray.webp",
+      "size": 42462,
+      "sha256": "d24a217817a9fc031b06fb98b0588e8b5ea2c354aca1adc46b0c818256ecb21b"
+    },
+    {
       "path": "assets/articles/the-brain-scanner-that-lets-you-fidget.webp",
       "size": 42700,
       "sha256": "9e98298b390acc51e6c6b9f42325d1520f30f1f5eaffed735b95d3132d434ad2"
@@ -1217,6 +1272,11 @@
       "sha256": "a9bcf5bec2c673d92e43273519f267058904fa0d0911d7895a3f0d41aa9ec7eb"
     },
     {
+      "path": "assets/articles/the-drill-that-never-touches-the-rock.webp",
+      "size": 36452,
+      "sha256": "030b504a004e87e7d4cbd13f175c3d87e0a21d0b9b4436f344382aa3d71f41f6"
+    },
+    {
       "path": "assets/articles/the-drone-that-races-with-one-eye.webp",
       "size": 46128,
       "sha256": "8227a14226f127fc20f91f17a91a93f85a816d925cab52cd13213a32f363a0bf"
@@ -1247,9 +1307,19 @@
       "sha256": "d1bd656180551ca1d4f5b3ebe587b7db69558f2ea968413ed037121f23bab99c"
     },
     {
+      "path": "assets/articles/the-forecast-that-broke-from-the-pack.webp",
+      "size": 56720,
+      "sha256": "d2f1f9a7fd17c414ccf8fd75c1a7eb61fb6af9e1243cc907106562b6ade6dbab"
+    },
+    {
       "path": "assets/articles/the-fusion-fuel-that-slowly-turns-into-cold.webp",
       "size": 52624,
       "sha256": "fedafcaff45ce58e03c7b5c734514e6f448e3c7225675baee6eb6c362e02116a"
+    },
+    {
+      "path": "assets/articles/the-gel-that-gets-tougher-every-time-you-bend-it.webp",
+      "size": 51366,
+      "sha256": "f338658766683dfbb5d51166b60b11c86e6c82a22bf4d8bbd90b2c066f4630e3"
     },
     {
       "path": "assets/articles/the-germs-that-know-where-the-pipes-will-fail.webp",
@@ -1350,6 +1420,11 @@
       "path": "assets/articles/the-planet-in-the-mirror.webp",
       "size": 21142,
       "sha256": "65403f22dd5603eb513ab6c31dd5f3e51a745bec70408f6bfa0e7cbe7854581a"
+    },
+    {
+      "path": "assets/articles/the-plasma-that-rides-without-a-freezer.webp",
+      "size": 46604,
+      "sha256": "67e0fbbf944cf7f38f1d0669f0a3b85b5b8d149e3eb451d7e75a842b0361d1ef"
     },
     {
       "path": "assets/articles/the-power-plant-that-drills-sideways.webp",
@@ -1778,18 +1853,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 53594,
-      "sha256": "9096437e0eee3c1f9a190417a238c14b0b0a884eaf76e50c1a7bffef17f5448f"
+      "size": 55155,
+      "sha256": "7d405c533678e3c22005912bcfb64abf012eea4c0cc49612ad2b0804b5c91ff8"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 33004,
-      "sha256": "08275a8f57aa348a339b17783aac2c37346ab3fd0d6481c61c4d88d5c4fe8d01"
+      "size": 34410,
+      "sha256": "9fccf913fda02c8c4ae84ad5a95fd4c17d8ca02207bb74a5575f05dbd38d045c"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 45105,
-      "sha256": "7efd818a6e91039f60bd364f838ec987f8cbaae133d25e5110bf0417795d1dd7"
+      "size": 47467,
+      "sha256": "928dffed53cdd56faf0845fc7cd991c3d7953aab8fc46ac5a066ea2523b65175"
     },
     {
       "path": "explore/index.html",
@@ -1798,28 +1873,28 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 44985,
-      "sha256": "6546c8da87119d91f85e5973e5d0176ae077e1a5e7ab9eca15f8112929ca209c"
+      "size": 46475,
+      "sha256": "95173f4c3e51125809790c7eac4b5da7312335694c9a484b4b9f75a120fc7b0f"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 31444,
-      "sha256": "cdda0075eebb2eaca9e00fe396841c55f8eab179d6f0faea50468703336f687c"
+      "size": 32245,
+      "sha256": "d163b264f1a26b77287c80804875cc253e14c5c3113f83326f1579eba390d594"
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 33382,
-      "sha256": "4c7d348a6c7d06b4ebb67a3f5680205a46a585eaa2a26c4aa647e24cf52842d9"
+      "size": 34092,
+      "sha256": "13a3527ad3d1ef3ea82bfc9a6df517b0c636f8342c1e79bfcbd86f5c257dbd78"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 36511,
-      "sha256": "31b8cedce9d13eb2d9eea72eba366d7b76bad4b23fb65b8270ea5de67aa3b328"
+      "size": 37292,
+      "sha256": "63d97b9a731cb15ed2167585476c4d344a8eed48878852197fcce44339bb2864"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 33835,
-      "sha256": "6d3bc8abb641ba72381ef3941012dc5e69eb866117943276c5762f5a9d794625"
+      "size": 35332,
+      "sha256": "c9d6c9914d1690bc3f36b4750abe6325b6d88f5c7b848b11201f1d6fde5e5120"
     },
     {
       "path": "explore/space/index.html",
@@ -2043,8 +2118,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 171007,
-      "sha256": "5c657202aaa7a7d6c30e38d2964af9eb7aca30e70c0ddfdb26f449f4e08d48cb"
+      "size": 178778,
+      "sha256": "04d30cc5d7eb3df1ce4b7a621c17ae0db71fd4843752deba6d3567850a51b06b"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2095,6 +2170,11 @@
       "path": "universe/the-bacteria-that-scrub-the-rust-off-sand/index.html",
       "size": 23611,
       "sha256": "8aabba89c42ea31dd54bb1e399ba14e3f0e36990821e8aef878556c5a5a5a00b"
+    },
+    {
+      "path": "universe/the-battery-clue-hidden-in-an-x-ray/index.html",
+      "size": 23700,
+      "sha256": "fed0ff0b6e202b299e2fec200fe070ed5b4bb8dbcd866fa0694ecd05d49dc475"
     },
     {
       "path": "universe/the-brain-scanner-that-lets-you-fidget/index.html",
@@ -2157,6 +2237,11 @@
       "sha256": "24d7a12984ba3a789641342d1729c54f7492d977a97d472edc1aa6e97474ee52"
     },
     {
+      "path": "universe/the-drill-that-never-touches-the-rock/index.html",
+      "size": 23991,
+      "sha256": "2e4dc2a69883f64dbb6092f1a4fe0a158c361a65179a4840f18290ddf7ea933c"
+    },
+    {
       "path": "universe/the-drone-that-races-with-one-eye/index.html",
       "size": 22677,
       "sha256": "7c6b04be915a35eb59a839ed7b3b5f5f72a6656c59bdb4083145aed4a240d85c"
@@ -2168,8 +2253,8 @@
     },
     {
       "path": "universe/the-engine-that-could-run-on-smoke-detector-fuel/index.html",
-      "size": 23829,
-      "sha256": "a55b35fbc13c5de67af42c0ae623f1e4ba2411bfbc3edf8d06c7761e2ab0243e"
+      "size": 24025,
+      "sha256": "5eb9449a0132ed0714f04a06f278fc17def9826c29dcbe38c8d353548d39ac2d"
     },
     {
       "path": "universe/the-enzyme-that-needed-a-leash/index.html",
@@ -2187,9 +2272,19 @@
       "sha256": "48aa18f75bed1dcefd0392d72c835b2ebdbecdb3d6cfa208d7103d77edc74ff7"
     },
     {
+      "path": "universe/the-forecast-that-broke-from-the-pack/index.html",
+      "size": 22732,
+      "sha256": "7c357438e01ddeaaa057ff5ca3f4923d2b87a00cfee974e0b8b884252b71553e"
+    },
+    {
       "path": "universe/the-fusion-fuel-that-slowly-turns-into-cold/index.html",
       "size": 24958,
       "sha256": "bba43b922a942db1dfa2ecfbc63d2f843a9c6c06fb91360b48f71d38c9c26e47"
+    },
+    {
+      "path": "universe/the-gel-that-gets-tougher-every-time-you-bend-it/index.html",
+      "size": 23033,
+      "sha256": "1d27eec2ef64deada667135b5bde875761642df9db0fd3ff4bd10851bef0e45c"
     },
     {
       "path": "universe/the-germs-that-know-where-the-pipes-will-fail/index.html",
@@ -2290,6 +2385,11 @@
       "path": "universe/the-planet-in-the-mirror/index.html",
       "size": 20376,
       "sha256": "20ad65291b80ed7914af3c6c835db480d712db3dc3f28f9082ca113ed0fbd45e"
+    },
+    {
+      "path": "universe/the-plasma-that-rides-without-a-freezer/index.html",
+      "size": 23574,
+      "sha256": "228b6460cab8c2414e04359ad644c3499875859fec238357f69720b95c1d24d3"
     },
     {
       "path": "universe/the-power-plant-that-drills-sideways/index.html",
@@ -2647,7 +2747,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "6e83a492c9f65676d3352c912a2d50a42080b84705cf672f9feb3c8bdab1425c"
+      "sha256": "ca5d58bde71c75fdb67e57dd0034f56d8f0dda6e359f852b1b7426103ddfe5b5"
     },
     {
       "path": "tools/recovery-kit.mjs",
