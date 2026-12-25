@@ -1,15 +1,20 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "85cf1c7489c68582175c6c0b7592deec5aae3544",
-  "publicPolicySha256": "ca5d58bde71c75fdb67e57dd0034f56d8f0dda6e359f852b1b7426103ddfe5b5",
+  "sourceCommit": "54be7654f4ea4af7857ae6236cadaf01b7925187",
+  "publicPolicySha256": "2b7aba73494861cb483071051a324aca306fff6e164e117cdb9a2eb2a4b998c8",
   "nodeVersion": "v24.19.0",
-  "payloadId": "600118db20175af8bbe01084e8edd0968c196049d605b890847156892557d33c",
+  "payloadId": "4a1ba00e1c9d5879ac3bad4014374f61a63daf425463aebdcf9768fb3e823d44",
   "files": [
     {
       "path": "404.html",
       "size": 3779,
       "sha256": "80f96c8109d1e4a9dfaad5d4be9d479ab488a79c5f8490551bcecea4a45eaf89"
+    },
+    {
+      "path": "assets/articles/a-hurricane-season-on-one-graphics-card.webp",
+      "size": 38800,
+      "sha256": "5272f7277125f12d7c550803b69fda44f11fd769f7bb9f005ee48db5d14f2b8c"
     },
     {
       "path": "assets/articles/a-power-bank-with-a-trailer-hitch.webp",
@@ -37,6 +42,11 @@
       "sha256": "4266c8a0a3b9a6a7453079807508172087bd13457d4ed56f18311dbddf842720"
     },
     {
+      "path": "assets/articles/can-you-hide-from-a-heat-camera.webp",
+      "size": 46848,
+      "sha256": "3623b8ee526ab702babb378eb58269b941520a6d73087fffb6a040f28b28b157"
+    },
+    {
       "path": "assets/articles/can-your-gps-tell-how-risky-you-drive.webp",
       "size": 63736,
       "sha256": "0ba999843359502f98ce774b2b6fd62b5a49dbe90c40de8fa0270aefb0455634"
@@ -45,6 +55,11 @@
       "path": "assets/articles/counting-the-crashes-that-never-happened.webp",
       "size": 40776,
       "sha256": "a83dfd76f2b07a457bd5d07f93efd8ffbba77d1f607edcc95b7a8a37634f04da"
+    },
+    {
+      "path": "assets/articles/covers/a-hurricane-season-on-one-graphics-card.webp",
+      "size": 60270,
+      "sha256": "bdb346490016c2370a7989ee20c7cb814696faeadd9f328477ea4855b67819ea"
     },
     {
       "path": "assets/articles/covers/a-power-bank-with-a-trailer-hitch.webp",
@@ -70,6 +85,11 @@
       "path": "assets/articles/covers/can-you-cool-a-data-center-in-space.webp",
       "size": 54532,
       "sha256": "394b859c22d16b151e53986bd7fb9634af29ffec534037e9408db26f73c35a22"
+    },
+    {
+      "path": "assets/articles/covers/can-you-hide-from-a-heat-camera.webp",
+      "size": 55256,
+      "sha256": "5f627801c4800023c3a8f9d68e26e212c4182a0e47ca3b8ffcf2f6cc20590ab1"
     },
     {
       "path": "assets/articles/covers/can-your-gps-tell-how-risky-you-drive.webp",
@@ -210,6 +230,11 @@
       "path": "assets/articles/covers/the-coastline-that-slid-two-feet.webp",
       "size": 76860,
       "sha256": "e098d6b58a97ada6b63a96a5aa8e6243fdea8b7dc2b4e18fefcd0b401b376fe0"
+    },
+    {
+      "path": "assets/articles/covers/the-crater-we-made-on-purpose.webp",
+      "size": 71102,
+      "sha256": "180838674a0554051c32dd3b35abb8b70403cad6789a9491fe098c921a2f42c3"
     },
     {
       "path": "assets/articles/covers/the-desert-battery-made-of-liquid-air.webp",
@@ -422,6 +447,11 @@
       "sha256": "e56cf6dff7fae611bbb032c3e92a6c7551cd51c32bf3b0c75c2f0fff9fdea6ca"
     },
     {
+      "path": "assets/articles/covers/the-robot-that-landed-on-a-sunflower.webp",
+      "size": 78394,
+      "sha256": "3b8f726b27156760b6f320b9a55258b8796017733fa9f0b40a72dba75b38a0fa"
+    },
+    {
       "path": "assets/articles/covers/the-robot-that-reads-steel-through-paint.webp",
       "size": 76616,
       "sha256": "af7c1d52728c85c675d7cd3985b671465d2d8e361952c381161ce917afeb5972"
@@ -582,6 +612,11 @@
       "sha256": "4a27f0aeaeac6a15446fd948cc08fb5aafa69819818d976a99c672486ec04b33"
     },
     {
+      "path": "assets/articles/covers/why-the-bats-skipped-the-dimmed-lamp.webp",
+      "size": 77314,
+      "sha256": "898c73e9c78c0a0675749525979335f0b49dea4e9396eb68f7e7e83fa739fdb6"
+    },
+    {
       "path": "assets/articles/covers/why-the-robot-gave-up-its-little-finger.webp",
       "size": 55082,
       "sha256": "14dbd2dec338020bb994e1501fca71c819b5d2ba0637f86c64aa0bf7963bc886"
@@ -642,6 +677,11 @@
       "sha256": "3fea4fd0fd82764861098a36d4c8cff56981adfc21bcd04ecd6b6b5ae117ea18"
     },
     {
+      "path": "assets/articles/share/a-hurricane-season-on-one-graphics-card.jpg",
+      "size": 135652,
+      "sha256": "07fe9f93c0d457db639319e29f7458019a7acad31789791f0549d1ddebf84737"
+    },
+    {
       "path": "assets/articles/share/a-power-bank-with-a-trailer-hitch.jpg",
       "size": 143146,
       "sha256": "b4e6168da608927989678bf9bccba68d619f4c8bb108d9ed464786b19d39e0a3"
@@ -665,6 +705,11 @@
       "path": "assets/articles/share/can-you-cool-a-data-center-in-space.jpg",
       "size": 111994,
       "sha256": "8dc4acff74457fac9654a4a9a61a4e9a2923c3f4487ebfce7b778361f4e65529"
+    },
+    {
+      "path": "assets/articles/share/can-you-hide-from-a-heat-camera.jpg",
+      "size": 119186,
+      "sha256": "66ba3b98c12cc18f6deb9302f675913d0bb382bcabaf5b057642c3680c9bf21f"
     },
     {
       "path": "assets/articles/share/can-your-gps-tell-how-risky-you-drive.jpg",
@@ -805,6 +850,11 @@
       "path": "assets/articles/share/the-coastline-that-slid-two-feet.jpg",
       "size": 151084,
       "sha256": "43d0af620db6dc4cb533582083447baa61a7a1b71f62bc5d0222812e2cac59bd"
+    },
+    {
+      "path": "assets/articles/share/the-crater-we-made-on-purpose.jpg",
+      "size": 138035,
+      "sha256": "f58c67cad7e099fb33272f7209e3ee2b87908106b3d43a2105be6f97ebad3808"
     },
     {
       "path": "assets/articles/share/the-desert-battery-made-of-liquid-air.jpg",
@@ -1017,6 +1067,11 @@
       "sha256": "40af5710683abb1d2b55e87186f80ea7533284f618ec64d668bd21e3915a9655"
     },
     {
+      "path": "assets/articles/share/the-robot-that-landed-on-a-sunflower.jpg",
+      "size": 141716,
+      "sha256": "34679a025851ab57d228ccc81be2ed3d72999b318175db6c9c909327aa1b27d3"
+    },
+    {
       "path": "assets/articles/share/the-robot-that-reads-steel-through-paint.jpg",
       "size": 158260,
       "sha256": "27825dbe3cfe819416925c20d6a5ca936a55724c3d8647b7e991aca286ba43de"
@@ -1177,6 +1232,11 @@
       "sha256": "d5d7f10b534b47ec2dd10a47a09ed796d16a217abf87fdc7e5f42d2055c6e984"
     },
     {
+      "path": "assets/articles/share/why-the-bats-skipped-the-dimmed-lamp.jpg",
+      "size": 158766,
+      "sha256": "31e5589f1d61987bc48f5f4c48b0375ec5db22816cba61d1b39d6a99bbb68310"
+    },
+    {
       "path": "assets/articles/share/why-the-robot-gave-up-its-little-finger.jpg",
       "size": 119741,
       "sha256": "0a1cd3b463185b32270d2312c5ae59b6ca4cfebb0a9fcc52036b027971ba6111"
@@ -1255,6 +1315,11 @@
       "path": "assets/articles/the-coastline-that-slid-two-feet.webp",
       "size": 46608,
       "sha256": "08c2a848785b72230274b718638fba446fdb5199f420a14494543414175c1026"
+    },
+    {
+      "path": "assets/articles/the-crater-we-made-on-purpose.webp",
+      "size": 46670,
+      "sha256": "358a674e395489c5aef3e4aadc46dc4e91f4105f8d4049e08ac0a74bbafe2829"
     },
     {
       "path": "assets/articles/the-desert-battery-made-of-liquid-air.webp",
@@ -1467,6 +1532,11 @@
       "sha256": "a98b34bbe9942a7fe52b59760e9b99993e075999da410675fb656c50de2fdd23"
     },
     {
+      "path": "assets/articles/the-robot-that-landed-on-a-sunflower.webp",
+      "size": 54570,
+      "sha256": "8fff755ee9946dd89817f0ef0bb44646fc3b75e1ff8304dd7ff05a8648a228df"
+    },
+    {
       "path": "assets/articles/the-robot-that-reads-steel-through-paint.webp",
       "size": 46496,
       "sha256": "4054593acaab871f56948d71aa08ce750c002c0b20edfd7fa236100bc697808c"
@@ -1625,6 +1695,11 @@
       "path": "assets/articles/why-cant-a-robotaxi-read-a-row-of-cones.webp",
       "size": 49774,
       "sha256": "8f6f99ef3ad8d7701618e2178a953f802d7c8b9451b46c8200e0fae26ebd32e8"
+    },
+    {
+      "path": "assets/articles/why-the-bats-skipped-the-dimmed-lamp.webp",
+      "size": 37074,
+      "sha256": "e58b40b2d35e334bca6afe86f0d3c1db4f41892e130344166221173997c2ca04"
     },
     {
       "path": "assets/articles/why-the-robot-gave-up-its-little-finger.webp",
@@ -1853,18 +1928,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 55155,
-      "sha256": "7d405c533678e3c22005912bcfb64abf012eea4c0cc49612ad2b0804b5c91ff8"
+      "size": 58136,
+      "sha256": "b60209593085bcd17e5b2d73f44efa8b0b4531112a99e85be401a3cb17e0995f"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 34410,
-      "sha256": "9fccf913fda02c8c4ae84ad5a95fd4c17d8ca02207bb74a5575f05dbd38d045c"
+      "size": 35840,
+      "sha256": "ecdac8bd280311ace656df7024dcbc1bc7682e70c70b4f4d4fda619dee11e7eb"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 47467,
-      "sha256": "928dffed53cdd56faf0845fc7cd991c3d7953aab8fc46ac5a066ea2523b65175"
+      "size": 49678,
+      "sha256": "3bd1f1b26810ac05c0c9ad907b9ca198192c9dbc9e0cc4f89b3923457a7710bc"
     },
     {
       "path": "explore/index.html",
@@ -1873,8 +1948,8 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 46475,
-      "sha256": "95173f4c3e51125809790c7eac4b5da7312335694c9a484b4b9f75a120fc7b0f"
+      "size": 47266,
+      "sha256": "eb405fc30a550abf5ef566d867a6b72b9f35726daa1d1dd56f362f08d8992f68"
     },
     {
       "path": "explore/quantum-computing/index.html",
@@ -1883,13 +1958,13 @@
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 34092,
-      "sha256": "13a3527ad3d1ef3ea82bfc9a6df517b0c636f8342c1e79bfcbd86f5c257dbd78"
+      "size": 35562,
+      "sha256": "a4b93f4bfdc575e1f2dea38bd90e7f3704d230575c812933ee463d0b5678789d"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 37292,
-      "sha256": "63d97b9a731cb15ed2167585476c4d344a8eed48878852197fcce44339bb2864"
+      "size": 38712,
+      "sha256": "f55ba84d7c75742339800a6bab0c561948e0b0e2fc942421dcb7e48a53b03c7e"
     },
     {
       "path": "explore/smart-mobility/index.html",
@@ -1898,8 +1973,8 @@
     },
     {
       "path": "explore/space/index.html",
-      "size": 30391,
-      "sha256": "018b750739a49fd64629910c95234811d016014a95f7e353228ad7b929c2ccd0"
+      "size": 31131,
+      "sha256": "9e13321bb820e23bce3f426a77c9e737e62c7e22141bc12f1d173e6f30b2b892"
     },
     {
       "path": "index.html",
@@ -2052,6 +2127,11 @@
       "sha256": "5c0da5e3ae5236bba395528756b53ce0e079146e5ad342f2c6ca10b626111292"
     },
     {
+      "path": "universe/a-hurricane-season-on-one-graphics-card/index.html",
+      "size": 20947,
+      "sha256": "b8f4d9af99d42e068c3e90016f898e18e756df24c82a41fbadf4e9871b799be5"
+    },
+    {
       "path": "universe/a-power-bank-with-a-trailer-hitch/index.html",
       "size": 23601,
       "sha256": "07edc0aee0a81b30d60d05e5d65eed5e2cca3cf25dac4bff5a466990030042ab"
@@ -2075,6 +2155,11 @@
       "path": "universe/can-you-cool-a-data-center-in-space/index.html",
       "size": 19448,
       "sha256": "2e5276cf29489cbddb23c311aeef50f56bde0a323b765701a09576fc7937377b"
+    },
+    {
+      "path": "universe/can-you-hide-from-a-heat-camera/index.html",
+      "size": 23202,
+      "sha256": "9199a1eab84a7460d0a0b6cd341ddf839bdf67768fff9339077f49fc83a25cdd"
     },
     {
       "path": "universe/can-your-gps-tell-how-risky-you-drive/index.html",
@@ -2118,8 +2203,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 179015,
-      "sha256": "255ecacf231d51b73aaf543d09331274526fb6a2b0ac452b81bedd602a7e6f45"
+      "size": 186378,
+      "sha256": "f1c3c5fa8b9907f8c26014f3e7d17cfb59b88b9675a013efff8621add5966377"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2220,6 +2305,11 @@
       "path": "universe/the-coastline-that-slid-two-feet/index.html",
       "size": 21720,
       "sha256": "79ed48fa65d5a05e0e02e75dc74bddcfed5899544fc58c4891e7a4546c202123"
+    },
+    {
+      "path": "universe/the-crater-we-made-on-purpose/index.html",
+      "size": 24506,
+      "sha256": "51e39197a6e1ebb84f4a1ede0a76cb2df18a98ba74c289652931aa09f5765968"
     },
     {
       "path": "universe/the-desert-battery-made-of-liquid-air/index.html",
@@ -2388,8 +2478,8 @@
     },
     {
       "path": "universe/the-plasma-that-rides-without-a-freezer/index.html",
-      "size": 23574,
-      "sha256": "228b6460cab8c2414e04359ad644c3499875859fec238357f69720b95c1d24d3"
+      "size": 23746,
+      "sha256": "929d9a0154204ec450e18659c763be1e3e59ec70afa434498c082440a1e73bd5"
     },
     {
       "path": "universe/the-power-plant-that-drills-sideways/index.html",
@@ -2430,6 +2520,11 @@
       "path": "universe/the-robot-in-the-next-aisle/index.html",
       "size": 19718,
       "sha256": "e47beb46262982494a8877269254a20063320f04ce1b7bf0e0ef11487451c817"
+    },
+    {
+      "path": "universe/the-robot-that-landed-on-a-sunflower/index.html",
+      "size": 21994,
+      "sha256": "54163fcebbea815d7dc4edb0499960a4d37ef325f0759a000ea7a7a2d577e255"
     },
     {
       "path": "universe/the-robot-that-reads-steel-through-paint/index.html",
@@ -2592,6 +2687,11 @@
       "sha256": "f9150ffcd99a8029b7bc081d5e688eef21de1fd35f10e8da4b88b16f29fee0f4"
     },
     {
+      "path": "universe/why-the-bats-skipped-the-dimmed-lamp/index.html",
+      "size": 21542,
+      "sha256": "cb7bbfc61f1c0cc61c6477466af0052e9d71a1a52a7d26124bfb48315387422f"
+    },
+    {
       "path": "universe/why-the-robot-gave-up-its-little-finger/index.html",
       "size": 22101,
       "sha256": "f38f4d655e6b052d0120f22a67fc431e041ec95b290fd47c8c01d39beddec813"
@@ -2747,7 +2847,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "ca5d58bde71c75fdb67e57dd0034f56d8f0dda6e359f852b1b7426103ddfe5b5"
+      "sha256": "2b7aba73494861cb483071051a324aca306fff6e164e117cdb9a2eb2a4b998c8"
     },
     {
       "path": "tools/recovery-kit.mjs",

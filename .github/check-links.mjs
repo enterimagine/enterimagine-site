@@ -44,6 +44,14 @@ for (const slug of dirs) {
 // Links that fail only for cloud servers but were opened by hand and work. Listed with the date of that check;
 // they count as warnings, so a red job always means a new problem. Re-check them now and then.
 const verifiedByHand = new Map([
+  ['https://www.nature.com/articles/s41586-023-05878-z.pdf', '2026-12-25'],
+  ['https://doi.org/10.1038/s41586-026-11065-7', '2026-12-25'],
+  ['https://www.nature.com/articles/s41550-026-02946-y', '2026-12-25'],
+  ['https://www.nature.com/articles/s41598-026-53585-2', '2026-12-25'],
+  ['https://www.nature.com/articles/s41598-026-63471-6', '2026-12-25'],
+  ['https://doi.org/10.1038/s41467-025-65208-x', '2026-12-25'],
+  ['https://link.springer.com/article/10.1007/s10894-025-00491-6', '2026-12-25'],
+  ['https://iea.org/news/supply-concentration-export-restrictions-and-declining-investment-put-critical-mineral-security-at-risk', '2026-12-25'],
   ['https://ops.fhwa.dot.gov/WZ/wzdx/index.htm', '2026-12-23'],
   ['https://ops.fhwa.dot.gov/Wz/resources/facts_stats.htm', '2026-12-23'],
   ['https://news.uzh.ch/en/articles/media/2023/Drone-race.html', '2026-12-23'],
