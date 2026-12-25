@@ -109,6 +109,21 @@
       "statusCode": 404
     },
     {
+      "route": "/minds",
+      "redirect": "/who-we-are/",
+      "statusCode": 301
+    },
+    {
+      "route": "/minds/",
+      "redirect": "/who-we-are/",
+      "statusCode": 301
+    },
+    {
+      "route": "/minds/*",
+      "redirect": "/who-we-are/",
+      "statusCode": 301
+    },
+    {
       "route": "/collective-minds/idea/*",
       "rewrite": "/collective-minds/idea/index.html"
     },

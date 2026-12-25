@@ -103,6 +103,12 @@ export const episodeCapabilities = {
     capability('emerging','Robots that find and seal cracks','Small trials in England; rules still limit machines working alone on public roads.'),
     capability('emerging','Self-healing asphalt','Test stretches and labs; not yet across whole cities.'),
     capability('imagined','A repair loop that seals every crack before it becomes a pothole','An IMAGINE scenario, not an existing service; money and crews still decide what gets fixed.')
+  ],
+  'when-roads-talk-back': [
+    capability('established','Roadworks trailers that radio warnings to approaching cars','About a thousand on German motorways.'),
+    capability('established','Cars that receive and pass on hazard warnings','More than two million Volkswagens, up to 800 meters away.'),
+    capability('emerging','Pooled hazard alerts between carmakers and road authorities','Shared across Europe; many warnings still stay inside one brand’s cloud.'),
+    capability('imagined','A fully connected road where every warning arrives before the danger','An IMAGINE scenario, not an existing service; trust, privacy and coverage are real challenges.')
   ]
 };
 
@@ -116,7 +122,7 @@ export const intersections = [
 ];
 export const futureEpisodeCategories = ['energy','biotech','smart-mobility','robotics','space'];
 export const hubDefinitions = [
-  { kind:'hubs', entity:{id:'minds',name:'Meet the Minds',path:'/minds/',description:'Five minds. Five perspectives. One shared curiosity about where technology could take us.'} },
+  { kind:'hubs', entity:{id:'minds',name:'Who we are',path:'/who-we-are/',description:'The Founding Minds: a group of technology enthusiasts who want to future-proof the way we live, by connecting the technologies we already have.'} },
   { kind:'hubs', entity:{id:'explore',name:'Explore the Universe',path:'/explore/',description:'Nine technology domains. Countless human possibilities. Discover the connections that could shape what comes next.'} },
   { kind:'hubs', entity:{id:'episodes',name:'Episodes',path:'/episodes/',description:'What If? explorations where technology, imagination and human possibility meet.'} }
 ];

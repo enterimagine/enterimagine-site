@@ -4,7 +4,7 @@
 // the passkeys' public keys (no biometrics ever leave the device), and a verified email address, kept
 // encrypted (AES-256-GCM) with a keyed hash for look-ups. No password, no IP address.
 // The email lets members sign in with a one-time link (lost device, or a device without passkeys) and,
-// if they wish, receive a notice when a founding mind replies.
+// if they wish, receive a notice when the Founding Minds reply.
 import { createHash, createHmac, createCipheriv, createDecipheriv, randomBytes, timingSafeEqual } from 'node:crypto';
 import { generateRegistrationOptions, verifyRegistrationResponse, generateAuthenticationOptions, verifyAuthenticationResponse } from '@simplewebauthn/server';
 import { odataString } from './table.js';
@@ -32,7 +32,7 @@ export function validateProfile(input) {
   if (!input || typeof input !== 'object') return { error: 'Please fill in the form again.' };
   const displayName = clean(input.displayName), whatIf = clean(input.whatIf);
   if (displayName.length < MEMBER_LIMITS.nameMin || displayName.length > MEMBER_LIMITS.nameMax) return { error: `Choose a display name of ${MEMBER_LIMITS.nameMin} to ${MEMBER_LIMITS.nameMax} characters.` };
-  if (!/^[\p{L}\p{M}0-9 ._'’-]+$/u.test(displayName)) return { error: 'Display name: use only letters, numbers, spaces and the signs . - _ \' (for example Sam_K or Maya-23).' };
+  if (!/^[\p{L}\p{M}0-9 ._'’-]+$/u.test(displayName)) return { error: 'Display name: use only letters, numbers, spaces and the signs . - _ \' (for example Sam_K or Nova-23).' };
   if (whatIf.length > MEMBER_LIMITS.whatIfMax) return { error: `Please keep your What If? under ${MEMBER_LIMITS.whatIfMax} characters.` };
   if (LINKISH.test(displayName) || LINKISH.test(whatIf)) return { error: 'Please leave out links and email addresses.' };
   const domains = Array.isArray(input.domains) ? [...new Set(input.domains.map(String))] : [];
@@ -188,7 +188,7 @@ export function createMemberHandlers(store, { secret, now = () => Date.now(), ch
       const options = await generateRegistrationOptions({ rpName: 'IMAGINE Collective Minds', rpID: g.site.rpID, userName: p.value.displayName,
         userDisplayName: p.value.displayName, userID: Buffer.from(memberId), attestationType: 'none',
         authenticatorSelection: { residentKey: 'required', userVerification: 'preferred' }, timeout: 120000 });
-      // Optional: also share the card's What If? as an idea, so it goes to idea review and can get a founding mind's reply.
+      // Optional: also share the card's What If? as an idea, so it goes to idea review and can get a reply from the Founding Minds.
       const share = g.body.shareIdea === true && p.value.whatIf.length >= 15 ? 1 : 0;
       return json(200, { options, token: challengeToken('join', options.challenge, { m: memberId, prof: p.value, e: seal(email), s: share }) });
     },
@@ -314,14 +314,14 @@ export function createMemberHandlers(store, { secret, now = () => Date.now(), ch
       return json(200, { ok: true });
     },
 
-    // Called by the idea handlers when a founding mind replies to a member's idea.
+    // Called by the idea handlers when the Founding Minds reply to a member's idea.
     async notifyReply(idea, siteOrigin) {
       if (!mailer || !idea.memberId) return;
       const member = await store.get(MEMBERS, PK, idea.memberId);
       if (!member || !member.emailVerified || member.notifyReplies === false) return;
       const email = unseal(member.emailEnc);
       if (!email) return;
-      const founder = MINDS[idea.replyMind]?.name || 'A founding mind';
+      const founder = 'The Founding Minds';
       const base = siteOrigin || 'https://enterimagine.com';
       await mailer({ to: email, ...emails.reply(founder, idea.text, base + '/collective-minds/member/', base + '/collective-minds/member/?unsubscribe=' + encodeURIComponent(unsubscribeToken(member.RowKey))) });
     },

@@ -1,4 +1,4 @@
-// Idea page: one published idea, the founding mind's reply (pinned) and the conversation between members.
+// Idea page: one published idea, the Founding Minds' reply (pinned) and the conversation between members.
 // Talks only to this site's own /api. Stores nothing in the browser.
 import './page-main.js';
 
@@ -60,7 +60,7 @@ function ideaHtml(idea, cfg, state) {
     `<p class="cm-idea-meta"><span>Shared by ${esc(idea.name || 'A Collective Mind')}</span>${idea.approvedAt ? `<span>${esc(monthYear(idea.approvedAt))}</span>` : ''}</p>` +
     `<p class="cm-idea-themes">${idea.themes.filter(t => byId[t]).map(t => `<a href="${esc(byId[t].path)}">${esc(byId[t].name)}</a>`).join('')}</p>` +
     `<p class="cm-spark-row">${spark}</p>` +
-    (f ? `<div class="cm-idea-reply idea-pinned"><img src="${esc(f.portrait)}" alt="" width="40" height="50" loading="lazy" decoding="async"><div><p class="cm-reply-by">Pinned · Reply from <a href="${esc(f.path)}">${esc(f.name)}</a> · ${esc(f.role)}</p><p class="cm-reply-text">${esc(idea.reply.text)}</p><p class="cm-help">Written with AI assistance and approved by IMAGINE. The founding minds are IMAGINE characters.</p></div></div>` : '');
+    (f ? `<div class="cm-idea-reply idea-pinned"><span class="cm-reply-mark" aria-hidden="true">FM</span><div><p class="cm-reply-by">Pinned · Reply from the Founding Minds · <a href="${esc(f.path)}">${esc(f.name)}</a></p><p class="cm-reply-text">${esc(idea.reply.text)}</p><p class="cm-help">Written with AI assistance and approved by IMAGINE. The founding minds are IMAGINE characters.</p></div></div>` : '');
 }
 
 export function initializeIdeaPage(doc = document, loc = location) {

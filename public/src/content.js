@@ -1,12 +1,6 @@
-import { daliVisual } from './character-assets.js';
 // Local, self-hosted assets (no third-party image hosts).
 export const assets = {
-  hero: daliVisual.hero,
-  dali: daliVisual.portrait,
-  sofia: '/assets/minds/sofia.webp',
-  leo: '/assets/minds/leo.webp',
-  maya: '/assets/minds/maya.webp',
-  ethan: '/assets/minds/ethan.webp',
+  hero: '/assets/hero-skyline.webp',
   'ai-data': '/assets/technology/ai-data.webp',
   'quantum-computing': '/assets/technology/quantum-computing.webp',
   energy: '/assets/technology/energy.webp',
@@ -19,18 +13,19 @@ export const assets = {
 };
 const episodeId = 'when-gpus-meet-quantum-computing';
 export const characters = [
-  { id: 'dali', name: 'Dali', role: 'The Systems Thinker', tagline: 'Connects the systems.', focus: ['Smart Mobility', 'Energy', 'Future Systems'], description: 'Connects technology, infrastructure and human needs to see the bigger picture.', perspective: 'What happens when technologies stop evolving separately and start working as one system?', technologies: ['smart-mobility', 'energy', 'smart-cities'], episodes: ['when-mobility-meets-energy', 'when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves'] },
-  { id: 'sofia', name: 'Sofia', role: 'The Intelligence Architect', tagline: 'Explores intelligence.', focus: ['AI', 'Data', 'Digital Intelligence'], description: 'Explores how intelligence, data and human creativity can work together to expand what is possible.', perspective: 'What happens when AI stops being just a tool and becomes a partner in how we think, create and solve problems?', technologies: ['ai-data', 'robotics', 'innovation'], episodes: [episodeId, 'when-data-centers-heat-our-homes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves'] },
-  { id: 'leo', name: 'Leo', role: 'The Quantum Explorer', tagline: 'Tests the science.', focus: ['Quantum Computing', 'Advanced Science', 'Future Computing'], description: 'Looks beyond the limits of classical computing to explore entirely new ways of solving the impossible.', perspective: 'What becomes possible when computing is no longer limited by the rules we know today?', technologies: ['quantum-computing', 'space'], episodes: [episodeId] },
-  { id: 'maya', name: 'Maya', role: 'The Life Innovator', tagline: 'Considers life and humanity.', focus: ['Biotech', 'Health', 'Human Longevity'], description: 'Explores how science and technology can help us live longer, healthier lives while working with nature rather than against it.', perspective: 'What happens when we learn not only to treat disease, but to understand and redesign the biology of life itself?', technologies: ['biotech'], episodes: ['when-the-city-breathes'] },
-  { id: 'ethan', name: 'Ethan', role: 'The Challenger', tagline: 'Challenges the assumptions.', focus: ['Risk & Ethics', 'Economics & Scalability', 'Technology Adoption', 'Critical Thinking'], description: 'Challenges assumptions and brings a practical perspective to ambitious ideas. He questions assumptions, exposes trade-offs and tests whether an idea can work responsibly in the real world.', perspective: 'But what are we missing?', technologies: ['innovation'], episodes: [episodeId, 'when-mobility-meets-energy', 'when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves'] }
-].map(character => ({ ...character, portrait: assets[character.id], path: '/minds/' + character.id + '/' }));
+  { id: 'dali', slug: 'connect-the-systems', name: "Connect the systems", role: 'Lens', tagline: "Connects the systems.", focus: ['Smart Mobility', 'Energy', 'Future Systems'], description: "Looks at how technology, infrastructure and human needs work together as one system.", perspective: "What happens when technologies stop working alone?", technologies: ['smart-mobility', 'energy', 'smart-cities'], episodes: ['when-mobility-meets-energy', 'when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves', 'when-roads-talk-back'] },
+  { id: 'sofia', slug: 'explore-intelligence', name: "Explore intelligence", role: 'Lens', tagline: "Explores intelligence.", focus: ['AI', 'Data', 'Digital Intelligence'], description: "Looks at how intelligence, data and human creativity can work together to help people think and decide better.", perspective: "How can AI and data help people think and decide better?", technologies: ['ai-data', 'robotics', 'innovation'], episodes: [episodeId, 'when-data-centers-heat-our-homes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves', 'when-roads-talk-back'] },
+  { id: 'leo', slug: 'push-the-science', name: "Push the science", role: 'Lens', tagline: "Pushes the science.", focus: ['Quantum Computing', 'Advanced Science', 'Future Computing'], description: "Looks beyond the limits of today\u2019s computing and science, following the evidence.", perspective: "What becomes possible beyond the limits we know today?", technologies: ['quantum-computing', 'space'], episodes: [episodeId] },
+  { id: 'maya', slug: 'care-for-life', name: "Care for life", role: 'Lens', tagline: "Cares for life.", focus: ['Biotech', 'Health', 'Human Longevity'], description: "Looks at health, biology and life itself, working with nature rather than against it.", perspective: "How do we live longer, healthier lives, with nature rather than against it?", technologies: ['biotech'], episodes: ['when-the-city-breathes'] },
+  { id: 'ethan', slug: 'challenge-the-idea', name: "Challenge the idea", role: 'Lens', tagline: "Challenges the assumptions.", focus: ['Risk & Ethics', 'Economics & Scalability', 'Technology Adoption', 'Critical Thinking'], description: "Questions assumptions, exposes trade-offs and tests whether an idea can work responsibly in the real world.", perspective: "But what are we missing?", technologies: ['innovation'], episodes: [episodeId, 'when-mobility-meets-energy', 'when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves', 'when-roads-talk-back'] }
+].map(character => ({ ...character, portrait: null, path: '/who-we-are/#' + character.slug }));
+// The Founding Minds are an idea, not five people: each former character is now one of five lenses (decided 26 Dec 2026).
 
 // Broad editorial labels, not predictions of deployment dates.
 const domain = (id, name, shortDescription, characters, relatedTechnologies, maturity, horizon) => ({
   id, name, shortDescription, description: shortDescription, image: assets[id],
   characters, relatedTechnologies, maturity, horizon,
-  episodes: ({ 'ai-data': [episodeId, 'when-data-centers-heat-our-homes', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road'], 'quantum-computing': [episodeId], energy: ['when-mobility-meets-energy', 'when-stations-become-a-network', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'the-city-we-build-for-our-children'], 'smart-mobility': ['when-mobility-meets-energy', 'when-parking-goes-underground', 'when-cars-feel-the-road'], 'smart-cities': ['when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves'], biotech: ['when-the-city-breathes'], robotics: ['when-nothing-goes-to-waste', 'when-roads-repair-themselves'], innovation: ['when-nothing-goes-to-waste', 'when-roads-repair-themselves'] })[id] || [],
+  episodes: ({ 'ai-data': [episodeId, 'when-data-centers-heat-our-homes', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-talk-back'], 'quantum-computing': [episodeId], energy: ['when-mobility-meets-energy', 'when-stations-become-a-network', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'the-city-we-build-for-our-children'], 'smart-mobility': ['when-mobility-meets-energy', 'when-parking-goes-underground', 'when-cars-feel-the-road', 'when-roads-talk-back'], 'smart-cities': ['when-stations-become-a-network', 'when-parking-goes-underground', 'when-data-centers-heat-our-homes', 'when-the-city-breathes', 'when-nothing-goes-to-waste', 'the-city-we-build-for-our-children', 'when-cars-feel-the-road', 'when-roads-repair-themselves', 'when-roads-talk-back'], biotech: ['when-the-city-breathes'], robotics: ['when-nothing-goes-to-waste', 'when-roads-repair-themselves'], innovation: ['when-nothing-goes-to-waste', 'when-roads-repair-themselves'] })[id] || [],
   path: '/explore/' + id + '/'
 });
 export const technologies = [
@@ -59,7 +54,7 @@ export const episodes = [{
   applications: ['Drug discovery', 'Materials science', 'Optimization', 'Energy systems', 'Climate modeling', 'AI / scientific discovery'],
   currentReality: 'GPUs support AI and scientific computing. Quantum computing remains an emerging field, and hybrid approaches are being explored.',
   futurePossibility: 'Could hybrid systems help us discover better medicines, new materials or more efficient energy systems?',
-  realismNotes: 'Ethan asks: where would a quantum approach offer a useful advantage, and what would it cost? Error correction, scale, economics, adoption and ethics all matter. These applications are possibilities to explore, not promised breakthroughs.',
+  realismNotes: 'Where would a quantum approach offer a useful advantage and what would it cost? Error correction, scale, economics, adoption and ethics all matter. These applications are possibilities to explore, not promised breakthroughs.',
   whatIfQuestion: 'What if different ways of computing could open new possibilities for human wellbeing?',
   artwork: '/assets/episodes/when-gpus-meet-quantum-computing.webp',
   artworkAlt: 'Illustrative GPU server racks linked by streams of light to a quantum computer, from IMAGINE Episode 001',
@@ -511,9 +506,62 @@ export const episodes = [{
   },
   "relatedEpisodes": [
     "when-cars-feel-the-road",
-    "the-city-we-build-for-our-children"
+    "when-roads-talk-back"
   ],
   "path": "/episodes/when-roads-repair-themselves/"
+},
+{
+  "id": "when-roads-talk-back",
+  "slug": "when-roads-talk-back",
+  "number": 11,
+  "title": "When Roads Talk Back",
+  "hook": "What if the road could warn you before you see the danger?",
+  "summary": "The road learned to see, then to heal. Episode 011 continues the road network arc: roadworks, cars and traffic lights that talk to each other, so a warning reaches you before the danger does.",
+  "videoProvider": "youtube",
+  "videoId": "YfFTTyjFn88",
+  "videoUrl": "https://youtu.be/YfFTTyjFn88",
+  "status": "Published on YouTube",
+  "artwork": "/assets/episodes/when-roads-talk-back.webp",
+  "artworkAlt": "Illustrative empty street at night where glowing rings spread across the asphalt like a signal, from IMAGINE Episode 011",
+  "perspectiveLabel": "Lenses",
+  "characters": [
+    "dali",
+    "sofia"
+  ],
+  "supportingCharacters": [
+    "ethan"
+  ],
+  "technologies": [
+    "smart-mobility",
+    "smart-cities",
+    "ai-data"
+  ],
+  "classification": {
+    "maturity": "Roadside radios and car-to-car warnings exist; the fully connected road is a concept",
+    "horizon": "Today and future possibilities"
+  },
+  "applications": [
+    "Roadworks warnings by radio",
+    "Car-to-car hazard alerts",
+    "Shared slippery-road alerts",
+    "Green lights ahead for ambulances"
+  ],
+  "currentReality": "On German motorways, about a thousand roadworks trailers carry small radios that warn approaching cars directly, with no internet needed. More than two million Volkswagens can hear those warnings and pass on their own, up to 800 meters away.",
+  "futurePossibility": "Could the live road map talk back: suspension ready for the pothole, a gentle slowdown before the ice and a school street that warns of a child behind a parked bus?",
+  "realismNotes": "Europe's roadside radios and the US choice of C-V2X use different systems and many warnings still stay inside one brand's own cloud. Every message must be trusted so no one can fake a red light, location data must stay anonymous and coverage is still patchy. The fully connected road is an IMAGINE scenario, not an existing service.",
+  "whatIfQuestion": "What if the road could warn you before you see the danger?",
+  "musicCredit": {
+    "attribution": "“Discovery” by Scott Buckley. Released under Creative Commons Attribution 4.0 International (CC BY 4.0).",
+    "website": "https://www.scottbuckley.com.au/",
+    "trackUrl": "https://www.scottbuckley.com.au/library/discovery/",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "adaptation": "Music excerpt edited, ducked beneath narration, and faded."
+  },
+  "relatedEpisodes": [
+    "when-roads-repair-themselves",
+    "when-cars-feel-the-road"
+  ],
+  "path": "/episodes/when-roads-talk-back/"
 }];
 export const characterById = Object.fromEntries(characters.map(item => [item.id, item]));
 export const technologyById = Object.fromEntries(technologies.map(item => [item.id, item]));

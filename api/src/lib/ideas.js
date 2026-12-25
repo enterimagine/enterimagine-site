@@ -28,7 +28,7 @@ export function validateSubmission(input, now = Date.now()) {
   if (text.length > LIMITS.textMax) return { error: `Please keep your idea under ${LIMITS.textMax} characters.` };
   if (LINKISH.test(text) || LINKISH.test(name)) return { error: 'Please leave out links and email addresses.' };
   if (name.length > LIMITS.nameMax) return { error: `Please keep the name under ${LIMITS.nameMax} characters.` };
-  if (name && !/^[\p{L}\p{M}0-9 ._'’-]+$/u.test(name)) return { error: 'Display name: use only letters, numbers, spaces and the signs . - _ \' (for example Sam_K or Maya-23).' };
+  if (name && !/^[\p{L}\p{M}0-9 ._'’-]+$/u.test(name)) return { error: 'Display name: use only letters, numbers, spaces and the signs . - _ \' (for example Sam_K or Nova-23).' };
   const themes = Array.isArray(input.themes) ? [...new Set(input.themes.map(String))] : [];
   if (!themes.length || themes.length > 3 || themes.some(t => !THEMES.includes(t))) return { error: 'Please choose one to three themes.' };
   if (input.consent !== true) return { error: 'Please confirm that your idea and display name may be shown publicly.' };
@@ -42,12 +42,12 @@ const publicIdea = e => ({ id: e.RowKey, text: e.text, name: e.name || '', theme
 const moderatorView = e => ({ ...publicIdea(e), status: e.status, createdAt: e.createdAt,
   ...(e.draftedAt ? { draft: { recommendation: e.draftRecommendation, reason: e.draftReason, mind: e.draftMind, reply: e.draftReply || '', at: e.draftedAt } } : {}) });
 
-// A moderator-written or edited reply: plain text, no links, signed by one of the five founding minds.
+// A moderator-written or edited reply: plain text, no links, signed by the Founding Minds through one of their five lenses.
 export function validateReply(input) {
   if (input == null || input === '') return { value: null };
   const mind = String(input.mind || ''), text = clean(input.text);
   if (!text) return { value: null };
-  if (!MINDS[mind]) return { error: 'Choose which founding mind signs the reply.' };
+  if (!MINDS[mind]) return { error: 'Choose the lens the Founding Minds reply from.' };
   if (text.length > REPLY_MAX) return { error: `Please keep the reply under ${REPLY_MAX} characters.` };
   if (LINKISH.test(text)) return { error: 'Please leave links out of the reply.' };
   return { value: { mind, text } };

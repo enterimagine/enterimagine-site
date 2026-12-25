@@ -1,5 +1,5 @@
 import { technologies, characterById, technologyById, episodes } from './content.js';
-import { escapeHtml as e, image } from './components.js';
+import { escapeHtml as e, lensIcon, image } from './components.js';
 import { universeLink, capabilityList } from './universe-components.js';
 import { innovationLens } from './what-if-data.js';
 
@@ -18,14 +18,14 @@ export function technologySelector() {
 export function mindAttribution(ids) {
   return '<div class="scenario-minds">'+ids.map(id=>{
     const mind=characterById[id];
-    return '<a class="scenario-mind" href="'+e(mind.path)+'">'+image(mind.portrait,mind.name+' — '+mind.role)+
-      '<span><strong>'+e(mind.name)+'</strong><span>'+e(mind.role)+'</span></span></a>';
+    return '<a class="scenario-mind scenario-lens" href="'+e(mind.path)+'"><span class="lens-mark">'+lensIcon(id)+'</span>'+
+      '<span><strong>'+e(mind.name)+'</strong><span>'+e(mind.perspective)+'</span></span></a>';
   }).join('')+'</div>';
 }
 function selectedLinks(result) {
   const groups=[
     ['Related technologies',result.selected.map(id=>universeLink('technologies',technologyById[id]))],
-    ['Related minds',result.minds.map(id=>universeLink('characters',characterById[id]))],
+    ['Lenses',result.minds.map(id=>universeLink('characters',characterById[id]))],
     ['Related episodes',(result.scenario?.relatedEpisodes || []).map(id=>universeLink('episodes',episodes.find(episode=>episode.id===id)))]
   ];
   return '<section class="scenario-section universe-connections"><h3>Connected in the Universe</h3><div class="universe-link-groups">'+groups.filter(([,links])=>links.length).map(([label,links])=>
@@ -38,14 +38,14 @@ export function scenarioResult(result) {
   const lens=result.lens ? '<aside class="innovation-lens"><h3>'+e(innovationLens.title)+'</h3><p>'+e(innovationLens.description)+'</p></aside>' : '';
   if (result.kind!=='curated') return '<article class="scenario-panel">'+header+'<h2 id="scenario-heading">'+e(result.kind==='lens'?innovationLens.title:'This intersection has not been explored yet.')+'</h2>'+
     '<p>'+e(result.kind==='lens'?innovationLens.standalone:'A future What If? exploration could begin here. Explore the selected technologies and their perspectives below.')+'</p>'+
-    (result.kind==='unknown'?lens:'')+resultSection('The Minds',mindAttribution(result.minds),'Perspectives for this intersection')+selectedLinks(result)+'</article>';
+    (result.kind==='unknown'?lens:'')+resultSection('The lenses',mindAttribution(result.minds),'How the Founding Minds look at this intersection')+selectedLinks(result)+'</article>';
   const scenario=result.scenario;
   return '<article class="scenario-panel">'+header+'<p class="eyebrow">What If?</p><h2 id="scenario-heading">'+e(scenario.question)+'</h2>'+lens+
     resultSection('Why it matters',paragraphs(scenario.whyItMatters))+
     '<div class="reality-grid">'+resultSection('Current Reality',paragraphs([scenario.currentReality]),'What exists today')+
       resultSection('Future Possibility',paragraphs([scenario.futurePossibility]),'What could become possible')+'</div>'+
-    resultSection('The Minds',mindAttribution(result.minds),'Different perspectives. Shared curiosity.')+
-    (result.minds.includes('ethan')?resultSection('Ethan’s Reality Check','<blockquote>'+e(scenario.realityCheck)+'</blockquote>','Ambition, tested'):'')+
+    resultSection('The lenses',mindAttribution(result.minds),'Different lenses. Shared curiosity.')+
+    (result.minds.includes('ethan')?resultSection('The Reality Check','<blockquote>'+e(scenario.realityCheck)+'</blockquote>','Ambition, tested'):'')+
     resultSection('Maturity',capabilityList(scenario.maturity)+'<p class="classification-note"><a href="/explore/#maturity">Read the four classifications</a>. Labels describe the named capability, not the whole field.</p>')+
     selectedLinks(result)+(scenario.sources?.length?resultSection('Go deeper','<ul class="source-links">'+scenario.sources.map(source=>'<li><a href="'+e(source.url)+'">'+e(source.title)+'</a></li>').join('')+'</ul>','Primary sources'):'')+'</article>';
 }

@@ -85,7 +85,7 @@ export function initializeMember(root = document) {
       const status = i.status === 'approved' ? 'Published' : 'Waiting for review';
       const f = i.reply && mind[i.reply.mind];
       return `<article class="cm-idea-card" data-idea="${esc(i.id)}"><p class="cm-idea-text">${esc(i.text)}</p><p class="cm-idea-meta"><span>${status}</span>${i.status === 'approved' ? `<span>✦ ${i.sparks} spark${i.sparks === 1 ? '' : 's'}</span>` : ''}</p>` +
-        (f ? `<div class="cm-idea-reply">${f.portrait ? `<img src="${esc(f.portrait)}" alt="" width="40" height="50" loading="lazy" decoding="async">` : '<span></span>'}<div><p class="cm-reply-by">${i.reply.isNew ? '<span class="member-new">New</span> ' : ''}Reply from ${esc(f.name)} · ${esc(f.role)}</p><p class="cm-reply-text">${esc(i.reply.text)}</p></div></div>` : '') +
+        (f ? `<div class="cm-idea-reply"><span class="cm-reply-mark" aria-hidden="true">FM</span><div><p class="cm-reply-by">${i.reply.isNew ? '<span class="member-new">New</span> ' : ''}Reply from the Founding Minds · ${esc(f.name)}</p><p class="cm-reply-text">${esc(i.reply.text)}</p></div></div>` : '') +
         `<p><button class="text-link" type="button" data-remove-idea>Remove this idea</button></p></article>`;
     }).join('') : '<p class="cm-help">You have not shared an idea yet.</p>';
     const responses = Array.isArray(data.responses) ? data.responses : [];
@@ -99,7 +99,7 @@ export function initializeMember(root = document) {
     const onFile = m.emailOnFile !== false;
     $('[data-email-banner-text]').textContent = onFile
       ? 'Please confirm your email address with the link we sent you. Your card goes to review once it is confirmed and the email lets you sign in again if you lose this device.'
-      : 'Please add an email address to your card. We send a link to confirm it; it lets you sign in again if you lose this device and, if you wish, tells you when a founding mind replies. It is never shown on your card.';
+      : 'Please add an email address to your card. We send a link to confirm it; it lets you sign in again if you lose this device and, if you wish, tells you when the Founding Minds reply. It is never shown on your card.';
     $('[data-resend-box]').hidden = !onFile;
     $('[data-add-email-form]').hidden = onFile;
     $('[data-email-status]').textContent = m.emailVerified ? 'Your email address is confirmed. We use it only for sign-in links and, if you wish, reply notices. It is never shown on your card.' : 'Your email address is not confirmed yet.';

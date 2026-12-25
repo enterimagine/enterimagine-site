@@ -4,7 +4,7 @@ import './page-main.js';
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' }); };
-export const FOUNDERS = [['dali', 'Dali · The Systems Thinker'], ['sofia', 'Sofia · The Intelligence Architect'], ['leo', 'Leo · The Quantum Explorer'], ['maya', 'Maya · The Life Innovator'], ['ethan', 'Ethan · The Challenger']];
+export const FOUNDERS = [['dali', 'The Founding Minds · Connect the systems'], ['sofia', 'The Founding Minds · Explore intelligence'], ['leo', 'The Founding Minds · Push the science'], ['maya', 'The Founding Minds · Care for life'], ['ethan', 'The Founding Minds · Challenge the idea']];
 const BY_THEME = { energy: 'dali', 'smart-mobility': 'dali', 'smart-cities': 'dali', 'ai-data': 'sofia', robotics: 'sofia', innovation: 'sofia', 'quantum-computing': 'leo', space: 'leo', biotech: 'maya' };
 export const suggestedFounder = themes => BY_THEME[themes[0]] || 'sofia';
 const REPLY_MAX = 500;
@@ -22,7 +22,7 @@ function replyEditor(i, agent) {
   const current = i.status === 'approved' ? i.reply : (i.draft && i.draft.reply ? { mind: i.draft.mind, text: i.draft.reply } : null);
   const mind = current?.mind || (i.draft?.mind) || suggestedFounder(i.themes), text = current?.text || '';
   return `<div class="mod-reply"><label class="mod-reply-label" for="r-${esc(i.id)}">Reply from</label>` +
-    `<select data-reply-mind aria-label="Founding mind who signs the reply">${FOUNDERS.map(([id, label]) => `<option value="${id}"${id === mind ? ' selected' : ''}>${esc(label)}</option>`).join('')}</select>` +
+    `<select data-reply-mind aria-label="Lens that signs the reply">${FOUNDERS.map(([id, label]) => `<option value="${id}"${id === mind ? ' selected' : ''}>${esc(label)}</option>`).join('')}</select>` +
     `<textarea id="r-${esc(i.id)}" data-reply-text rows="3" maxlength="${REPLY_MAX}" placeholder="Optional reply shown under the idea">${esc(text)}</textarea>` +
     `<p class="cm-help" data-reply-count>${text.length} / ${REPLY_MAX}</p></div>`;
 }

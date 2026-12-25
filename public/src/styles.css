@@ -690,3 +690,72 @@ button.text-link{background:none;border:0;padding:0;color:var(--cyan);text-decor
 @media (max-width:760px){.idea-frame .cm-comments{padding:12px 10px 14px 12px}.idea-frame .cm-comment{padding:12px}}
 .article-hero.idea-hero{max-width:1100px;width:100%}
 .cm-idea-card,.idea-frame{border:4px solid var(--warm);border-radius:10px}
+/* Founding Minds as a concept (26 Dec 2026): five lenses instead of five portraits. */
+.hero-image{aspect-ratio:1920/422;object-fit:cover;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+.lens-icon{width:36px;height:36px;color:var(--cyan);display:block}
+.lens-challenge .lens-icon,.lens-mark .lens-icon.is-warm{color:var(--warm)}
+.lens-mark{display:flex;align-items:center;justify-content:center}
+.lens-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.lens-card{padding:24px;gap:14px}
+.lens-card .lens-mark{justify-content:flex-start}
+.lens-card .card-copy{padding:0}
+.lens-card .mind-question{color:var(--muted);font-size:.95rem;line-height:1.55;margin:0}
+.lens-card .focus{color:var(--muted);font-size:.8rem;margin-top:auto;padding-top:12px}
+.lens-challenge{border-color:var(--warm)}
+.lens-more{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:28px;color:var(--muted);font-size:.9rem}
+.button-outline{background:transparent;color:var(--cyan)}
+.button-outline:hover{background:rgba(141,228,239,.12)}
+.who-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px 72px}
+.who-intro h2{font-size:clamp(2rem,4vw,2.9rem);line-height:1.1}
+.connect-compare{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.compare-card{background:var(--surface);border:1px solid var(--line);padding:26px}
+.compare-card p:last-child{margin:16px 0 0;color:var(--muted)}
+.compare-card.is-connected{border-color:var(--cyan);background:#0d2733}
+.compare-card.is-connected p:last-child{color:var(--text)}
+.compare-chips{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.compare-chips li{border:1px dashed #5d7380;color:var(--muted);border-radius:999px;padding:7px 14px;font-size:.88rem}
+.is-connected .compare-chips{gap:12px 0}
+.is-connected .compare-chips li{border:1px solid var(--cyan);color:var(--text);position:relative;margin-right:16px}
+.is-connected .compare-chips li:not(:last-child)::after{content:"";position:absolute;left:100%;top:50%;width:17px;height:2px;background:var(--cyan)}
+.mission-band{background:#0d2733;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mission-band .section{padding-top:56px;padding-bottom:56px}
+.mission-statement{color:var(--text);font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.3;font-weight:500;max-width:1000px;margin:10px 0 0}
+.who-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px}
+.who-grid h2{font-size:1.3rem;margin:8px 0}
+.who-grid p{color:var(--muted)}
+.who-number{font-size:2.5rem;font-weight:300;color:var(--cyan)}
+.lens-list{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.lens-row{display:grid;grid-template-columns:44px minmax(180px,240px) minmax(0,1fr) minmax(0,280px);gap:12px 28px;align-items:center;background:var(--surface);border:1px solid var(--line);padding:20px 24px;scroll-margin-top:110px}
+.lens-row h3{margin:0;font-size:1.15rem}
+.lens-row .mind-question{margin:0}
+.lens-row .lens-themes{margin:0;color:var(--muted);font-size:.88rem}
+.lens-row:target{border-color:var(--cyan);box-shadow:0 0 0 2px rgba(141,228,239,.35)}
+.bridge{display:flex;flex-wrap:wrap;gap:16px;align-items:stretch;margin-top:26px}
+.bridge-card{flex:1 1 240px;background:var(--surface);border:1px solid var(--line);padding:24px}
+.bridge-card p:last-child{color:var(--muted);margin-bottom:0}
+.bridge-center{border:2px solid var(--cyan);background:#0d2733}
+.bridge-center p:last-child{color:var(--text)}
+.bridge-arrow{flex:0 0 40px;display:flex;align-items:center;justify-content:center;color:var(--cyan);font-size:1.6rem}
+.bridge-ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:16px}
+.bridge-ways article{background:var(--surface);border:1px solid var(--line);padding:24px}
+.bridge-ways p{color:var(--muted);margin-bottom:0}
+.challenger .lens-mark{width:120px;height:120px;border:2px solid var(--warm);border-radius:16px}
+.challenger .lens-mark .lens-icon{width:56px;height:56px;color:var(--warm)}
+.scenario-lens .lens-mark{width:56px;height:56px;flex-shrink:0;border:1px solid var(--line);border-radius:12px}
+.cm-lens .cm-founder-frame{fill:#0d2733;stroke:var(--cm-cyan);stroke-width:2}
+.cm-lens .cm-founder-name{font-size:15px;font-weight:650;fill:var(--cm-cyan)}
+.cm-lens-challenge .cm-founder-frame{stroke:var(--warm)}
+.cm-lens-challenge .cm-founder-name{fill:var(--warm)}
+.cm-hub circle{fill:#07121b;stroke:var(--cm-cyan);stroke-width:2.5}
+.cm-hub .cm-centre-label{fill:var(--cm-white);font-size:18px;font-weight:700;letter-spacing:0}
+.cm-hub-kicker{fill:var(--cm-cyan);font-size:11px;letter-spacing:3px}
+.cm-key-hub{border:2px solid var(--cm-cyan);border-radius:50%}
+.cm-mobile-lens-icon .lens-icon{width:30px;height:30px;margin:0 auto}
+.cm-lens-card{align-items:center}
+.cm-lens-icon{flex-shrink:0}
+.cm-lens-challenge{border-color:var(--warm)}
+.cm-reply-mark{width:40px;height:40px;flex-shrink:0;border:1.5px solid var(--cyan);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:700;color:var(--cyan)}
+@media(max-width:1100px){.lens-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.who-intro{grid-template-columns:1fr}.lens-row{grid-template-columns:44px minmax(0,1fr)}.lens-row .mind-question,.lens-row .lens-themes{grid-column:2}.bridge-arrow{flex-basis:100%;transform:rotate(90deg)}}
+@media(max-width:700px){.lens-grid{grid-template-columns:1fr}.lens-card{flex-direction:row;align-items:flex-start}}
+.cm-mobile-founder{width:98px;min-height:80px;font-size:.72rem;line-height:1.25;text-align:center;padding:8px 6px}

@@ -15,8 +15,8 @@ async function api(path, options = {}) {
   return { ok: res.ok, status: res.status, body };
 }
 
-// Geometry of the desktop network (viewBox 1100 x 760): theme pills are 210 x 44, founder cards 118 x 144.
-const CENTRE = [550, 340], PILL = [105, 22], CARD = [59, 72], GAP = 12;
+// Geometry of the desktop network (viewBox 1100 x 760): theme pills are 210 x 44, lens boxes 164 x 52.
+const CENTRE = [550, 340], PILL = [105, 22], CARD = [82, 26], GAP = 12;
 const inside = ([x, y], [cx, cy], [hw, hh], pad) => Math.abs(x - cx) < hw + pad && Math.abs(y - cy) < hh + pad;
 
 // Place a reviewed idea as a dot just outside its first theme's pill, on the side facing away from the
@@ -35,7 +35,7 @@ export function placeIdea(idea, themes, index, founders = []) {
   const outward = Math.atan2(ty - CENTRE[1], tx - CENTRE[0]);
   const blocked = p => p[0] < 14 || p[0] > 1086 || p[1] < 14 || p[1] > 746
     || themes.some(t => inside(p, t.position, PILL, GAP))
-    || founders.some(f => inside(p, f, CARD, GAP))
+    || founders.some(f => inside(p, f, CARD, GAP)) || inside(p, CENTRE, [64, 64], GAP)
     || inside(p, CENTRE, [60, 20], GAP);
   const spread = ((h % 101) / 100 - 0.5) * 1.6;        // about +-46 degrees around the outward direction
   const extra = 8 + (h >>> 9) % 26 + (index % 3) * 9;
@@ -57,7 +57,7 @@ const founderOf = (cfg, id) => (cfg.founders || []).find(f => f && f.id === id);
 const replyHtml = (i, cfg) => {
   const f = i.reply && founderOf(cfg, i.reply.mind);
   if (!f) return '';
-  return `<div class="cm-idea-reply">${f.portrait ? `<img src="${esc(f.portrait)}" alt="" width="40" height="50" loading="lazy" decoding="async">` : ''}<div><p class="cm-reply-by">Reply from <a href="${esc(f.path)}">${esc(f.name)}</a> · ${esc(f.role)}</p><p class="cm-reply-text">${esc(i.reply.text)}</p></div></div>`;
+  return `<div class="cm-idea-reply"><span class="cm-reply-mark" aria-hidden="true">FM</span><div><p class="cm-reply-by">Reply from the Founding Minds · <a href="${esc(f.path)}">${esc(f.name)}</a></p><p class="cm-reply-text">${esc(i.reply.text)}</p></div></div>`;
 };
 
 // Members sit a little further out than idea dots, with room for their name label below the node.
@@ -70,7 +70,7 @@ export function placeMember(member, themes, founders = []) {
     const boxes = [[x, y, 12, 12], [x, y + 25, labelW / 2 + 4, 10]];
     return x < 30 + labelW / 2 || x > 1070 - labelW / 2 || y < 24 || y > 716
       || boxes.some(([bx, by, hw, hh]) => themes.some(t => inside([bx, by], t.position, [PILL[0] + hw, PILL[1] + hh], GAP))
-        || founders.some(f => inside([bx, by], f, [CARD[0] + hw, CARD[1] + hh], GAP)) || inside([bx, by], CENTRE, [60 + hw, 20 + hh], GAP));
+        || founders.some(f => inside([bx, by], f, [CARD[0] + hw, CARD[1] + hh], GAP)) || inside([bx, by], CENTRE, [64 + hw, 64 + hh], GAP));
   };
   let first;
   for (let k = 0; k < 36; k++) {

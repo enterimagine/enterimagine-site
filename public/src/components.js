@@ -7,31 +7,40 @@ export const image = (src, alt, className = '') => '<img class="' + e(className)
 // Every episode reference shows its picture: own artwork, or the quantum lab image for Episode 001.
 export const episodeImage = episode => image(episode.artwork || technologyById['quantum-computing'].image, episode.artworkAlt || (episode.artwork ? episode.title : 'IMAGINE quantum computing laboratory'));
 export const episodeMedia = episode => '<span class="connection-media">' + episodeImage(episode) + '</span>';
+// One stroke icon per lens of the Founding Minds (no portraits: the minds are an idea, not people).
+const LENS_ICONS = {
+  dali: '<circle cx="8" cy="8" r="4"/><circle cx="28" cy="8" r="4"/><circle cx="18" cy="28" r="4"/><path d="M12 8h12M10 11l6 13M26 11l-6 13"/>',
+  sofia: '<rect x="9" y="9" width="18" height="18" rx="3"/><path d="M14 9V4M22 9V4M14 32v-5M22 32v-5M9 14H4M9 22H4M32 14h-5M32 22h-5"/>',
+  leo: '<circle cx="18" cy="18" r="3"/><ellipse cx="18" cy="18" rx="14" ry="6"/><ellipse cx="18" cy="18" rx="14" ry="6" transform="rotate(60 18 18)"/><ellipse cx="18" cy="18" rx="14" ry="6" transform="rotate(120 18 18)"/>',
+  maya: '<path d="M18 32C8 25 4 18 6 12a6 6 0 0 1 12-1 6 6 0 0 1 12 1c2 6-2 13-12 20Z"/><path d="M10 18h5l2-4 3 8 2-4h4"/>',
+  ethan: '<circle cx="16" cy="16" r="10"/><path d="M23.5 23.5 32 32"/><path d="M13 13a3 3 0 1 1 4 3v2M16 21v.5"/>'
+};
+export const lensIcon = id => '<svg class="lens-icon" viewBox="0 0 36 36" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false">' + (LENS_ICONS[id] || '') + '</svg>';
+const lensLinks = ids => ids.map(id => '<a href="' + e(entityUrl('characters', characterById[id])) + '">' + e(characterById[id].name) + '</a>');
 export function characterCard(mind) {
-  return `<article class="mind-card" id="mind-${e(mind.id)}">
-    ${image(mind.portrait, mind.name + ', ' + mind.role, 'portrait')}
-    <div class="card-copy"><h3>${published.characters.has(mind.id) ? '<a href="' + e(entityUrl('characters', mind)) + '">' + e(mind.name) + '</a>' : e(mind.name)}</h3><p class="role">${e(mind.role)}</p>
-    <p class="focus">${e(mind.focus.join(' · '))}</p>
+  return `<article class="mind-card lens-card${mind.id === 'ethan' ? ' lens-challenge' : ''}" id="lens-${e(mind.slug)}">
+    <div class="lens-mark">${lensIcon(mind.id)}</div>
+    <div class="card-copy"><h3><a href="${e(entityUrl('characters', mind))}">${e(mind.name)}</a></h3>
     <p class="mind-question">“${e(mind.perspective)}”</p>
-    <details><summary>Meet ${e(mind.name)}</summary><p>${e(mind.description)}</p><p class="detail-label">Explore with ${e(mind.name)}</p><ul class="detail-links">${mind.technologies.map(id => '<li><a href="' + e(entityUrl('technologies', technologyById[id])) + '">' + e(technologyById[id].name) + '</a></li>').join('')}</ul></details></div></article>`;
+    <p class="focus">${e(mind.id === 'ethan' ? 'Every theme' : mind.technologies.map(id => technologyById[id].name).join(' · '))}</p></div></article>`;
 }
 export function technologyCard(technology, index) {
   return `<article class="technology-card" id="technology-${e(technology.id)}">
     <div class="technology-visual">${image(technology.image, 'IMAGINE vision of ' + technology.name)}<span class="card-number" aria-hidden="true">${String(index + 1).padStart(2, '0')}</span></div>
     <div class="card-copy"><h3>${published.technologies.has(technology.id) ? '<a href="' + e(entityUrl('technologies', technology)) + '">' + e(technology.name) + '</a>' : e(technology.name)}</h3><p>${e(technology.shortDescription)}</p>
-    <p class="associated">With ${technology.characters.map(id => '<a href="' + e(entityUrl('characters', characterById[id])) + '">' + e(characterById[id].name) + '</a>').join(' &amp; ')}</p>
+    <p class="associated">Lens: ${lensLinks(technology.characters).join(' &amp; ')}</p>
     <details><summary>Explore ${e(technology.name)}</summary><p><strong>Where we are:</strong> ${e(technology.maturity)}.</p><p><strong>Horizon:</strong> ${e(technology.horizon)}.</p><p class="detail-label">Connected technologies</p><ul class="detail-links">${technology.relatedTechnologies.map(id => '<li><a href="' + e(entityUrl('technologies', technologyById[id])) + '">' + e(technologyById[id].name) + '</a></li>').join('')}</ul>${technology.episodes.length ? '<a href="' + e(episodes.find(item => item.id === technology.episodes[0]).path) + '">Discover the featured episode →</a>' : ''}</details></div></article>`;
 }
 export function episodeFeature(episode) {
   return `<article class="episode-feature"><div class="episode-media">${episode.artwork ? image(episode.artwork, episode.artworkAlt || episode.title) : image(technologyById['quantum-computing'].image, 'IMAGINE quantum computing laboratory')}</div>
     <div class="episode-copy">${tags(episode.technologies.map(id => technologyById[id].name))}
     <h2 id="episode-title"><a href="${e(entityUrl('episodes', episode))}">${e(episode.title)}</a></h2><p class="lead">${e(episode.hook)}</p><p>${e(episode.summary)}</p>
-    <p>With ${episode.characters.map(id => '<a href="' + e(entityUrl('characters', characterById[id])) + '">' + e(characterById[id].name) + '</a>').join(' &amp; ')} · Challenged by <a href="${e(entityUrl('characters', characterById['ethan']))}">Ethan</a></p>
+    <p>Seen through: ${lensLinks([...episode.characters, ...episode.supportingCharacters]).join(' · ')}</p>
     <p class="episode-status">${e(episode.status)}</p>
     <p><a class="button" href="${e(episode.path)}#video">Watch Episode ${String(episode.number).padStart(3, '0')} <span aria-hidden="true">↗</span></a></p>
     <details class="episode-details"><summary>Explore the episode idea</summary>
     <h3>Current reality</h3><p>${e(episode.currentReality)}</p><h3>Future possibility</h3><p>${e(episode.futurePossibility)}</p>
-    ${tags(episode.applications)}<h3>Ethan’s reality check</h3><p>${e(episode.realismNotes)}</p>
+    ${tags(episode.applications)}<h3>The reality check</h3><p>${e(episode.realismNotes)}</p>
     <p class="classification">${e(episode.classification.maturity)} · ${e(episode.classification.horizon)}</p><p class="what-if">${e(episode.whatIfQuestion)}</p></details></div></article>`;
 }
 

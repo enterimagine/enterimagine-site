@@ -56,7 +56,7 @@ const frame = (title, paragraphs, button) => {
 
 export const emails = {
   verify: (name, url) => ({ subject: 'Confirm your email for IMAGINE Collective Minds',
-    ...frame(`Welcome to the Collective, ${name}`, ['Please confirm your email address. We use it only to let you sign in if you lose your device and, if you wish, to tell you when a founding mind replies to your idea.', 'The link works once and expires in 24 hours. If you did not join, you can ignore this email. Questions? Just reply to this email.'], { label: 'Confirm my email', url }) }),
+    ...frame(`Welcome to the Collective, ${name}`, ['Please confirm your email address. We use it only to let you sign in if you lose your device and, if you wish, to tell you when the Founding Minds reply to your idea.', 'The link works once and expires in 24 hours. If you did not join, you can ignore this email. Questions? Just reply to this email.'], { label: 'Confirm my email', url }) }),
   signIn: url => ({ subject: 'Your IMAGINE sign-in link',
     ...frame('Sign in to Collective Minds', ['Use this link to sign in to your Collective Minds card, for example on a new device. You can then add a passkey there.', 'The link works once and expires in 30 minutes. If you did not ask for it, you can ignore this email.'], { label: 'Sign in', url }) }),
   reply: (founderName, ideaText, url, unsubscribeUrl) => ({ subject: `${founderName} replied to your idea`,
