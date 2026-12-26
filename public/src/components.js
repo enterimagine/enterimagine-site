@@ -8,7 +8,7 @@ export const image = (src, alt, className = '') => '<img class="' + e(className)
 export const episodeImage = episode => image(episode.artwork || technologyById['quantum-computing'].image, episode.artworkAlt || (episode.artwork ? episode.title : 'IMAGINE quantum computing laboratory'));
 export const episodeMedia = episode => '<span class="connection-media">' + episodeImage(episode) + '</span>';
 // One stroke icon per lens of the Founding Minds (no portraits: the minds are an idea, not people).
-const LENS_ICONS = {
+export const LENS_ICONS = {
   dali: '<circle cx="8" cy="8" r="4"/><circle cx="28" cy="8" r="4"/><circle cx="18" cy="28" r="4"/><path d="M12 8h12M10 11l6 13M26 11l-6 13"/>',
   sofia: '<rect x="9" y="9" width="18" height="18" rx="3"/><path d="M14 9V4M22 9V4M14 32v-5M22 32v-5M9 14H4M9 22H4M32 14h-5M32 22h-5"/>',
   leo: '<circle cx="18" cy="18" r="3"/><ellipse cx="18" cy="18" rx="14" ry="6"/><ellipse cx="18" cy="18" rx="14" ry="6" transform="rotate(60 18 18)"/><ellipse cx="18" cy="18" rx="14" ry="6" transform="rotate(120 18 18)"/>',
@@ -64,4 +64,28 @@ export function episodePlayer(episode) {
     </div>
     ${credit ? `<details class="episode-music-credit"><summary>Music credit &amp; license</summary><p>${e(credit.attribution)}<br><a href="${e(credit.website)}">www.scottbuckley.com.au</a><br>Track: <a href="${e(credit.trackUrl)}">${e(credit.trackUrl)}</a><br>License: <a href="${e(credit.licenseUrl)}">${e(credit.licenseUrl)}</a><br>${e(credit.adaptation)}</p></details>` : ''}
   </section>`;
+}
+
+// Homepage (desktop redesign, 26 Dec 2026): content first, larger type, image cards.
+const arrow = '<span aria-hidden="true">→</span>';
+export function homeEpisodeCard(episode) {
+  return '<a class="rd-episode" href="' + e(episode.path) + '#video"><span class="rd-episode-media">' + image(episode.artwork, episode.artworkAlt || episode.title) +
+    '<span class="rd-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></span>' +
+    '<span class="rd-badge">Episode ' + String(episode.number).padStart(3, '0') + ' · Latest</span></span>' +
+    '<span class="rd-episode-copy"><span class="rd-card-title">' + e(episode.title) + '</span><span class="rd-card-text">' + e(episode.hook) + '</span>' +
+    '<span class="rd-card-meta">' + episode.technologies.map(id => e(technologyById[id].name)).join(' · ') + '</span></span></a>';
+}
+export function homeArticleCard(article) {
+  return '<a class="rd-article" href="' + e(article.path) + '"><span class="rd-article-media">' + image(article.image, 'IMAGINE ' + article.domain + ' domain art') + '</span>' +
+    '<span class="rd-article-copy"><span class="rd-kicker">' + e(article.domain) + '</span><span class="rd-article-title">' + e(article.title) + '</span><span class="rd-card-text">' + e(article.summary) + '</span></span></a>';
+}
+export function homeDomainCard(technology, index) {
+  const href = published.technologies.has(technology.id) ? entityUrl('technologies', technology) : '/explore/';
+  return '<a class="rd-domain" href="' + e(href) + '"><span class="rd-domain-media">' + image(technology.image, 'IMAGINE vision of ' + technology.name) + '</span>' +
+    '<span class="rd-domain-copy"><span class="rd-domain-head"><span class="rd-card-title">' + e(technology.name) + '</span><span class="rd-number">' + String(index + 1).padStart(2, '0') + '</span></span>' +
+    '<span class="rd-card-text">' + e(technology.shortDescription) + '</span></span></a>';
+}
+export function homeLensTile(mind) {
+  return '<a class="rd-lens' + (mind.id === 'ethan' ? ' is-challenge' : '') + '" href="' + e(mind.path) + '"><span class="rd-lens-mark">' + lensIcon(mind.id) + '</span>' +
+    '<span class="rd-lens-name">' + e(mind.name) + '</span><span class="rd-lens-question">“' + e(mind.perspective) + '”</span></a>';
 }
