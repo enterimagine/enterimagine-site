@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "0b20c29cc99defec23bcc07f19232361388dc2d0",
+  "sourceCommit": "313eff468839cbad485f26c1576d375f6433071f",
   "publicPolicySha256": "86e90548398f2a6c365ab248bf4f2c99861fcc3752a289d4c97e33ca94579a49",
   "nodeVersion": "v24.19.0",
-  "payloadId": "1bddda5357a008c626dd5684089f5d824b38d9faa8d09db313d984f1366d64c4",
+  "payloadId": "041d5747690d06e2cad8d42f3a7b02d9158a571d45b34f8176a759c270a8b3b5",
   "files": [
     {
       "path": "404.html",
@@ -2073,8 +2073,8 @@
     },
     {
       "path": "staticwebapp.config.json",
-      "size": 3090,
-      "sha256": "0a4031b8f79e655ec84bacd05ee76f8908a3575254774fb04d9ed608a8e64709"
+      "size": 3104,
+      "sha256": "396893b8a68b5835525d93a02d482e5d069774e24d5011e9d9e984e12f6cca0d"
     },
     {
       "path": "universe/a-hurricane-season-on-one-graphics-card/index.html",
