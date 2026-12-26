@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "313eff468839cbad485f26c1576d375f6433071f",
-  "publicPolicySha256": "86e90548398f2a6c365ab248bf4f2c99861fcc3752a289d4c97e33ca94579a49",
+  "sourceCommit": "f1e4ab753fc2eb8a0caa1e9baab6809e8fab80c6",
+  "publicPolicySha256": "49ac1ce2c3471c3d65c801eb4af92707171146e00f4b45df06072b38649a26a4",
   "nodeVersion": "v24.19.0",
-  "payloadId": "041d5747690d06e2cad8d42f3a7b02d9158a571d45b34f8176a759c270a8b3b5",
+  "payloadId": "2e2bee358aa49895d9e135accef9e0db12f0cb4300a37e6e5ed79f8451e0d7aa",
   "files": [
     {
       "path": "404.html",
@@ -25,6 +25,11 @@
       "path": "assets/articles/batteries-in-waiting.webp",
       "size": 25260,
       "sha256": "e7d94125f6f5caa3f3fa8896319ffa59807064fe693d89523f74414214e906eb"
+    },
+    {
+      "path": "assets/articles/can-a-data-center-switch-itself-off-on-cue.webp",
+      "size": 52300,
+      "sha256": "35f8cf5385c35f11fca201236d50142f462451999f77e749c7394671af413392"
     },
     {
       "path": "assets/articles/can-a-highway-be-a-charging-cable.webp",
@@ -70,6 +75,11 @@
       "path": "assets/articles/covers/batteries-in-waiting.webp",
       "size": 33212,
       "sha256": "a00064074d2caa9f763aa9b41944398e2d5fc5a447071f75d4890f57d45662a3"
+    },
+    {
+      "path": "assets/articles/covers/can-a-data-center-switch-itself-off-on-cue.webp",
+      "size": 69570,
+      "sha256": "c45b29ed56a7a7008e1ccf6480311b8527b68701ee04e18301ab128ca38d242d"
     },
     {
       "path": "assets/articles/covers/can-a-highway-be-a-charging-cable.webp",
@@ -207,6 +217,11 @@
       "sha256": "c2f91a205890e09c108979c8b7b9616197a030cef4652cf427ced225abe46e58"
     },
     {
+      "path": "assets/articles/covers/the-camera-that-hunts-by-ear.webp",
+      "size": 68184,
+      "sha256": "35dedca66ef1697645e52db1a1f91f16a7801c1a119acff06317df68fab708fa"
+    },
+    {
       "path": "assets/articles/covers/the-chatbot-that-took-the-history-first.webp",
       "size": 56760,
       "sha256": "1ba67cbafcc4369dae776e1dc0a9fde59fcdfc1f2bbc1bc85d4675bf3adbcb04"
@@ -300,6 +315,11 @@
       "path": "assets/articles/covers/the-gel-that-gets-tougher-every-time-you-bend-it.webp",
       "size": 58788,
       "sha256": "537f75466aa29aa94cdd9efefd5555e7c870b1685c62cb61f6f9c0815f2d7247"
+    },
+    {
+      "path": "assets/articles/covers/the-gene-edit-that-arrives-by-drip.webp",
+      "size": 30828,
+      "sha256": "858e1819fb6ee9592b463228d94ad0c633ac7b955298d1e13f997d0ac84206de"
     },
     {
       "path": "assets/articles/covers/the-germs-that-know-where-the-pipes-will-fail.webp",
@@ -502,6 +522,11 @@
       "sha256": "20b358abbbc8230f44ac50c5045d554befe43bd2fffd7abef73627e46de674c4"
     },
     {
+      "path": "assets/articles/covers/the-substation-that-stopped-trusting-the-sky.webp",
+      "size": 82738,
+      "sha256": "0399b54175ab578c27dd5a84d26695b437f3dde78e3ca427bdca0c12deb601b8"
+    },
+    {
       "path": "assets/articles/covers/the-swimmer-grown-in-a-dish.webp",
       "size": 48526,
       "sha256": "c350ca953eaa042d52f1bfaca262e280ab0d8d69209a15bf538694c6b093e99c"
@@ -550,6 +575,11 @@
       "path": "assets/articles/covers/what-the-sewer-knew-first.webp",
       "size": 81140,
       "sha256": "f5b373eb3d1fba508f665dd58799befc1628ef807c63aa63959db879014c5d37"
+    },
+    {
+      "path": "assets/articles/covers/what-your-tires-leave-for-the-salmon.webp",
+      "size": 134204,
+      "sha256": "7c1ac636d2f870d5aa067d39e01481fc11e63958befbfd4fc71df899f5bbe4b8"
     },
     {
       "path": "assets/articles/covers/when-cars-feel-the-road.webp",
@@ -692,6 +722,11 @@
       "sha256": "c8874c5b9689b62cc461ceba716af7a351f47de7974d721b54cf12ce9f19c5fb"
     },
     {
+      "path": "assets/articles/share/can-a-data-center-switch-itself-off-on-cue.jpg",
+      "size": 150443,
+      "sha256": "4b39563a7a32386f4841f6781547498baeaefda6f0d5f8d5badcf0b70fcea1c5"
+    },
+    {
       "path": "assets/articles/share/can-a-highway-be-a-charging-cable.jpg",
       "size": 134751,
       "sha256": "827f2ac83f35590c90d33a81a4dd83f314273ce064a9a482749816e3e9dfcaae"
@@ -827,6 +862,11 @@
       "sha256": "9321a5f7b80f5ec4a94588c5d5939e6c864512d023c056444fa8d9768097c423"
     },
     {
+      "path": "assets/articles/share/the-camera-that-hunts-by-ear.jpg",
+      "size": 138965,
+      "sha256": "6f3a76fc8ad2aca9dc142b0e71e38b61fc90757345865c72825a30bbb0001cf8"
+    },
+    {
       "path": "assets/articles/share/the-chatbot-that-took-the-history-first.jpg",
       "size": 133238,
       "sha256": "aa3ee9da32a192926add5da2f7e02c97e595fce2f4d2067be3fb3522fe3b00e0"
@@ -920,6 +960,11 @@
       "path": "assets/articles/share/the-gel-that-gets-tougher-every-time-you-bend-it.jpg",
       "size": 124412,
       "sha256": "8f1c382bcc5757b9ca48840fdd5326e4da93cfa25b6a06b5058f7cbb661f9a96"
+    },
+    {
+      "path": "assets/articles/share/the-gene-edit-that-arrives-by-drip.jpg",
+      "size": 80378,
+      "sha256": "578107da82575fe1f58e286473369ed4c25abd8ca35cead309dfea104678638f"
     },
     {
       "path": "assets/articles/share/the-germs-that-know-where-the-pipes-will-fail.jpg",
@@ -1122,6 +1167,11 @@
       "sha256": "0a9240665d02ee6efa3b9c3ecc27ddd7d1d191b10b95f25459eb98c9bc0b4d18"
     },
     {
+      "path": "assets/articles/share/the-substation-that-stopped-trusting-the-sky.jpg",
+      "size": 159957,
+      "sha256": "fa64ad34a97f89c54a1be2fb0e5f20f05448286953a4b10edfeb4e6f5c06c42a"
+    },
+    {
       "path": "assets/articles/share/the-swimmer-grown-in-a-dish.jpg",
       "size": 109923,
       "sha256": "b50dc463aefeca71750280790206c4470fec4a9fb918d8e09ef069701555c768"
@@ -1170,6 +1220,11 @@
       "path": "assets/articles/share/what-the-sewer-knew-first.jpg",
       "size": 162458,
       "sha256": "461af7a26a1cb5c9c784cff4cd8241e328a2f1616ba2894fad6975bc6452ad5f"
+    },
+    {
+      "path": "assets/articles/share/what-your-tires-leave-for-the-salmon.jpg",
+      "size": 218647,
+      "sha256": "646c8e0dcb19eafb2267aa82a1107b98f6938d76cf2ea4bfdf1323fa45a89084"
     },
     {
       "path": "assets/articles/share/when-cars-feel-the-road.jpg",
@@ -1292,6 +1347,11 @@
       "sha256": "bbed03d695ca61faafe2fa1154f01b2044c86e67353eb552ed939677d4694abc"
     },
     {
+      "path": "assets/articles/the-camera-that-hunts-by-ear.webp",
+      "size": 49668,
+      "sha256": "f29f8ef8a10e99e84705d777c5839ac7c7d0a39c828b91823e65c6e2bffe7245"
+    },
+    {
       "path": "assets/articles/the-chatbot-that-took-the-history-first.webp",
       "size": 44638,
       "sha256": "a24ffd208a9e4764bc72f132a016e4f55c408b522f2c3dd9cd53f5300240a2ab"
@@ -1385,6 +1445,11 @@
       "path": "assets/articles/the-gel-that-gets-tougher-every-time-you-bend-it.webp",
       "size": 51366,
       "sha256": "f338658766683dfbb5d51166b60b11c86e6c82a22bf4d8bbd90b2c066f4630e3"
+    },
+    {
+      "path": "assets/articles/the-gene-edit-that-arrives-by-drip.webp",
+      "size": 48754,
+      "sha256": "d87e5727270619b193e1629b7a048c705c7279ec717196770cd774798a65314e"
     },
     {
       "path": "assets/articles/the-germs-that-know-where-the-pipes-will-fail.webp",
@@ -1587,6 +1652,11 @@
       "sha256": "993a8600cb5d0d3e6028b49ae2589be05ac419fb2d456fd55a2a9311c4378c30"
     },
     {
+      "path": "assets/articles/the-substation-that-stopped-trusting-the-sky.webp",
+      "size": 56502,
+      "sha256": "7ead1b1d1964fc2486acdbbb108aab06608120c0ff50c7f7e133679fb76dcecb"
+    },
+    {
       "path": "assets/articles/the-swimmer-grown-in-a-dish.webp",
       "size": 28204,
       "sha256": "3ceed0bfb516c0a0d3ab27f398bbac92628b44495790ec1c9fd458e344ac18af"
@@ -1635,6 +1705,11 @@
       "path": "assets/articles/what-the-sewer-knew-first.webp",
       "size": 42802,
       "sha256": "867fa1afc7e1a03c1ec002e489296456efc8cf881bfae74526ae8409f09c2926"
+    },
+    {
+      "path": "assets/articles/what-your-tires-leave-for-the-salmon.webp",
+      "size": 59236,
+      "sha256": "c3764c49f6f860adf5b09f8069a065d1d77fb37d7a46fa5e13e68432186f73e7"
     },
     {
       "path": "assets/articles/when-cars-feel-the-road.webp",
@@ -1913,18 +1988,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 59160,
-      "sha256": "8b1943b1ca3386b24a7f87f352aa73a180cef6cf21c311c769df79049746d806"
+      "size": 60680,
+      "sha256": "82feff248d73ce73f9c2e0b8a459188029f1f9a33c999f9684e9b7201e021939"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 35974,
-      "sha256": "2c0fa7554e961df485c776985fdbb037df8377c0e13f53fab2b11df32f1fe4e7"
+      "size": 37487,
+      "sha256": "6b34673b113dea9ce437bf97f1213b9f7897df166bf4cdcc98163550d5b6c2d8"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 49894,
-      "sha256": "908854efe1b86b8fe10f996d2a41f06c63be86de2a9d2321b3b85eac32b22f45"
+      "size": 51423,
+      "sha256": "8f01904673947841da0cdd5b3c4cc240b802c82c07de9c1241cf7901ca060a8d"
     },
     {
       "path": "explore/index.html",
@@ -1933,13 +2008,13 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 47452,
-      "sha256": "e9f3130fb169003986d036661a9cdddba34b7a20477e2b9248e1da64b1a27fb8"
+      "size": 48196,
+      "sha256": "f1d93854b18b08f7d9250b1dbc099b148c0b0fd50f382ed64459ef5cfa7e7957"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 32423,
-      "sha256": "339e950bceb0af99e8a55f01bbc8e25a00f55101a74aad7ba77279b018d3d212"
+      "size": 33195,
+      "sha256": "d0c739b96185e3a75916195508810d75a9c1bab31c1f6fbfccca34aa263844d0"
     },
     {
       "path": "explore/robotics/index.html",
@@ -1948,18 +2023,18 @@
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 39741,
-      "sha256": "564aafb501154a18122ff99afefd8ecd447498d6433c1d969a7421826f874580"
+      "size": 42030,
+      "sha256": "cef12fe02cb20c9f7097986852c4acf065cf4e1fe7b720492177ffb3d026d45a"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 36361,
-      "sha256": "f789dddca6745c9cdecbd9c3ec879eaaa95aa2ec910e825a0e1dd9976efd9652"
+      "size": 37893,
+      "sha256": "5949c726569674326f94be4138534a8fa85e5fd5bb90081b594d29fbed633b45"
     },
     {
       "path": "explore/space/index.html",
-      "size": 31251,
-      "sha256": "b6f0655be5e3666e03802640b20500410404d0ca2c6fb51cdec2c2d829a70de5"
+      "size": 32023,
+      "sha256": "c6de97c92c4e9a3093b051d9b018c584c8723c84415069bc39a3cf6ae6e531e7"
     },
     {
       "path": "index.html",
@@ -2078,8 +2153,8 @@
     },
     {
       "path": "universe/a-hurricane-season-on-one-graphics-card/index.html",
-      "size": 20957,
-      "sha256": "f700f30d51cf0e5eadb1fa4df2b44d2caa15d1c0d5cff1e421fd27dd8d49752e"
+      "size": 21145,
+      "sha256": "2c8f47e26c2d62ac080afd1141d464256bdecefd04ea65dcd22c8f51b7841d79"
     },
     {
       "path": "universe/a-power-bank-with-a-trailer-hitch/index.html",
@@ -2090,6 +2165,11 @@
       "path": "universe/batteries-in-waiting/index.html",
       "size": 25083,
       "sha256": "75002b363107119ca3d0f5d0bbc0ce1dbf1c951576af95076378cb4058c1a071"
+    },
+    {
+      "path": "universe/can-a-data-center-switch-itself-off-on-cue/index.html",
+      "size": 20933,
+      "sha256": "e2ccfbf75582c293fb346532cfc1d8d9ab0e2b101a8716b13ef74211b53a73a6"
     },
     {
       "path": "universe/can-a-highway-be-a-charging-cable/index.html",
@@ -2153,8 +2233,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 186886,
-      "sha256": "1d4dc94fa543b30a4cfe40524c51c1c894e54dc7babcafd48dfbdba1d0d13ce9"
+      "size": 194799,
+      "sha256": "caeb7e9198fbdb36de84c9f21a72d9023143bd2369f052ebb9e3cee42452c1e8"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2230,6 +2310,11 @@
       "path": "universe/the-bus-that-was-stopped-by-a-bike-path/index.html",
       "size": 24102,
       "sha256": "c8b77ffa6c0d22716cc38c79decbe831da9c0b85ba3c1803cc331f2ec4516694"
+    },
+    {
+      "path": "universe/the-camera-that-hunts-by-ear/index.html",
+      "size": 23727,
+      "sha256": "a07b8d864ccd97e56a5a5f7815dc80a5559cc4492173803d7276af5712feba03"
     },
     {
       "path": "universe/the-chatbot-that-took-the-history-first/index.html",
@@ -2325,6 +2410,11 @@
       "path": "universe/the-gel-that-gets-tougher-every-time-you-bend-it/index.html",
       "size": 23043,
       "sha256": "2aeecbf052557329f9a057b530ae08c513182a7edcf0bb4071fe23f3eb5532ff"
+    },
+    {
+      "path": "universe/the-gene-edit-that-arrives-by-drip/index.html",
+      "size": 23009,
+      "sha256": "10d851f17a6fe7897a08fc588733052f2f9ab4d9cb2dc0c2eaeb6df82a4db2f5"
     },
     {
       "path": "universe/the-germs-that-know-where-the-pipes-will-fail/index.html",
@@ -2527,6 +2617,11 @@
       "sha256": "bf204084c86ea8d64469d33865e62591be07e34ae949f3891e5cb4bdb072262d"
     },
     {
+      "path": "universe/the-substation-that-stopped-trusting-the-sky/index.html",
+      "size": 22503,
+      "sha256": "49931ecab9fd8342e26a808aadee3162e4e6764b96f8df780499ec098b2c32c1"
+    },
+    {
       "path": "universe/the-swimmer-grown-in-a-dish/index.html",
       "size": 23962,
       "sha256": "df2bb1679e33a76ba2997a0241991641c9e70f38d1020ab4057035bfe51d8737"
@@ -2575,6 +2670,11 @@
       "path": "universe/what-the-sewer-knew-first/index.html",
       "size": 24820,
       "sha256": "0514627c4df966cd75e86266ea6f2e8556550deeefec6954a773ba95e3d2264e"
+    },
+    {
+      "path": "universe/what-your-tires-leave-for-the-salmon/index.html",
+      "size": 24422,
+      "sha256": "44c237f7ae2fd7de8a866852eddfb4b9e41ab70af669363c6272513c996f03a6"
     },
     {
       "path": "universe/when-cars-feel-the-road/index.html",
@@ -2802,7 +2902,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "86e90548398f2a6c365ab248bf4f2c99861fcc3752a289d4c97e33ca94579a49"
+      "sha256": "49ac1ce2c3471c3d65c801eb4af92707171146e00f4b45df06072b38649a26a4"
     },
     {
       "path": "tools/recovery-kit.mjs",

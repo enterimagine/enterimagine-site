@@ -44,6 +44,7 @@ for (const slug of dirs) {
 // Links that fail only for cloud servers but were opened by hand and work. Listed with the date of that check;
 // they count as warnings, so a red job always means a new problem. Re-check them now and then.
 const verifiedByHand = new Map([
+  ['https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/news-events/news/2026-03-27-2026-legislative-recap', '2026-12-26'],
   ['https://www.nature.com/articles/s41586-023-05878-z.pdf', '2026-12-25'],
   ['https://doi.org/10.1038/s41586-026-11065-7', '2026-12-25'],
   ['https://www.nature.com/articles/s41550-026-02946-y', '2026-12-25'],
