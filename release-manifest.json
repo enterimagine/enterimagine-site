@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "c77a7a3d0187c84ee47bd3683d1cce96e6d33ae8",
+  "sourceCommit": "51ed0729b9ea5bfa5aaaeb5b4a7cab1cb678d2f8",
   "publicPolicySha256": "ad9dbc07eecff4953caa87b37ed9c2abc5c497634382b2db8fed3038ea6a7244",
   "nodeVersion": "v24.19.0",
-  "payloadId": "7d85d348c92cc801333032793d1faf2adf7b8d4e39e1031f9af155b26add12d8",
+  "payloadId": "a523e36f04efab007cb1db831ef0125bcb21157c651dfd2401328f83bc97cb42",
   "files": [
     {
       "path": "404.html",
-      "size": 3790,
-      "sha256": "f9e1df4be023f7f3c381f969c2f871ddaeca120a02e52b537c7de5d84cebc454"
+      "size": 3803,
+      "sha256": "a58b1e5ac2a7637c2d4fb9038120a6ac31d86212ee6b545e20261a27ddefbdb2"
     },
     {
       "path": "about/index.html",
-      "size": 11400,
-      "sha256": "23c9c3b7d2e935a454a5aee1223d8564db6d5c8cd30ef0c40109380d556db586"
+      "size": 11413,
+      "sha256": "bc9728cf51396973973681d8cdcfa0b707c123df79d99321ed51fe3a60c334ca"
     },
     {
       "path": "assets/articles/a-hurricane-season-on-one-graphics-card.webp",
@@ -1923,148 +1923,148 @@
     },
     {
       "path": "collective-minds/idea/index.html",
-      "size": 6496,
-      "sha256": "f857637a0657c0b62ec8759e4c8bef2ba08269df91d790e3dc486cf5e9e3bfc5"
+      "size": 6509,
+      "sha256": "d71436617fd8602ddf1089e7053ad1174fae551fc0a98d87b4c1d7cd6a162441"
     },
     {
       "path": "collective-minds/index.html",
-      "size": 33157,
-      "sha256": "cc15ad532659abb07cd30fca383643a3be01a55291fe4194b62aeb407a6ba67a"
+      "size": 33170,
+      "sha256": "3bdbd28affe591d7ebbc4d88ba24d599e521a549703ba91af4efe4b14783ac16"
     },
     {
       "path": "collective-minds/member/index.html",
-      "size": 14085,
-      "sha256": "7619ecf1bceb6f53e9413620848e223053cb6f79575561f47209886973bdaccd"
+      "size": 14098,
+      "sha256": "1dc6e3efe02ea1b41e48ddb9bfe24e9958d23b0ad00282bc9087f503b0c2c71a"
     },
     {
       "path": "episodes/index.html",
-      "size": 20335,
-      "sha256": "6c32e48209c4aea82db5d39c1031024cccd31c09ee10279a5c398fcdbaa6b972"
+      "size": 20348,
+      "sha256": "1562f5d18ca8288c2a81858e9503a158a15ad5b5e875c3fda918cee76abaea6f"
     },
     {
       "path": "episodes/the-city-we-build-for-our-children/index.html",
-      "size": 17430,
-      "sha256": "952338b68cec624a7aebb19337d984b62f6d1cb47c1a2acc250515ad423e9087"
+      "size": 17443,
+      "sha256": "3553383643772d8e7a7922fabd72e963991795021ff5d9cab0ef9b97411b384a"
     },
     {
       "path": "episodes/when-cars-feel-the-road/index.html",
-      "size": 18398,
-      "sha256": "58dbb1961b6c945f7373aa2728de80d05f044511cac59e4318e2a78fa1618ab9"
+      "size": 18411,
+      "sha256": "eac1fd14c9cbcb76436fe40884fa7acfc29aee107cdcdf0f8ec8c41acc966b3a"
     },
     {
       "path": "episodes/when-data-centers-heat-our-homes/index.html",
-      "size": 18557,
-      "sha256": "d0243ae2d2f3d6b00ff8325caee88da1f1c35c813a61c5aa131b1da78a447126"
+      "size": 18570,
+      "sha256": "bfe5058ec0eb23fc6c716edaf2e3a32a6a8170a3904dbd14bbed0af8ca9dedb6"
     },
     {
       "path": "episodes/when-gpus-meet-quantum-computing/index.html",
-      "size": 24020,
-      "sha256": "3c946d6e4ee821a385b2e9ce93bebc2de4d6ceab715791787a97a4dd1fcba549"
+      "size": 24033,
+      "sha256": "4307788bbbe709de822ffd097d09dcc33a126e3a504a9702fed58d597fd7307c"
     },
     {
       "path": "episodes/when-mobility-meets-energy/index.html",
-      "size": 17425,
-      "sha256": "21593da13556597a3cb18372209ecbdf07b3d32ad785a5d8daf596f27a94a791"
+      "size": 17438,
+      "sha256": "429bfb57a213a23f19f351bae8da81e4f98acd1cb64f176757a5180c1ce2ad09"
     },
     {
       "path": "episodes/when-nothing-goes-to-waste/index.html",
-      "size": 19303,
-      "sha256": "e2fb0444fa8fb1bfb3a391282dbcae4016434a60827c865e130f8119325f3a26"
+      "size": 19316,
+      "sha256": "c7f2dac65eace549246e3bb192b9995329ed8397aee5a0a092eca72bb3045eff"
     },
     {
       "path": "episodes/when-parking-goes-underground/index.html",
-      "size": 16834,
-      "sha256": "2b3a8ec57ebbd8486387b0f483ed81ee3b40aca74eb17784cab2ee7de4290cf0"
+      "size": 16847,
+      "sha256": "a1a1a0f6cf83cfd6db95ee53a077acd9c745da6533ddf8affed777a340e61bcc"
     },
     {
       "path": "episodes/when-roads-repair-themselves/index.html",
-      "size": 18104,
-      "sha256": "79926997927e6ae5c0cd7f105995cf75530ebae866fc17af2141a9d8c72f5176"
+      "size": 18117,
+      "sha256": "0c668e83e04f9d9feb4ae64157ee748925d0e90bd1993ae2c9a2aa989ef16b51"
     },
     {
       "path": "episodes/when-roads-talk-back/index.html",
-      "size": 16785,
-      "sha256": "d051ccff4fc02fc702bb98bff2497a4f7244f80499ce08b4ec1be40c5e47291c"
+      "size": 16798,
+      "sha256": "f3223762636a7b74a1fbec67485cd70931408d46a4277655cf56525d6fd4d8cb"
     },
     {
       "path": "episodes/when-stations-become-a-network/index.html",
-      "size": 16566,
-      "sha256": "09062b9a3815abd80233a9d59ab9dd1bc060116ad5c4ea1f6fe8b0424b7cd984"
+      "size": 16579,
+      "sha256": "3e10977c4f2f5148dd3ade23e7c8a42d128dc3d900bc9ff17301a91116359713"
     },
     {
       "path": "episodes/when-the-city-breathes/index.html",
-      "size": 18315,
-      "sha256": "071cf8e4691d8ea7e57aae2471adc50cdabc5782314081b87fcbd792cec97c03"
+      "size": 18328,
+      "sha256": "64d43832f1d99073c01703b6732f18042396f5bdf5da792f2bfdf8262592a617"
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 60680,
-      "sha256": "123125cb5b073f93af226ddc3d4a2e04fe7e51dd1e29066034301f5b0dbbe393"
+      "size": 60693,
+      "sha256": "31d58a20014ced541ee2c1d1f8397f4a8ce6e6410f6ab597fad69f87ec9d3a73"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 37487,
-      "sha256": "879862acc21e2e889e23496d8e3b74106e0422bbd3f9604f400ff761b8d95218"
+      "size": 37500,
+      "sha256": "b9f31ea135a451ee5515f0d9bbd08838900e85c4d39a98fac27e908d01df2171"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 51423,
-      "sha256": "12c749ef0685ecf28e2f8e2f6118612e713d8c945bff1fdfcc7307bb3eb5cbfb"
+      "size": 51436,
+      "sha256": "14cc74be8d7217f215e4ed8433b8284e42faeab1d1cfefd12ab4f59616b61e02"
     },
     {
       "path": "explore/index.html",
-      "size": 15938,
-      "sha256": "77794cde3539d553f617ee963505ecd19fced8164066331c1331e4e1010336f3"
+      "size": 15951,
+      "sha256": "ec7a096352a362e6a00923d9aec57da02fa0703cbb72b721f51fa12baa88828d"
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 48196,
-      "sha256": "c45272c0739086ed0f99d034898439c9332090bfda464e02769109e36ae4ecdc"
+      "size": 48209,
+      "sha256": "edb6f6d0f6bfdbcc09b07387f6ff87706a3173ca04986a635c69a917b3befaef"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 33195,
-      "sha256": "849a869d8913cc15b3d64a660b316564df0a12999d82feaecdd971c655d59a01"
+      "size": 33208,
+      "sha256": "748ad63136a4547e71b8b29300abeaad2e4d3c30c277dd62c342f4d1ab70bbcd"
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 35777,
-      "sha256": "fcae11b1a985f6b56d8be9976885ad0b38bd0d1b565e951c4b231cd096386cf8"
+      "size": 35790,
+      "sha256": "bee502f4e6f4452ff8cacaae8c832ca03e5d9ed5f09c449fb055db6d24bec7ac"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 42030,
-      "sha256": "212dac73ffa4140bc9178e5cc094aded21a32952f0fd7327f6e73ab8b4ab879d"
+      "size": 42043,
+      "sha256": "3c15dcfaf3bbfc98c8a37c431b1530e58b1b18212a2a8a9ee907a30edb90c2e7"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 37893,
-      "sha256": "dedd06ee85c7c4b1e2461089e95dc6e208c401f100fd83d8d48a3f473dd23859"
+      "size": 37906,
+      "sha256": "0aad90c03dcd5f832c17ca528ea73dcb1f31ec34cef19ca93a6ec0a42b01624c"
     },
     {
       "path": "explore/space/index.html",
-      "size": 32023,
-      "sha256": "dfc49bdcaf3e7658b09a51d26c747f1983788108edf8152ad2f49d24a3b520e3"
+      "size": 32036,
+      "sha256": "603dc37ca70dd76e27325cc001ef65e3ed86883ba481797c3addd9aec4760f67"
     },
     {
       "path": "index.html",
-      "size": 9595,
-      "sha256": "fb70c415e392247b0d0954c9d80f3ab702a5f7c16a3596f28d172677c081cab3"
+      "size": 9608,
+      "sha256": "15318718aa92d1573caaf6c6f368df5ea8f2aad637fcd92ce917388338224419"
     },
     {
       "path": "legal/index.html",
-      "size": 7541,
-      "sha256": "3753898c58198dba319ce24f32e4cdafc0435d428b718efd4a292f232d98dd88"
+      "size": 7554,
+      "sha256": "6a3d9f57da37d733d348582315e601fbbce307e18ba94a133d114d157d48d18b"
     },
     {
       "path": "moderate/index.html",
-      "size": 6739,
-      "sha256": "5bc9ccd772d88dd3a4053d34c64eb74255ee7c10bcaab4da0a69305a2fe090c3"
+      "size": 6752,
+      "sha256": "89a626e4530b2a676a88c7716a1846022fb914b4e00f4ae378b410abd323f88d"
     },
     {
       "path": "privacy/index.html",
-      "size": 14040,
-      "sha256": "088d9fb0e3e3b1779bc8fb760c741e4f236dffa7fddc17e0326b7b571a13df1e"
+      "size": 14053,
+      "sha256": "34dec590a420bd8eba9f0845fe2f3d9cb9ae413cf3e5ac9c30679167ed79975d"
     },
     {
       "path": "src/collective-main.js",
@@ -2168,608 +2168,608 @@
     },
     {
       "path": "universe/a-hurricane-season-on-one-graphics-card/index.html",
-      "size": 21145,
-      "sha256": "9573152184d820208e2b716d0caf908ab305091beb86762a47424ff1a1054ed3"
+      "size": 21158,
+      "sha256": "dc10d24db13b01ed41033890a6dd92135d02b30863da0d084319183e5807ce65"
     },
     {
       "path": "universe/a-power-bank-with-a-trailer-hitch/index.html",
-      "size": 23611,
-      "sha256": "628dc37721be746beae207fe9c3d73595376f8c7acf357d582586965104e813d"
+      "size": 23624,
+      "sha256": "9e5bdd55b350951fc28c2e5d99467827c31708ec7db6ba48aa6557ca1d2a966a"
     },
     {
       "path": "universe/batteries-in-waiting/index.html",
-      "size": 25083,
-      "sha256": "93ca725b4bf01aaaf0a034b76a136facefb0c979bfacd7b118f7f289f8b7a5b3"
+      "size": 25096,
+      "sha256": "aa658a45b3639a2887cc09ed515684e6fc8780fec0dcb3fa88f7447129fa4eb3"
     },
     {
       "path": "universe/can-a-data-center-switch-itself-off-on-cue/index.html",
-      "size": 20933,
-      "sha256": "1b189ab95a6a65ff9a55c702805924d456a4878edc33a974a827419db74cd11e"
+      "size": 20946,
+      "sha256": "a57c72e356e530a6281f61a087ee951f642f113d82b5280575e7cf9c3c4fdba9"
     },
     {
       "path": "universe/can-a-highway-be-a-charging-cable/index.html",
-      "size": 23082,
-      "sha256": "5fdf2f10e56b3ff7ff94610ec32dfe70a682cb1d6a714dc62700716657313fa3"
+      "size": 23095,
+      "sha256": "d4efb7ddaa0fe362daf79035ffb70a81908bfc53c44b55788caea4676bd32192"
     },
     {
       "path": "universe/can-a-neural-network-find-the-enzyme-that-eats-your-sneakers/index.html",
-      "size": 25621,
-      "sha256": "fb1301c1f4b700264a90f02c4ed4944833ff5b120ad1dbd14005c55a6980291d"
+      "size": 25634,
+      "sha256": "7b8f46a01dc48b3cc6d3f1764237f904611d4dc1bd7a879f30bdef101d2871a5"
     },
     {
       "path": "universe/can-you-cool-a-data-center-in-space/index.html",
-      "size": 19458,
-      "sha256": "1018a3fd5571971a7edd65307d303dfeb58f85679ea542f54d851914772ce39f"
+      "size": 19471,
+      "sha256": "7ade3f15c9c5245e4e727771a10358777160462aa89971888d0b508d5705ac21"
     },
     {
       "path": "universe/can-you-hide-from-a-heat-camera/index.html",
-      "size": 23212,
-      "sha256": "75fbb239f8facf9601329d6d36296767b53339233dd65f57d27a5bd0025b08dc"
+      "size": 23225,
+      "sha256": "f17518ab9e5a550c23819420b4a3cf3e9cb31b0665e58bb41f0272694dddb557"
     },
     {
       "path": "universe/can-your-gps-tell-how-risky-you-drive/index.html",
-      "size": 22446,
-      "sha256": "c79802446e780130a08dc1ab225f12117fad6337dc2a1c69c64656228d5df8b5"
+      "size": 22459,
+      "sha256": "88aba9e25a1874a843f7ab78aed0ae4d5eb7675de78fbff49d9f6c90e6a4be82"
     },
     {
       "path": "universe/counting-the-crashes-that-never-happened/index.html",
-      "size": 22588,
-      "sha256": "096317e83a5500dc90dbd825ed727fb6509064e550cbf5e057902935dcb59d27"
+      "size": 22601,
+      "sha256": "c9fac0f3bf1d4c4dc6962c231475dbee93238e3f35852362c91e937e900baa7a"
     },
     {
       "path": "universe/five-qubits-one-wire/index.html",
-      "size": 23579,
-      "sha256": "de042087367b58204ef829e09c7b758f682b938d8dfcb3bd3f984af9201f9b22"
+      "size": 23592,
+      "sha256": "e5a092c01e6eb43eb0de3d75d3f1ec29b779f2049d909a56bdad6303ae1eb025"
     },
     {
       "path": "universe/growing-blood-one-teaspoon-at-a-time/index.html",
-      "size": 21778,
-      "sha256": "a53b26d45299c703341b7ac684d3b841553cea88351b2b58ce680c6fb112d6cc"
+      "size": 21791,
+      "sha256": "098bc1ec9cda5a854256238a3a5b10561aef462de240b374289b91abc27fdaec"
     },
     {
       "path": "universe/growing-magic-on-a-quantum-chip/index.html",
-      "size": 22496,
-      "sha256": "10fca4464d373d6b93876b89ffe2219ced1ea771442d1aa708bcc7c645be5a9e"
+      "size": 22509,
+      "sha256": "1e824b1c776608895f60c365121bd114f999889b33eb562d22515e3a875c98ce"
     },
     {
       "path": "universe/heating-a-city-with-five-degree-water/index.html",
-      "size": 24192,
-      "sha256": "a89ca3a4694a57813b4e0c67924100224503345f69ca13cfdaf040195cd4231a"
+      "size": 24205,
+      "sha256": "8c2d80ad08620c2fbb17c6a6121c086e32d019e41db982382f9155eb7bdcf3f1"
     },
     {
       "path": "universe/hotter-than-boiling-100-meters-down/index.html",
-      "size": 22022,
-      "sha256": "6f26b75a60f4f633ac7d08f1e12016a74a6c049c5db780eb16b72a9a29eb5285"
+      "size": 22035,
+      "sha256": "86ac021a6208ddec7e47de04ddaf820d06b61fc11ac3a1a702b82a861d6b4ce4"
     },
     {
       "path": "universe/how-cold-does-a-quantum-computer-need-to-be/index.html",
-      "size": 22698,
-      "sha256": "70e044717ccd8f1cebac8401fe76a88dadc5ed3a71d7db89b14cb90a497f1065"
+      "size": 22711,
+      "sha256": "d700175c8570efc19bc675036a4f84ce5795e81876526d12b4d8fc0640b4588b"
     },
     {
       "path": "universe/index.html",
-      "size": 194799,
-      "sha256": "1b045b99e6ae51ac82059ad4130a355e111994599100dccbf0e425effa45d2ac"
+      "size": 194812,
+      "sha256": "e37d08690b199a65444a0bcc69cb6d7e1594041144e8bd05cdac9223bd78ec2e"
     },
     {
       "path": "universe/medicine-for-one/index.html",
-      "size": 18851,
-      "sha256": "ba4fafee3bbe12f5197122521baeee5fc463b3b65ae96f67e6bbc1d069032de3"
+      "size": 18864,
+      "sha256": "bdba9e8ed537803de5f8cf3d2e6db4e81cb175abfa11c31a85344e042843c8b7"
     },
     {
       "path": "universe/navigating-by-the-rocks-beneath-us/index.html",
-      "size": 20378,
-      "sha256": "0abc11a3a053cb113d062cef32a8d605e1b1425d48e5cfab89065e5f130f2358"
+      "size": 20391,
+      "sha256": "7067f51fbe0780525b4c542d599b92b375979348086aac67193590412d8ad50e"
     },
     {
       "path": "universe/planting-the-sun-one-panel-a-minute/index.html",
-      "size": 25218,
-      "sha256": "97f4c263c5c7571e121e80560c0b7db8820d3db94587c850775795b116d9da16"
+      "size": 25231,
+      "sha256": "2e0abc7dcd26777f22d11c1bca4f24c66bccca9d3bf0294349c387dd15db6cd4"
     },
     {
       "path": "universe/running-out-of-cold/index.html",
-      "size": 25344,
-      "sha256": "42b7adb1a874ed2f818eda60ff68c6fcdc4a0b13718cb3de7ae6ca8f8478bf15"
+      "size": 25357,
+      "sha256": "0ac45ab5623e05f53e9e23eed3c3d52851a43611b98d6f1ef97308b65fb56ce7"
     },
     {
       "path": "universe/saving-summer-in-a-gravel-pit/index.html",
-      "size": 21937,
-      "sha256": "b40bda5f0806fad0b9a0d627a67c4c917e79d8c9f1581c906e08ce3759740878"
+      "size": 21950,
+      "sha256": "18ccb0fc27c52f2baf9ac236d3809eb7d3bc5fbd5fae0d91ad261aaa7d233979"
     },
     {
       "path": "universe/the-algorithm-that-paints-light-in-the-brain/index.html",
-      "size": 21732,
-      "sha256": "b1cc693bf90314a6ef8615d775edb36b80a203c5b561df02fbc09384b4c7a04e"
+      "size": 21745,
+      "sha256": "df80542c586822ffd2f2c86dc590dfd68b5cf426222b27de238db15c6373f6e9"
     },
     {
       "path": "universe/the-archive-that-fits-in-a-pill/index.html",
-      "size": 24007,
-      "sha256": "c234cba1ef59dd1d96e63beb552b8164a5299fbe104752133a622c88a8a8adcb"
+      "size": 24020,
+      "sha256": "c464d08f1e070ea93fbf76b290f3f5518233be48bf62f13b40fa60f0087c8010"
     },
     {
       "path": "universe/the-bacteria-shift-at-the-copper-mine/index.html",
-      "size": 23614,
-      "sha256": "1d25f5e86694829b291a7de2cabfc40ce90807218997463fe5e48cacc4f3f11d"
+      "size": 23627,
+      "sha256": "4f30124d66ec7e7237d4bf3277b194d15dd15d21fc59cd97280a3ed3b57e13da"
     },
     {
       "path": "universe/the-bacteria-that-never-touch-the-battery/index.html",
-      "size": 22113,
-      "sha256": "23af082e89445397229656827874c934ccf48ead2a0557896d07c1b2e5f432d8"
+      "size": 22126,
+      "sha256": "8e73566560094a32d6b6845bc38d8a0fb74bba8ff721ecaa77ffcf63f391f42c"
     },
     {
       "path": "universe/the-bacteria-that-scrub-the-rust-off-sand/index.html",
-      "size": 23621,
-      "sha256": "8e8a7ca85c56321072878593d9a3f2bac1e66c4dbae988a532807111c31bc4d8"
+      "size": 23634,
+      "sha256": "1180075022e54a94f14e51118f5fd8cfe7eacb7b6dca3af8ab870f3b3d798417"
     },
     {
       "path": "universe/the-battery-clue-hidden-in-an-x-ray/index.html",
-      "size": 23710,
-      "sha256": "9469753ae6aeb5a8f8c0a6bcf37afbd2cde0b0afdec6e8776e243c4e0e0640d0"
+      "size": 23723,
+      "sha256": "cdd6eac100ead1e6590875579b1c2dbc6b8866b817d39baf289285bbbe47d26c"
     },
     {
       "path": "universe/the-brain-scanner-that-lets-you-fidget/index.html",
-      "size": 22041,
-      "sha256": "022974076da7ddecfd5b1b28e970e24ca18702b24fc30101aa7f6e707c9f7979"
+      "size": 22054,
+      "sha256": "928caf431c789500f0f5669f646da896f8b148eb6672a6390138697a999fef5f"
     },
     {
       "path": "universe/the-building-that-arrives-flat/index.html",
-      "size": 22490,
-      "sha256": "79d0e3df8da42b373b040ad88e289f1b4174a912baf4beb27d09be848a556de1"
+      "size": 22503,
+      "sha256": "ae56643aa0feeaba3b64bc575307782c656dd936cdaa50bf29c4eb6991958ceb"
     },
     {
       "path": "universe/the-bus-driver-who-moved-indoors/index.html",
-      "size": 22489,
-      "sha256": "c78baf80c0a2fbe2aca145df49bf7c6db7d2258fa39e1eae3c13ae3de7ca4740"
+      "size": 22502,
+      "sha256": "1ceee1b7faa7178f66238b98c2d9b339bf9255b04dafe32f75231f63d4695ce6"
     },
     {
       "path": "universe/the-bus-that-was-stopped-by-a-bike-path/index.html",
-      "size": 24102,
-      "sha256": "a307f17a44d39f81cfbe93e2547f61a4d34f47390794a7e29623087bdbbf1ea9"
+      "size": 24115,
+      "sha256": "a999dc7838cee240df5e459a3117842d0300f976701f1afb5a6b68c145c5991f"
     },
     {
       "path": "universe/the-camera-that-hunts-by-ear/index.html",
-      "size": 23727,
-      "sha256": "cecefa51393d6f50a9df1d42927619c51b119d3d96afb2aba317e3d05bac2629"
+      "size": 23740,
+      "sha256": "a45b4ba1fea0a6f66edba2655b0e934ee9dbbac9071fe33f4d63bf52494b31ab"
     },
     {
       "path": "universe/the-chatbot-that-took-the-history-first/index.html",
-      "size": 21750,
-      "sha256": "8fa6e930021910e61e94f0ecd7ef1b5af91a393e865f6cae6961bdf34de16e30"
+      "size": 21763,
+      "sha256": "5d364ec97eb72befc236fbb258217873e420c74c8ddf02b7c6761dea16980157"
     },
     {
       "path": "universe/the-chip-that-asks-which-hand-life-uses/index.html",
-      "size": 23930,
-      "sha256": "912c11243d5112cc4e61d93847706af066ef1706ed354fc6311150ae499f8dd0"
+      "size": 23943,
+      "sha256": "928b48087b254c5cc5e40c4f892d95ba1b4e4940b09d4a17f3a319c95cdbf32b"
     },
     {
       "path": "universe/the-city-that-parks-itself/index.html",
-      "size": 18839,
-      "sha256": "6bbf79ad32a3bd5e7ad14685a1aea3ac0148679c97810d6e3507272d24a5a666"
+      "size": 18852,
+      "sha256": "9fa263f48748980fd9ab8c4d2766fb38948b39ebd3ff89188772a54522369b86"
     },
     {
       "path": "universe/the-clock-inside-the-nucleus/index.html",
-      "size": 25290,
-      "sha256": "569c9e22771fd319a2e94e1291065aa0db94235ec5f634d480e3d61213ecbc37"
+      "size": 25303,
+      "sha256": "26c7a4f8ec02e4f9d98bf50d77ff02f65c64bbb514a18ce50fbbe24c74bb27d5"
     },
     {
       "path": "universe/the-coastline-that-slid-two-feet/index.html",
-      "size": 21730,
-      "sha256": "11e437c5c640c2cfb7914e0cd9b07efaca34b795401bfaf435716f6bcc780e8c"
+      "size": 21743,
+      "sha256": "b04407f46bcd33799c4e99aab7beb4a870507de9bbca1e50bb90c1e5d9c7561f"
     },
     {
       "path": "universe/the-crater-we-made-on-purpose/index.html",
-      "size": 24516,
-      "sha256": "42cbb3b8ec9ed3c4b87d70cbc01564c4137611d2612b8d9af7fc0be33ee6862f"
+      "size": 24529,
+      "sha256": "e400817f05fcc460d35757cf5542687a3c1203521f60dd4a841ba3c4b9f7b9c4"
     },
     {
       "path": "universe/the-desert-battery-made-of-liquid-air/index.html",
-      "size": 22578,
-      "sha256": "0ee5f135708055564defb598def7941a75a93ee0026a33911e150c71a3311dfd"
+      "size": 22591,
+      "sha256": "0b806743ecb46481095040b9927ac13e929b069a3f0189d2ff47a86a9d052819"
     },
     {
       "path": "universe/the-diamond-that-checks-the-grids-arithmetic/index.html",
-      "size": 24547,
-      "sha256": "0896bdb9f22afddd8691db0a106e71a7132c51cd5dd4ed031e8efbfbd0801f8f"
+      "size": 24560,
+      "sha256": "32fb588112e84febb38aef79b4c370bbd2e7dace098d3ba50fb172a48916f88f"
     },
     {
       "path": "universe/the-diamond-that-feels-your-heartbeat/index.html",
-      "size": 24484,
-      "sha256": "4eb4ba66b8902fdf26096f09b9c236569c1f2851db620c5ab0a46a789e8c63ca"
+      "size": 24497,
+      "sha256": "3c55b9deb62849c43c295179013ad2a2cefa598a9ba1207333b7f8fa7856abd8"
     },
     {
       "path": "universe/the-drill-that-never-touches-the-rock/index.html",
-      "size": 24001,
-      "sha256": "097a3bb805c7e6fc190efaf7dc9f5b4b8189cd19510dae9c97d6b1201ba4470c"
+      "size": 24014,
+      "sha256": "edefd2826e413a557e37f9f53b4451242b410f01b9053820dbade15e335935b2"
     },
     {
       "path": "universe/the-drone-that-races-with-one-eye/index.html",
-      "size": 22687,
-      "sha256": "96c297aa000471fd52437130a066026c60c8b44ba9114a4626926e26f2a5bc82"
+      "size": 22700,
+      "sha256": "a434d0ffcb5616ae4d296afb23531fd1e4f8fba2642e69b718ff5251b4db4414"
     },
     {
       "path": "universe/the-dust-that-leaves-on-its-own/index.html",
-      "size": 27409,
-      "sha256": "3783aa150edfd0d92483fda34c9d721e528bdcaf735dff440eb18b8d51599eb5"
+      "size": 27422,
+      "sha256": "0664893bd0e2789e79f09c1133311082ab691a509085dc32b86f54aa67e59006"
     },
     {
       "path": "universe/the-engine-that-could-run-on-smoke-detector-fuel/index.html",
-      "size": 24035,
-      "sha256": "7bd63462967ae4108938ae80fac67d0507e330d47505b848273de1f7f12fea38"
+      "size": 24048,
+      "sha256": "633be776b8e9d9a4f0bbee2ec39e7e87aaaac1312f8d9ba5d25b567b063096b6"
     },
     {
       "path": "universe/the-enzyme-that-needed-a-leash/index.html",
-      "size": 27447,
-      "sha256": "c745a0d912bef62ec20c986c336c43c2f7e2f1814bb8bb170899dc39c71d6504"
+      "size": 27460,
+      "sha256": "87cfb49fba976c3c7e32700c016ad39c7c6708b8d5958ab14e43eb547e8f9a37"
     },
     {
       "path": "universe/the-factory-that-falls-from-the-sky/index.html",
-      "size": 27332,
-      "sha256": "029718cee48c65d22f43c38b382a473f052f086f49b4d7422ffb044d77ff59c9"
+      "size": 27345,
+      "sha256": "3b5757f2d971eedd85b242e08e1db281118e5cedc0539fbddb335f7088cf2162"
     },
     {
       "path": "universe/the-ferry-that-had-to-hitchhike/index.html",
-      "size": 25881,
-      "sha256": "6571f319cf47432ea0b58b03622d9872c35fce45d745b31f93fa95fc74365d72"
+      "size": 25894,
+      "sha256": "6587637e488e2baf31e7fa8b6a97847cca1381fe64c0b784b4c42bca1afa854c"
     },
     {
       "path": "universe/the-forecast-that-broke-from-the-pack/index.html",
-      "size": 22742,
-      "sha256": "7c3a47f89b32c736e92bf02fb73903fb4cff32e4ec3ca1c03761efed49c994ce"
+      "size": 22755,
+      "sha256": "be93edb2271654208fab2f64b220b1ee5f36022945155ead6c4b0061dca09c32"
     },
     {
       "path": "universe/the-fusion-fuel-that-slowly-turns-into-cold/index.html",
-      "size": 24968,
-      "sha256": "80b6946d985c53efe40724e6ea83a36776686611fbbde07663476e7cbe1e260f"
+      "size": 24981,
+      "sha256": "b059f4a9443e61122333a36ae8e727d798e9b7b8be3073372faf941b8c266131"
     },
     {
       "path": "universe/the-gel-that-gets-tougher-every-time-you-bend-it/index.html",
-      "size": 23043,
-      "sha256": "128afd34244fa261b996748c35aa9fa9d4c3018382e7aa91a4be690a46a8b9b1"
+      "size": 23056,
+      "sha256": "ecdac978cc4a7ad15f494c3639f23d3d85b649c7117b06eae28b9860fcafa4ed"
     },
     {
       "path": "universe/the-gene-edit-that-arrives-by-drip/index.html",
-      "size": 23009,
-      "sha256": "3dc61f4622b48df5f5b16d34722493b70d990ba76df1b8b5a7d238c251656699"
+      "size": 23022,
+      "sha256": "92a549e003fab1b0cf84612d6f109458db9b3ff58c8b11abb8b520ba0c97219d"
     },
     {
       "path": "universe/the-germs-that-know-where-the-pipes-will-fail/index.html",
-      "size": 22989,
-      "sha256": "da9760fa9c9c9af5f11f4876a20f8c161fb97c4b96476cbf4297da1bec8045c4"
+      "size": 23002,
+      "sha256": "b2804771233a46e65066905fc2077f89c1d6629aeeba7fde2d9209774c6771c1"
     },
     {
       "path": "universe/the-gripper-that-forgives-a-clumsy-grab/index.html",
-      "size": 20363,
-      "sha256": "a6de63cead20a4882bd492913be5556825b04c7031a3bb327ccb0659cbdff4bd"
+      "size": 20376,
+      "sha256": "33a9974b562118f3d17d66d5f4efebfdfd3a5d3ad062968e09d2a4c7dcd41efe"
     },
     {
       "path": "universe/the-invisible-traffic-lights-over-dallas/index.html",
-      "size": 24617,
-      "sha256": "4e06cefb263b7cdad259144ff3778c113d20b7d6f2a0cc6ee63b67cf938e7803"
+      "size": 24630,
+      "sha256": "3e10ad46678f8a14505e01914c3afc97179f1eed3db6cebf58f3eab863bb893e"
     },
     {
       "path": "universe/the-kidney-that-flew-out-of-sight/index.html",
-      "size": 22444,
-      "sha256": "9e3cd2704b50bf9ebc8cb3a7ff8cacc6411e3f4234c1c83759a395f38a14d0f2"
+      "size": 22457,
+      "sha256": "47b6a47be021cdd7ea070b3ba89f35a5cc5006fdaf922f2e3119d0a3ea47ad58"
     },
     {
       "path": "universe/the-lab-that-never-sleeps/index.html",
-      "size": 22408,
-      "sha256": "ee27ed466eb05ba29b2adbf1a0609e2469a6dfdc3066f2b0cbe8f252424569f0"
+      "size": 22421,
+      "sha256": "c14adfa01d1eddc7a9108c58166cd490f1c38e3147895043d3fb776df3ecf4f7"
     },
     {
       "path": "universe/the-last-rehearsal-before-the-first-fare/index.html",
-      "size": 25293,
-      "sha256": "d308fb7d1eab7a5ce8d4bb2fdb8c2d9e82b7708e689ef868a60c0d8732bea46a"
+      "size": 25306,
+      "sha256": "d46be3e0ee2b77f9e8eaf8fe97be821634903aad73446a30b6313dccbd5f1fcc"
     },
     {
       "path": "universe/the-lattice-with-no-weakest-link/index.html",
-      "size": 23402,
-      "sha256": "7ed0f0106df5625648cad6eafbb96bd5b684224d0fb89e7e87f83b51298db0b6"
+      "size": 23415,
+      "sha256": "f46a2d2afbab2445bcc0fbeb785e2340c7dbd9e84ecde51cc6fd6d51ef037a67"
     },
     {
       "path": "universe/the-lightning-inside-a-raindrop/index.html",
-      "size": 21343,
-      "sha256": "4c54dfc3a1526511c4b897e9122cc46a94bd8e339432f19f6f684a12d1f95610"
+      "size": 21356,
+      "sha256": "281d23b9e7e0af40f163b3064cfa431e18f5cc98fd23b1da816d24cd23215381"
     },
     {
       "path": "universe/the-lunch-break-that-refuels-a-big-rig/index.html",
-      "size": 23309,
-      "sha256": "ddea0bfb6a46adf3d4ec20fc8f361b87eb5397a1482a310c7188bea2a0b59308"
+      "size": 23322,
+      "sha256": "b08404261bc8622d0848d8f2274e10b35093bc1e54c2631160d6dec58de38d63"
     },
     {
       "path": "universe/the-mechanic-still-climbing-to-work/index.html",
-      "size": 23766,
-      "sha256": "4701abe6bd5719fd062b95dfde026d7ec6acb924f55599d715e3fe14a9437112"
+      "size": 23779,
+      "sha256": "263a4c5db9efc0cb56abd55039a5cd85095736961a005eb6fa29cddd0742a4f1"
     },
     {
       "path": "universe/the-metal-that-keeps-its-nerve-at-minus-253/index.html",
-      "size": 24400,
-      "sha256": "6f2c6314626843f9e5211bfda0dc991c98ec0ef6dee9063f42d6174875b7a307"
+      "size": 24413,
+      "sha256": "b2d5dff144b04f4e176ed7bd92b9f6fcc01baa38df07db758b6f69da5dc6e682"
     },
     {
       "path": "universe/the-molecule-that-sorts-electrons-by-spin/index.html",
-      "size": 23408,
-      "sha256": "c61bd44ff82e8ecb3da67c074f6a5c5a5a5363ec58a266a1505fee0d74f9e730"
+      "size": 23421,
+      "sha256": "99be7f411e33071c32910f5d9b6a990d466a5282caf2ab0e0d83b1cac0cd8ebf"
     },
     {
       "path": "universe/the-molecule-that-used-to-be-the-computer/index.html",
-      "size": 24191,
-      "sha256": "bb1acf38b8381ca33eff7078d4f79dd5fc73512e80936bc1764104b5c9694c46"
+      "size": 24204,
+      "sha256": "569e26df09f7401e0b01ce9577ef4e9b76381801355f428bea883366a01a5bef"
     },
     {
       "path": "universe/the-narrow-waist-of-everything/index.html",
-      "size": 30122,
-      "sha256": "b2b4d614b628a3c7fd490388dbdc60cdfd74c1da77adb4b6b58d681ea9e36aed"
+      "size": 30135,
+      "sha256": "27072998c6f8aa3d074bd2e095b692bc4fcea34df4243ba60f8fc31bd632ae93"
     },
     {
       "path": "universe/the-night-shift-on-the-solar-farm/index.html",
-      "size": 22755,
-      "sha256": "524d27b9141676401e862993e3c21858e5a945fed28b6125558bc8c22c3ac1d5"
+      "size": 22768,
+      "sha256": "6f4c7a5d816bbd8ed71c363cbf4ff0587aeec356eefe977f73a7c016d2bd1f15"
     },
     {
       "path": "universe/the-oil-hiding-in-yesterdays-espresso/index.html",
-      "size": 21810,
-      "sha256": "aebe9d266d5547ea344b99d4e69f8a22cfa5c49796331899f131b32fc702417f"
+      "size": 21823,
+      "sha256": "e2845cc4cea6160fa5c1b754f08e9a9ac8f07efab9f44fdeee6e0505454169bb"
     },
     {
       "path": "universe/the-one-dollar-fuel-door-for-satellites/index.html",
-      "size": 23255,
-      "sha256": "1426ec8d430f363f932c01b98c7c53bfafbf037543bb332a4780b0327994aa66"
+      "size": 23268,
+      "sha256": "73fa70b6ea0406a75645c19b3db767e5043df584b741f827da638703c9624472"
     },
     {
       "path": "universe/the-pear-that-heat-couldnt-find/index.html",
-      "size": 22213,
-      "sha256": "e845e6040a2399f0a1008c95138e50701ed47151c68d28b3b2ba9126c9a24a16"
+      "size": 22226,
+      "sha256": "6e54ea2d7352192879222ef482a392eb201444187d81e280ffaaca709f5c79b4"
     },
     {
       "path": "universe/the-pig-kidney-that-held-a-place-in-line/index.html",
-      "size": 25046,
-      "sha256": "aeb35d4d6e3d4f0fc0458cf1f5180979c1460f3abd2c316de54e6ef0e9435bab"
+      "size": 25059,
+      "sha256": "0a08e9f6d5eb9b8843a2924cb4f8e201b71c49014937989d4a78b13494e07135"
     },
     {
       "path": "universe/the-planet-in-the-mirror/index.html",
-      "size": 20386,
-      "sha256": "593e0fc8f9a2cf8cb2e9f1570ef268ab139041ac5a54f7e8636ce0eff9defa7d"
+      "size": 20399,
+      "sha256": "2029872027e0e23e897213fa56e13fc1d7d8f0d6df68ed353219fd869336641d"
     },
     {
       "path": "universe/the-plasma-that-rides-without-a-freezer/index.html",
-      "size": 23756,
-      "sha256": "057b94d4c13326a4716d185388d95357d460b49bedcf582ef7daa0a665ef30bb"
+      "size": 23769,
+      "sha256": "4f98cf9b628708fbaf78c4fc4220a2a77b947d84905b8ed84dce3cc42c6a2470"
     },
     {
       "path": "universe/the-power-plant-that-drills-sideways/index.html",
-      "size": 23296,
-      "sha256": "311ccec2fca0d44c76caaafabbd73327afe45f491144ac94ff8f9cba98fe0b8e"
+      "size": 23309,
+      "sha256": "815b1e8a416c6b1dd57a149efa0fef9ab51125cfbe3a76083baea3610b5190db"
     },
     {
       "path": "universe/the-protein-that-bound-the-wrong-thing/index.html",
-      "size": 22142,
-      "sha256": "23deb55995b49e7ae640878873560cec996ff9413f54443525d9bdc1abbad91f"
+      "size": 22155,
+      "sha256": "7ead2adb7ff13b01c8b0cceeafa920695bf93e8b8cab4f9b9374ce58e544d4c0"
     },
     {
       "path": "universe/the-quantum-chip-that-remembers-in-sound/index.html",
-      "size": 22581,
-      "sha256": "50c6fd89eb22fc8928f92ace9a97c6ddd92214f3b2faf9954cbd02612e492aa7"
+      "size": 22594,
+      "sha256": "a12c4c4cc13265342e6b2ded0113daa42b628604efb867ee37611b00735b915e"
     },
     {
       "path": "universe/the-quantum-computers-secret-partner/index.html",
-      "size": 22760,
-      "sha256": "a21ca4c22871a4c5806a98979075b03b04b9c38c7406cea224ec9280ccc9795d"
+      "size": 22773,
+      "sha256": "69e0de33cf205d9772e9d42dd50287edbeac19337deb6c9bd2deabd0c2bea66c"
     },
     {
       "path": "universe/the-quantum-simulator-that-learned-to-say-give-or-take/index.html",
-      "size": 21075,
-      "sha256": "b0e1aa0e294d570e6bfa6e5d0923cfc8e4672adc0ddd5d785df83ce6dffb5132"
+      "size": 21088,
+      "sha256": "9de4030d5ba0780b87dded2665a7c8132344b61ecd38d05b5c793e3261fc94c3"
     },
     {
       "path": "universe/the-reaction-that-chose-a-hand/index.html",
-      "size": 22417,
-      "sha256": "e0d3b6e9fce48d8d8ccd61024bb0dcb43017a56ca332b939063a0e97cf25d29e"
+      "size": 22430,
+      "sha256": "583379790d9bf619b75aa6a2a7b959986e981a93f53c0bb81fa0686a2b408f7c"
     },
     {
       "path": "universe/the-rescue-that-ran-out-of-sky/index.html",
-      "size": 25414,
-      "sha256": "c9d6f11ac3758505f600cd731e3e1ccffaf922596b1ac7df8be3069dcbfd41f3"
+      "size": 25427,
+      "sha256": "f054f5900207efc74ea8f2feb25bc28ce36da597fbaac29c58c809ee0852b51d"
     },
     {
       "path": "universe/the-robot-in-the-next-aisle/index.html",
-      "size": 19728,
-      "sha256": "1d8c8dd57d506d65584beedd3dadc2e52caae0068479c997f9ed05e4df4bd65e"
+      "size": 19741,
+      "sha256": "9f0220dfb40028afff4c27e0ee5d4092ef48233b72e28c4213a8483fbcd6a670"
     },
     {
       "path": "universe/the-robot-that-landed-on-a-sunflower/index.html",
-      "size": 22004,
-      "sha256": "67bac654728f60a294a2be76cd7b05c97a8645e3ac82d2ca3cacec73757e296f"
+      "size": 22017,
+      "sha256": "03c2a40486bd9e847dfe94c7c922574bf216f2167482060f0b3d6fea1290ab5a"
     },
     {
       "path": "universe/the-robot-that-reads-steel-through-paint/index.html",
-      "size": 23085,
-      "sha256": "c18bc5793c34fee513c982588de3b97a3cd699aad408369a1ee60c36917de81a"
+      "size": 23098,
+      "sha256": "4480ee8ba015eabd22962e779d2874578462ca810b7fc1fea7a5971849593d60"
     },
     {
       "path": "universe/the-robots-that-walk-on-what-they-build/index.html",
-      "size": 22534,
-      "sha256": "83ad929e6ef7074b9bb11f4c21f026d5f12bb7ff3c3fd2a0b0b5ae99cd56c293"
+      "size": 22547,
+      "sha256": "e09fad38d78181f144e1d7fa3c0599358eea921519d7e9364149b0622f9340cf"
     },
     {
       "path": "universe/the-satellite-that-hides-behind-the-moon/index.html",
-      "size": 23143,
-      "sha256": "511ffa0431f703fc09fd204d7e1983df1fe4b822fe034555412793676c8eb9a1"
+      "size": 23156,
+      "sha256": "c6e9a0ff2d5d093e2ca9e60cb22cda4fb62df75b09a203a7a2c8afbe5335cce5"
     },
     {
       "path": "universe/the-satellites-that-hum-without-meaning-to/index.html",
-      "size": 24649,
-      "sha256": "2a260bb807072759f7b4d06da001a5a87975fc7f0b1441cdf624eaa36ccdb73f"
+      "size": 24662,
+      "sha256": "c31bdd9f801ae12baa8a1bf0775327b8e5219f593e8650f90957a3d41eb38d6b"
     },
     {
       "path": "universe/the-server-farm-that-warms-your-living-room/index.html",
-      "size": 18838,
-      "sha256": "fceacb8b1b1d5da56e4b3dfe56c95652e5d9e7b1f992dd9c70eee32937e28d6d"
+      "size": 18851,
+      "sha256": "c3ce475495e218f0c7c15fa865cba857ae6d49d5e423d2bc11953ce7e17877c3"
     },
     {
       "path": "universe/the-solar-cell-that-gave-up-germanium/index.html",
-      "size": 22236,
-      "sha256": "b2dc6b4c7cdb5d283e8c9be79b68d7ac1ba80f5992d5df78e581b4c88b48bdb5"
+      "size": 22249,
+      "sha256": "34e20f7d41a0f9e9ac5f61910aa8e0fd1105a871cf45bf351638f588aa27dff8"
     },
     {
       "path": "universe/the-space-blanket-that-learned-to-carry-weight/index.html",
-      "size": 21938,
-      "sha256": "d6cad5a8f45c5bf04cdffe6a75902219d656e8e939bd1011e2ec569efdb3192f"
+      "size": 21951,
+      "sha256": "91fb5379bf5f6035d0f85c59de9086e83e77bcc0a8323d208faa507016409be4"
     },
     {
       "path": "universe/the-spacesuit-swatches-that-waited-on-mars/index.html",
-      "size": 22880,
-      "sha256": "14fa627891d9ebcf4988695df1d1a60d7c38f5947b24a30d8df53ce1c8269430"
+      "size": 22893,
+      "sha256": "1e1fefaaf0c4d8400805061a88e46b01e06570a2fecaa96b6bc96b79097f5754"
     },
     {
       "path": "universe/the-staircase-that-keeps-growing/index.html",
-      "size": 24242,
-      "sha256": "55427e9ac2be8dbae03e3afa8f0cc83e8befaf7e89c24661061619a6585465bc"
+      "size": 24255,
+      "sha256": "bf35727df661ce0108eeb42a4174127a9fd8b063c545ee352fef2237d47b4f0e"
     },
     {
       "path": "universe/the-streetlight-that-waits-up-for-you/index.html",
-      "size": 20841,
-      "sha256": "38de35f650a3fb08031cacfbacae8d26a06db62e644335209d3d86de8bf147ac"
+      "size": 20854,
+      "sha256": "a1bab0395554bb8fc28204914a3a540627a864423a54cb81dea731740b81506e"
     },
     {
       "path": "universe/the-substation-that-stopped-trusting-the-sky/index.html",
-      "size": 22503,
-      "sha256": "31a513ecc4179ce238501c6252f185c09a63be1a95f93ba5c0cbe1e6dd848e4a"
+      "size": 22516,
+      "sha256": "430d22a649ded5f61167dbf5014b3e9bc391b2d07ae6303fadd0bc3a98cc1038"
     },
     {
       "path": "universe/the-swimmer-grown-in-a-dish/index.html",
-      "size": 23962,
-      "sha256": "9515f03d975bb0de20ec168f8a7bc9e6031f79dbd3cd4315943b77b036afeee7"
+      "size": 23975,
+      "sha256": "c9462992c5fe436e6af254303d05278d436dcb1acffd77129b36bda5095e8266"
     },
     {
       "path": "universe/the-voice-on-the-radio-isnt-in-the-plane/index.html",
-      "size": 25601,
-      "sha256": "74e914ef50283c927b4b37c543002b1405cc6308c8878491524d26a9745a8723"
+      "size": 25614,
+      "sha256": "b0f983ad62bf5f521a4d0fe03b7e9c939e6375a05b9d3a0a38ea16178e71df3f"
     },
     {
       "path": "universe/the-whisper-behind-the-milky-way/index.html",
-      "size": 25032,
-      "sha256": "7ed9af4329b5050eb8117039bcc31b2e98153c50b6a63bd0708e436ee842bd21"
+      "size": 25045,
+      "sha256": "291d3d67e7e546a37fe71782fc98d0c2ee8cd188a54f1cbb0596b5a702398f36"
     },
     {
       "path": "universe/the-worms-that-eat-the-climate-sand/index.html",
-      "size": 21715,
-      "sha256": "63b12dadbc4ee112dd7eb61cf572aed85278ccfacf09aa1aaf364f92a44233b5"
+      "size": 21728,
+      "sha256": "f71f2648944f6ea7f0e5efbf8930785118ab2d0329292ef03cabde1bd7d8b49a"
     },
     {
       "path": "universe/twenty-kilowatts-through-354-hours-of-dark/index.html",
-      "size": 22378,
-      "sha256": "e78a23dbd044403679926ba0181777d47c3c92c05889dd50704f81710fa1fe61"
+      "size": 22391,
+      "sha256": "7230cce7587be7b8e661435518e551cc4593ef35625e5e92030636d7de15a893"
     },
     {
       "path": "universe/two-drills-one-volcano/index.html",
-      "size": 23548,
-      "sha256": "701cf1f2d58c11e7aca0601a61a4b76ab2bc2f85a831f2dbd44ebfd02e9261b7"
+      "size": 23561,
+      "sha256": "7a864a09eb67c4bfe09adb56db801be58b1d79ccd37ff9825b855cd7987999c1"
     },
     {
       "path": "universe/waiting-on-the-plastic-eating-factory/index.html",
-      "size": 24718,
-      "sha256": "3de66fac386201424ab2830b65800a0c4afbbaa50646fc5cee62a4abb63399f4"
+      "size": 24731,
+      "sha256": "a1a1a2f77ae400f5d31d2209edc313860f4c200caac201b50877dc89b7cc02a3"
     },
     {
       "path": "universe/what-the-plane-left-behind/index.html",
-      "size": 25344,
-      "sha256": "127c241f05ff2a8c98022a796ed2c4f60216b92f0f0516a593bb34d8c4bbd292"
+      "size": 25357,
+      "sha256": "048cb04114bee8e5b01a1b7dbebeea07defdc5bf50d4fad3bdd4b754e3231970"
     },
     {
       "path": "universe/what-the-river-mud-knows-about-old-tights/index.html",
-      "size": 21268,
-      "sha256": "13622cd9083ce537a4a1bf4e8a094ad58b2c9862e0a18877b4cf36da3a46ac7e"
+      "size": 21281,
+      "sha256": "3cb0e5fba34993933b44b73b4458d2ea239ab9f0934f870e072eec852169e5a1"
     },
     {
       "path": "universe/what-the-sewer-knew-first/index.html",
-      "size": 24820,
-      "sha256": "56ed4905cc128f0e84343463f8066245db1d0d1a3a5a4e21317534451b958d24"
+      "size": 24833,
+      "sha256": "b01c89f383bbe7136744f2afbc96344e0052636b7dd4ecb2db1a794bac0a0151"
     },
     {
       "path": "universe/what-your-tires-leave-for-the-salmon/index.html",
-      "size": 24422,
-      "sha256": "858099443d214881dcc4e870ae15411f3abc9823cebec9b6ed1640e8514f8802"
+      "size": 24435,
+      "sha256": "390c1f501a50f0770add2a9d6d261d7cc22b00eecc39b701440a81cbdb13e47a"
     },
     {
       "path": "universe/when-cars-feel-the-road/index.html",
-      "size": 21087,
-      "sha256": "d591638a878784f0e544e2cc5ab337ed19196228ace242d7f7a8dad9caaeec8a"
+      "size": 21100,
+      "sha256": "76cb6b1cd28ee25a10f29e1a359c905890d31d2cdf986ec283ffefe79ed510a3"
     },
     {
       "path": "universe/when-the-robot-picks-up-the-surgeons-tools/index.html",
-      "size": 24813,
-      "sha256": "b4a0588f25503e492f8eb5a104aa312e282ec3f7b4de10aa1f32d827a3e5b55e"
+      "size": 24826,
+      "sha256": "7b59745c5d441b1e1afcc5544a4b437ea0c21ad8ad2b4f08270aba934d957875"
     },
     {
       "path": "universe/where-no-hand-can-reach/index.html",
-      "size": 24171,
-      "sha256": "65cd2acd3fd42b4afac32ffecd259f6d59c579e77ae746186cd2b210cc464da8"
+      "size": 24184,
+      "sha256": "e719a9ce5751938eeb9db8b8f824b758c087362649de0075a1c2cc6b4441d5e6"
     },
     {
       "path": "universe/who-drills-the-holes-for-the-cloud/index.html",
-      "size": 23087,
-      "sha256": "2f46ec1060d454ccb05167fec304faca9d42fd7b5666ca321a84a4024ad19d95"
+      "size": 23100,
+      "sha256": "82f1b990db95a30ea5f556ba3a9e73b6ad55decbfec6f705f7150518b50f554a"
     },
     {
       "path": "universe/who-flew-the-plane-across-america/index.html",
-      "size": 22407,
-      "sha256": "513403acf6cc89b162816b91b46c2511d2f397ad8df59f8538c51a9ed4204833"
+      "size": 22420,
+      "sha256": "7646afa639cb425da41a270477e5b06922dbc9f5967f55c1b17ad6c9fceeb2be"
     },
     {
       "path": "universe/who-frames-the-house-after-the-fire/index.html",
-      "size": 24178,
-      "sha256": "e45e42fb97d75e14bade897f2089f8ce028d7b7a03652d37c09f90946f1cf0a4"
+      "size": 24191,
+      "sha256": "25e6e35854f1d23cb8f118c5f1672122dcf5a965e519aa66e7650f9e092cb4d8"
     },
     {
       "path": "universe/who-grades-the-machines-homework/index.html",
-      "size": 24511,
-      "sha256": "c539875a7ec6c45c0e8fd367d7653246c271cd1f38ff7a3596405cc6c03fc5be"
+      "size": 24524,
+      "sha256": "a3ef86170fe16b8f6e3cd5fee2365129fd85075c69ef5f43a61f5f21fdde586f"
     },
     {
       "path": "universe/who-referees-the-quantum-grid/index.html",
-      "size": 22532,
-      "sha256": "319dcf17f5cec39f4c85bc6b5cd70f61bc0b1567aae681acf89b473462fe5857"
+      "size": 22545,
+      "sha256": "ab9be1c26c3522a1c17ad01f16d351b6318ffc0929812934a63b3df38aa7aeef"
     },
     {
       "path": "universe/who-sets-out-the-triangles-when-no-one-is-driving/index.html",
-      "size": 22586,
-      "sha256": "db3e4ccd281e021c654df6d677f5bb40ac645716fc416e119bd561809b2cc012"
+      "size": 22599,
+      "sha256": "f31461f23bcd2f4b8f886ad87f436881c40207edbf656cd8315e3d5b863bf53e"
     },
     {
       "path": "universe/who-will-give-hubble-a-lift/index.html",
-      "size": 22841,
-      "sha256": "09ff4c74f41445093e56a98cafcf2fbcfe6612dd85e36456287f3c7a4ced9e72"
+      "size": 22854,
+      "sha256": "1c60863693c5cdcf7c3e45e87b578e416db4a6ebe80f5222af667a1ee328f2bf"
     },
     {
       "path": "universe/why-barcelona-is-setting-mosquitoes-free/index.html",
-      "size": 24640,
-      "sha256": "b0a208e7066c5d11284c3614c7d0b786e3b6fa57bc0ca0890030f959028b917d"
+      "size": 24653,
+      "sha256": "c46efbe1d30d2bc5772b4b2e443e8d812ae4b873b6586813f171e6ebf953b70a"
     },
     {
       "path": "universe/why-cant-a-robotaxi-read-a-row-of-cones/index.html",
-      "size": 24118,
-      "sha256": "40e2fb67fe07f1fa1c83ace2f0b5324299fd37da73b3881af399016ab5767e0d"
+      "size": 24131,
+      "sha256": "4d4dc42d4462d353332f4fc264c65ad72e2afaf5b2359f099beb9f09afd4b8e8"
     },
     {
       "path": "universe/why-the-bats-skipped-the-dimmed-lamp/index.html",
-      "size": 21552,
-      "sha256": "add950776c3266de6ca1e691ca2a1cc636db28eaccfd7f0ada9ea61786c48caa"
+      "size": 21565,
+      "sha256": "4121bc937fa2bdce46dc289c0caf467643078b434f6542337ee41a784d535b66"
     },
     {
       "path": "universe/why-the-robot-gave-up-its-little-finger/index.html",
-      "size": 22111,
-      "sha256": "c17f620c96eaac1d82f0656a38ed24f66301c68a9dc902ce2ec4daf6db10dbf1"
+      "size": 22124,
+      "sha256": "17e48ef75e3a514eff1abef1db2cf844451fbb4c7f64049a8061a9fcbe7ffcca"
     },
     {
       "path": "what-if/index.html",
-      "size": 9418,
-      "sha256": "0cb44b14c3a2bac11cd4643a691c2a39428fd589b5d9f8585a261f9eceb11bfb"
+      "size": 9431,
+      "sha256": "33570cc4921c5b8838eb3a87ad78b8322fd5527de16ffe2545ae64bff4016e3e"
     },
     {
       "path": "who-we-are/index.html",
-      "size": 14839,
-      "sha256": "66bb40e82f5858abda98257a114bef1da8d0d8a758643f7708a912f93cb55050"
+      "size": 14852,
+      "sha256": "9af417189cc62e1b7b5c96e559f9f405b5923062b3383b3ba7e934c50645ba5b"
     }
   ],
   "api": [
@@ -2857,7 +2857,7 @@
     },
     {
       "path": "tools/build.mjs",
-      "sha256": "a838b8e6a24e4cbb07c9b1ecf26424fc7bee824994f2e480bc8b9d1a723131b7"
+      "sha256": "55df832041463461d8d72004666bb20cc0f9bf5ec180b9555afe7c01f589f334"
     },
     {
       "path": "tools/check-public.mjs",
