@@ -705,6 +705,24 @@
       "url": "https://enterimagine.com/universe/the-lightning-inside-a-raindrop/",
       "scheduled_at": "2026-12-25T17:30:00+01:00",
       "typefully_draft_id": 12964475
+    },
+    {
+      "log_number": 88,
+      "number": 87,
+      "slug": "can-your-gps-tell-how-risky-you-drive",
+      "title": "Can Your GPS Tell How Risky You Drive?",
+      "url": "https://enterimagine.com/universe/can-your-gps-tell-how-risky-you-drive/",
+      "scheduled_at": "2026-12-26T08:45:00+01:00",
+      "typefully_draft_id": 12987737
+    },
+    {
+      "log_number": 89,
+      "number": 88,
+      "slug": "the-quantum-simulator-that-learned-to-say-give-or-take",
+      "title": "The Quantum Simulator That Learned to Say \"Give or Take\"",
+      "url": "https://enterimagine.com/universe/the-quantum-simulator-that-learned-to-say-give-or-take/",
+      "scheduled_at": "2026-12-26T17:30:00+01:00",
+      "typefully_draft_id": 12987738
     }
   ]
 }
