@@ -44,6 +44,12 @@ for (const slug of dirs) {
 // Links that fail only for cloud servers but were opened by hand and work. Listed with the date of that check;
 // they count as warnings, so a red job always means a new problem. Re-check them now and then.
 const verifiedByHand = new Map([
+  ['https://www.natureasia.com/ja-jp/nature/659/8142/s41586-026-11228-6/%E8%87%AA%E5%BE%8B%E7%9A%84%E3%81%AA%E7%94%9F%E4%BD%93%E5%88%86%E5%AD%90%E6%93%8D%E4%BD%9C%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AEAI%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E5%AE%9F%E9%A8%93%E5%AE%A4', '2026-12-27'],
+  ['https://idsa.in/publisher/issuebrief/a-helium-shock-to-indias-quantum-technology-ambitions', '2026-12-27'],
+  ['https://files.gao.gov/reports/GAO-26-108053/index.html', '2026-12-27'],
+  ['https://www.canhealth.com/2021/10/20/worlds-first-delivery-of-lungs-by-drone/', '2026-12-27'],
+  ['https://doi.org/10.1038/s41586-026-10941-6', '2026-12-27'],
+  ['https://www.natureasia.com/en/info/press-releases/detail/9428', '2026-12-27'],
   ['https://kingcounty.gov/en/dept/dnrp/waste-services/hazardous-waste-program/news-events/news/2026-03-27-2026-legislative-recap', '2026-12-26'],
   ['https://www.nature.com/articles/s41586-023-05878-z.pdf', '2026-12-25'],
   ['https://doi.org/10.1038/s41586-026-11065-7', '2026-12-25'],

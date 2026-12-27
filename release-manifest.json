@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "51ed0729b9ea5bfa5aaaeb5b4a7cab1cb678d2f8",
-  "publicPolicySha256": "ad9dbc07eecff4953caa87b37ed9c2abc5c497634382b2db8fed3038ea6a7244",
+  "sourceCommit": "b722302290073015e22163e3fcc747eee427f3fa",
+  "publicPolicySha256": "9150a4bbbfe44716462ecd5159b38f2215496d08428553ccdc4d66ff963846a4",
   "nodeVersion": "v24.19.0",
-  "payloadId": "a523e36f04efab007cb1db831ef0125bcb21157c651dfd2401328f83bc97cb42",
+  "payloadId": "d9a7dd9465afbc9a84a91e0f10d2ce515c75f0fce9498617bbeaa4a4376d58d8",
   "files": [
     {
       "path": "404.html",
@@ -14,7 +14,7 @@
     {
       "path": "about/index.html",
       "size": 11413,
-      "sha256": "bc9728cf51396973973681d8cdcfa0b707c123df79d99321ed51fe3a60c334ca"
+      "sha256": "2dedf6670ce4b50ec8c03a9d2602ecd9858860e847705d6454bf02d8a9d03961"
     },
     {
       "path": "assets/articles/a-hurricane-season-on-one-graphics-card.webp",
@@ -45,6 +45,11 @@
       "path": "assets/articles/can-a-neural-network-find-the-enzyme-that-eats-your-sneakers.webp",
       "size": 62712,
       "sha256": "2adc83643c1e4b320a653ea73e90e651ffa2e04ce9015f6b36f7aad081fd7179"
+    },
+    {
+      "path": "assets/articles/can-glowing-sand-prove-the-ocean-took-our-carbon.webp",
+      "size": 47968,
+      "sha256": "9119d4a282316d466a89fa3adb75c09cb8545b28678f69733121e88b805bcdf6"
     },
     {
       "path": "assets/articles/can-you-cool-a-data-center-in-space.webp",
@@ -95,6 +100,11 @@
       "path": "assets/articles/covers/can-a-neural-network-find-the-enzyme-that-eats-your-sneakers.webp",
       "size": 94602,
       "sha256": "4b01f35b364c62fbd89acf6a0866c52cc6ca8dd451d402084a5c83754efab835"
+    },
+    {
+      "path": "assets/articles/covers/can-glowing-sand-prove-the-ocean-took-our-carbon.webp",
+      "size": 95620,
+      "sha256": "078ba64c8a9ba0dce74a363fb4e63cb7773faae9ff99c6e172f76cdcd6c8c807"
     },
     {
       "path": "assets/articles/covers/can-you-cool-a-data-center-in-space.webp",
@@ -252,6 +262,11 @@
       "sha256": "e098d6b58a97ada6b63a96a5aa8e6243fdea8b7dc2b4e18fefcd0b401b376fe0"
     },
     {
+      "path": "assets/articles/covers/the-conductor-moves-into-the-freezer.webp",
+      "size": 45524,
+      "sha256": "e3a958f42b0b3a79488b1c0abdd779216ca130d4c5c74d756cf325a207125c1a"
+    },
+    {
       "path": "assets/articles/covers/the-crater-we-made-on-purpose.webp",
       "size": 71102,
       "sha256": "180838674a0554051c32dd3b35abb8b70403cad6789a9491fe098c921a2f42c3"
@@ -345,6 +360,11 @@
       "path": "assets/articles/covers/the-kidney-that-flew-out-of-sight.webp",
       "size": 51812,
       "sha256": "27299c2a8a441ed7a2e5a50cf81e373b66531bae3569bb9dd3dea3a7fa919065"
+    },
+    {
+      "path": "assets/articles/covers/the-lab-that-calls-for-more-pipette-tips.webp",
+      "size": 70588,
+      "sha256": "6887b6531113575a7a104e49799c2b88ca6e459e26b04d9c17eb88c98bc676c6"
     },
     {
       "path": "assets/articles/covers/the-lab-that-never-sleeps.webp",
@@ -465,6 +485,11 @@
       "path": "assets/articles/covers/the-rescue-that-ran-out-of-sky.webp",
       "size": 65020,
       "sha256": "0ef79780491f1f397d8a2c78596c1af04eb67390dc477d42200b443dbe799ffe"
+    },
+    {
+      "path": "assets/articles/covers/the-robot-dog-that-stops-to-read-the-signs.webp",
+      "size": 100986,
+      "sha256": "8ddb36aec7abebc7e08ad746a2d2d4b490bd23b9f8e11f3b77aca276d6bea8f8"
     },
     {
       "path": "assets/articles/covers/the-robot-in-the-next-aisle.webp",
@@ -652,6 +677,11 @@
       "sha256": "898c73e9c78c0a0675749525979335f0b49dea4e9396eb68f7e7e83fa739fdb6"
     },
     {
+      "path": "assets/articles/covers/why-the-moons-solar-panels-have-to-stand-up.webp",
+      "size": 101200,
+      "sha256": "9dd1a500416de2492c0cccd1d64a9deafa82330e73d133cc1f1208f4e1c762f9"
+    },
+    {
       "path": "assets/articles/covers/why-the-robot-gave-up-its-little-finger.webp",
       "size": 55082,
       "sha256": "14dbd2dec338020bb994e1501fca71c819b5d2ba0637f86c64aa0bf7963bc886"
@@ -740,6 +770,11 @@
       "path": "assets/articles/share/can-a-neural-network-find-the-enzyme-that-eats-your-sneakers.jpg",
       "size": 169515,
       "sha256": "52b05005f62d688f13d3c46f9ee6455dfd2bf1a17a9fe3d0a16e7c99f106cb41"
+    },
+    {
+      "path": "assets/articles/share/can-glowing-sand-prove-the-ocean-took-our-carbon.jpg",
+      "size": 163451,
+      "sha256": "7bc78c0e3d24e863c00825555c58d7d6913a5c42083599bb326edd629637b219"
     },
     {
       "path": "assets/articles/share/can-you-cool-a-data-center-in-space.jpg",
@@ -897,6 +932,11 @@
       "sha256": "43d0af620db6dc4cb533582083447baa61a7a1b71f62bc5d0222812e2cac59bd"
     },
     {
+      "path": "assets/articles/share/the-conductor-moves-into-the-freezer.jpg",
+      "size": 103213,
+      "sha256": "aa5b7a5574182eaa9936f07db07c28b5b2daa9cac2d6a83d9f51f245638d8a23"
+    },
+    {
       "path": "assets/articles/share/the-crater-we-made-on-purpose.jpg",
       "size": 138035,
       "sha256": "f58c67cad7e099fb33272f7209e3ee2b87908106b3d43a2105be6f97ebad3808"
@@ -990,6 +1030,11 @@
       "path": "assets/articles/share/the-kidney-that-flew-out-of-sight.jpg",
       "size": 118877,
       "sha256": "af42468c058781859857d559f2b25ac6c614bf2837e9629b706385d840d5ba25"
+    },
+    {
+      "path": "assets/articles/share/the-lab-that-calls-for-more-pipette-tips.jpg",
+      "size": 150756,
+      "sha256": "cd69f96a3ffe0215161eacad704501fdd712a65e41ff3d3b7cda23d65b202174"
     },
     {
       "path": "assets/articles/share/the-lab-that-never-sleeps.jpg",
@@ -1110,6 +1155,11 @@
       "path": "assets/articles/share/the-rescue-that-ran-out-of-sky.jpg",
       "size": 132261,
       "sha256": "08496f463c4317483877fde887db955fcbbc56572cc8c9e2618ec67a4c9d284a"
+    },
+    {
+      "path": "assets/articles/share/the-robot-dog-that-stops-to-read-the-signs.jpg",
+      "size": 183100,
+      "sha256": "e50ae8484a936f7bd9baa4eeded47290a66142eab4add187f6389ab14bdc0bc7"
     },
     {
       "path": "assets/articles/share/the-robot-in-the-next-aisle.jpg",
@@ -1297,6 +1347,11 @@
       "sha256": "31e5589f1d61987bc48f5f4c48b0375ec5db22816cba61d1b39d6a99bbb68310"
     },
     {
+      "path": "assets/articles/share/why-the-moons-solar-panels-have-to-stand-up.jpg",
+      "size": 179807,
+      "sha256": "f50fd1c5263f95bb9ac8b97343c7399a4f02b9e5e8ae1295772e4f6ba3d9018a"
+    },
+    {
       "path": "assets/articles/share/why-the-robot-gave-up-its-little-finger.jpg",
       "size": 119741,
       "sha256": "0a1cd3b463185b32270d2312c5ae59b6ca4cfebb0a9fcc52036b027971ba6111"
@@ -1380,6 +1435,11 @@
       "path": "assets/articles/the-coastline-that-slid-two-feet.webp",
       "size": 46608,
       "sha256": "08c2a848785b72230274b718638fba446fdb5199f420a14494543414175c1026"
+    },
+    {
+      "path": "assets/articles/the-conductor-moves-into-the-freezer.webp",
+      "size": 47728,
+      "sha256": "8583721fe3e533915c7c7ea71af7ef578ba944035cc5efc4c3db731ce5fc662c"
     },
     {
       "path": "assets/articles/the-crater-we-made-on-purpose.webp",
@@ -1475,6 +1535,11 @@
       "path": "assets/articles/the-kidney-that-flew-out-of-sight.webp",
       "size": 41664,
       "sha256": "0db6cf6844ca5ec281881528c9a380319dfd9be50d6c95df99aefe1f06a728ae"
+    },
+    {
+      "path": "assets/articles/the-lab-that-calls-for-more-pipette-tips.webp",
+      "size": 56876,
+      "sha256": "587ca9f75001c2adf8a0244e3ae3aca06e4419beabcd352e606cd05eeb11699e"
     },
     {
       "path": "assets/articles/the-lab-that-never-sleeps.webp",
@@ -1595,6 +1660,11 @@
       "path": "assets/articles/the-rescue-that-ran-out-of-sky.webp",
       "size": 47016,
       "sha256": "a3432bcb24aaa70471a6f7aac6e1568e4ee74a85da79da8df3c32d9c1e091998"
+    },
+    {
+      "path": "assets/articles/the-robot-dog-that-stops-to-read-the-signs.webp",
+      "size": 44722,
+      "sha256": "d201636e3fc957b42af1661de03b2fb6f31ecacd57acd32c6e5491b80b386614"
     },
     {
       "path": "assets/articles/the-robot-in-the-next-aisle.webp",
@@ -1780,6 +1850,11 @@
       "path": "assets/articles/why-the-bats-skipped-the-dimmed-lamp.webp",
       "size": 37074,
       "sha256": "e58b40b2d35e334bca6afe86f0d3c1db4f41892e130344166221173997c2ca04"
+    },
+    {
+      "path": "assets/articles/why-the-moons-solar-panels-have-to-stand-up.webp",
+      "size": 33928,
+      "sha256": "2b6d6085101fac35009b425f83b14c8d58a3001be189b3e78282230cbdc994dc"
     },
     {
       "path": "assets/articles/why-the-robot-gave-up-its-little-finger.webp",
@@ -1998,18 +2073,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 60693,
-      "sha256": "31d58a20014ced541ee2c1d1f8397f4a8ce6e6410f6ab597fad69f87ec9d3a73"
+      "size": 62881,
+      "sha256": "cc65cc02c64ab56040de6c42fdd267c6c6d55a4c35167756fbd2cb9942e5e074"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 37500,
-      "sha256": "b9f31ea135a451ee5515f0d9bbd08838900e85c4d39a98fac27e908d01df2171"
+      "size": 38226,
+      "sha256": "c933d2b3d4d2db543a7902bd19b4f9d3bf57fc86e2ed2b6406a29f867702217f"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 51436,
-      "sha256": "14cc74be8d7217f215e4ed8433b8284e42faeab1d1cfefd12ab4f59616b61e02"
+      "size": 53651,
+      "sha256": "ad82b82b4958d9ad09afd5a750ad29b5c57013bc99cc5c97c840012130a93b8d"
     },
     {
       "path": "explore/index.html",
@@ -2018,18 +2093,18 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 48209,
-      "sha256": "edb6f6d0f6bfdbcc09b07387f6ff87706a3173ca04986a635c69a917b3befaef"
+      "size": 49720,
+      "sha256": "1640f357eb733c0ea23dee2f4529b731df6afe780c2e2a6762d06464bb75a2c7"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 33208,
-      "sha256": "748ad63136a4547e71b8b29300abeaad2e4d3c30c277dd62c342f4d1ab70bbcd"
+      "size": 33945,
+      "sha256": "29308c140a0dc3abe8c2e3b727eea5f72540cf82e07c40578f761606ecce993c"
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 35790,
-      "sha256": "bee502f4e6f4452ff8cacaae8c832ca03e5d9ed5f09c449fb055db6d24bec7ac"
+      "size": 37908,
+      "sha256": "c5b9f8ba70ed1a623331a0cde34c0d9bfeb9fbd74a8b831f5ed5a0893510505f"
     },
     {
       "path": "explore/smart-cities/index.html",
@@ -2043,8 +2118,8 @@
     },
     {
       "path": "explore/space/index.html",
-      "size": 32036,
-      "sha256": "603dc37ca70dd76e27325cc001ef65e3ed86883ba481797c3addd9aec4760f67"
+      "size": 33428,
+      "sha256": "67c00a5c8a21a2d419cb47c4b0f8682f88f687b0c9466c154a73dbeb9359fa17"
     },
     {
       "path": "index.html",
@@ -2083,8 +2158,8 @@
     },
     {
       "path": "src/home-data.js",
-      "size": 1182,
-      "sha256": "bb9efb330b3b2670f3a517fc1ebebd8bdc51ec0702273721b60552174f910e31"
+      "size": 1237,
+      "sha256": "19ee01d1e6dd7545ca9ecb1cbbd241279f4cdac6dc94815fc348abea2afb4158"
     },
     {
       "path": "src/idea-main.js",
@@ -2197,6 +2272,11 @@
       "sha256": "7b8f46a01dc48b3cc6d3f1764237f904611d4dc1bd7a879f30bdef101d2871a5"
     },
     {
+      "path": "universe/can-glowing-sand-prove-the-ocean-took-our-carbon/index.html",
+      "size": 23153,
+      "sha256": "6aa277a8fc0e0ff77246b931c7d05d8ae2f11efff36758993569b22b4c2c87f3"
+    },
+    {
       "path": "universe/can-you-cool-a-data-center-in-space/index.html",
       "size": 19471,
       "sha256": "7ade3f15c9c5245e4e727771a10358777160462aa89971888d0b508d5705ac21"
@@ -2248,8 +2328,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 194812,
-      "sha256": "e37d08690b199a65444a0bcc69cb6d7e1594041144e8bd05cdac9223bd78ec2e"
+      "size": 202972,
+      "sha256": "4f2dec8634af6076c7a594d087fce41185b4eca72676fcab23a75d1e06efc3ba"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2357,6 +2437,11 @@
       "sha256": "b04407f46bcd33799c4e99aab7beb4a870507de9bbca1e50bb90c1e5d9c7561f"
     },
     {
+      "path": "universe/the-conductor-moves-into-the-freezer/index.html",
+      "size": 21096,
+      "sha256": "9390d2676559d76d0d97facccf5d61411a05553dd9384a12b4dd25dc298794eb"
+    },
+    {
       "path": "universe/the-crater-we-made-on-purpose/index.html",
       "size": 24529,
       "sha256": "e400817f05fcc460d35757cf5542687a3c1203521f60dd4a841ba3c4b9f7b9c4"
@@ -2428,8 +2513,8 @@
     },
     {
       "path": "universe/the-gene-edit-that-arrives-by-drip/index.html",
-      "size": 23022,
-      "sha256": "92a549e003fab1b0cf84612d6f109458db9b3ff58c8b11abb8b520ba0c97219d"
+      "size": 23206,
+      "sha256": "69d36ffb1f6019276f7ae9285b6b37af3cd36d050573946afdf86f23451191a3"
     },
     {
       "path": "universe/the-germs-that-know-where-the-pipes-will-fail/index.html",
@@ -2450,6 +2535,11 @@
       "path": "universe/the-kidney-that-flew-out-of-sight/index.html",
       "size": 22457,
       "sha256": "47b6a47be021cdd7ea070b3ba89f35a5cc5006fdaf922f2e3119d0a3ea47ad58"
+    },
+    {
+      "path": "universe/the-lab-that-calls-for-more-pipette-tips/index.html",
+      "size": 21714,
+      "sha256": "6f5ac3c532d7ed1ba17d473042169f78af3da930cc0277a584990821210e6682"
     },
     {
       "path": "universe/the-lab-that-never-sleeps/index.html",
@@ -2570,6 +2660,11 @@
       "path": "universe/the-rescue-that-ran-out-of-sky/index.html",
       "size": 25427,
       "sha256": "f054f5900207efc74ea8f2feb25bc28ce36da597fbaac29c58c809ee0852b51d"
+    },
+    {
+      "path": "universe/the-robot-dog-that-stops-to-read-the-signs/index.html",
+      "size": 22618,
+      "sha256": "d2b2ba28b2ccb81092a0fc8fe7008695fdd3ca0090faa12c51645d4408911922"
     },
     {
       "path": "universe/the-robot-in-the-next-aisle/index.html",
@@ -2757,6 +2852,11 @@
       "sha256": "4121bc937fa2bdce46dc289c0caf467643078b434f6542337ee41a784d535b66"
     },
     {
+      "path": "universe/why-the-moons-solar-panels-have-to-stand-up/index.html",
+      "size": 22990,
+      "sha256": "fb7d5ca980ffbf98670d54d9cb557228b3e84681bbfce6b28bf66938e97edeab"
+    },
+    {
       "path": "universe/why-the-robot-gave-up-its-little-finger/index.html",
       "size": 22124,
       "sha256": "17e48ef75e3a514eff1abef1db2cf844451fbb4c7f64049a8061a9fcbe7ffcca"
@@ -2917,7 +3017,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "ad9dbc07eecff4953caa87b37ed9c2abc5c497634382b2db8fed3038ea6a7244"
+      "sha256": "9150a4bbbfe44716462ecd5159b38f2215496d08428553ccdc4d66ff963846a4"
     },
     {
       "path": "tools/recovery-kit.mjs",
