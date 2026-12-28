@@ -741,6 +741,24 @@
       "url": "https://enterimagine.com/universe/the-bus-that-was-stopped-by-a-bike-path/",
       "scheduled_at": "2026-12-27T17:30:00+01:00",
       "typefully_draft_id": 13010887
+    },
+    {
+      "log_number": 92,
+      "number": 91,
+      "slug": "hotter-than-boiling-100-meters-down",
+      "title": "Hotter Than Boiling, 100 Meters Down",
+      "url": "https://enterimagine.com/universe/hotter-than-boiling-100-meters-down/",
+      "scheduled_at": "2026-12-28T08:45:00+01:00",
+      "typefully_draft_id": 13039258
+    },
+    {
+      "log_number": 93,
+      "number": 92,
+      "slug": "what-the-river-mud-knows-about-old-tights",
+      "title": "What the River Mud Knows About Old Tights",
+      "url": "https://enterimagine.com/universe/what-the-river-mud-knows-about-old-tights/",
+      "scheduled_at": "2026-12-28T17:30:00+01:00",
+      "typefully_draft_id": 13039259
     }
   ]
 }
