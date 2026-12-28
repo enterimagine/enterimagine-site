@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "b722302290073015e22163e3fcc747eee427f3fa",
-  "publicPolicySha256": "9150a4bbbfe44716462ecd5159b38f2215496d08428553ccdc4d66ff963846a4",
+  "sourceCommit": "1a73b73696ecbfe87bfd13836f45408cecd5f4fb",
+  "publicPolicySha256": "1513770d2a70cd861eabd7d4b1321ad6a1155f33b3ed3fce0cf64b016db6f56a",
   "nodeVersion": "v24.19.0",
-  "payloadId": "d9a7dd9465afbc9a84a91e0f10d2ce515c75f0fce9498617bbeaa4a4376d58d8",
+  "payloadId": "69b724bea1bc0fd625e949ec075bf9351b6629f1683be3bd9499a46c5c06bd87",
   "files": [
     {
       "path": "404.html",
@@ -14,7 +14,7 @@
     {
       "path": "about/index.html",
       "size": 11413,
-      "sha256": "2dedf6670ce4b50ec8c03a9d2602ecd9858860e847705d6454bf02d8a9d03961"
+      "sha256": "f14d78286278d7a9a1ffd11183a92d9837cc223fc5dd51c08a2b217402e6cfc9"
     },
     {
       "path": "assets/articles/a-hurricane-season-on-one-graphics-card.webp",
@@ -25,6 +25,11 @@
       "path": "assets/articles/a-power-bank-with-a-trailer-hitch.webp",
       "size": 38492,
       "sha256": "cc6cdb307fc27351adeefcc41ea36468b09e44714d083bf5a93e18cbefb20309"
+    },
+    {
+      "path": "assets/articles/atlas-puts-on-roller-skates.webp",
+      "size": 37944,
+      "sha256": "b72fbe0bb2a6a4a6327b40e8ec230d747add3d97d12ec93b2fdb63014921b716"
     },
     {
       "path": "assets/articles/batteries-in-waiting.webp",
@@ -82,6 +87,11 @@
       "sha256": "6a6145fa6380f305d86d526ecb39ccffc254fab908ab6fcd9854e9d8d69a366c"
     },
     {
+      "path": "assets/articles/covers/atlas-puts-on-roller-skates.webp",
+      "size": 60454,
+      "sha256": "0f7dfe6935c971ee46a03d08e3289d3f60ff81e0e287f918c2932352fe9c4efb"
+    },
+    {
       "path": "assets/articles/covers/batteries-in-waiting.webp",
       "size": 33212,
       "sha256": "a00064074d2caa9f763aa9b41944398e2d5fc5a447071f75d4890f57d45662a3"
@@ -125,6 +135,11 @@
       "path": "assets/articles/covers/counting-the-crashes-that-never-happened.webp",
       "size": 102240,
       "sha256": "fd4f661988b339f60057c5d9769ddd26d9facbafab34f787b306fe535a33d134"
+    },
+    {
+      "path": "assets/articles/covers/drains-built-for-a-smaller-rain.webp",
+      "size": 132036,
+      "sha256": "d171f2a263620521a4d88d156e690e2b8fbd8289db5fd750046234842de984ff"
     },
     {
       "path": "assets/articles/covers/five-qubits-one-wire.webp",
@@ -260,6 +275,11 @@
       "path": "assets/articles/covers/the-coastline-that-slid-two-feet.webp",
       "size": 76860,
       "sha256": "e098d6b58a97ada6b63a96a5aa8e6243fdea8b7dc2b4e18fefcd0b401b376fe0"
+    },
+    {
+      "path": "assets/articles/covers/the-computer-that-takes-eight-hours-to-add.webp",
+      "size": 40744,
+      "sha256": "abd8703da9f4ada33150d86b43d8c418fdcdcc9a85f32f01ba6ace5a09db0a63"
     },
     {
       "path": "assets/articles/covers/the-conductor-moves-into-the-freezer.webp",
@@ -452,6 +472,11 @@
       "sha256": "e7fccc8b6b5617b4cd8bb4187165fa446064a32562722ace81ec9ab13fb0eb0d"
     },
     {
+      "path": "assets/articles/covers/the-plastic-that-grows-from-martian-dirt.webp",
+      "size": 58382,
+      "sha256": "64e5c88542c942d55081235eb38d6b6c808bdc91480bd151c2f6a82c845e02b8"
+    },
+    {
       "path": "assets/articles/covers/the-power-plant-that-drills-sideways.webp",
       "size": 126830,
       "sha256": "2eb1a89e6ffc98e10e638cd6091c37229c2f5d6dff134812aa4e36b24b4580d5"
@@ -520,6 +545,11 @@
       "path": "assets/articles/covers/the-satellites-that-hum-without-meaning-to.webp",
       "size": 92044,
       "sha256": "9e4eb9ee0798d8cf093750598a494a07ca960ec88df9162db10431522694f830"
+    },
+    {
+      "path": "assets/articles/covers/the-second-opinion-in-the-cockpit.webp",
+      "size": 50264,
+      "sha256": "b9d9e6b574dbc24655f1bd07456fa2bc4579f454af5f77d5b571c6cd2737d2b2"
     },
     {
       "path": "assets/articles/covers/the-server-farm-that-warms-your-living-room.webp",
@@ -687,6 +717,11 @@
       "sha256": "14dbd2dec338020bb994e1501fca71c819b5d2ba0637f86c64aa0bf7963bc886"
     },
     {
+      "path": "assets/articles/drains-built-for-a-smaller-rain.webp",
+      "size": 43708,
+      "sha256": "43908e6d2606a16a668c58170e4f3fdd0b1d358f033928ea3389f48f08a3d189"
+    },
+    {
       "path": "assets/articles/five-qubits-one-wire.webp",
       "size": 44854,
       "sha256": "f8226d3c76ae98ef5c651749ea2de30b526547050dc76a57109172b8c04103e8"
@@ -752,6 +787,11 @@
       "sha256": "b4e6168da608927989678bf9bccba68d619f4c8bb108d9ed464786b19d39e0a3"
     },
     {
+      "path": "assets/articles/share/atlas-puts-on-roller-skates.jpg",
+      "size": 133574,
+      "sha256": "e44e6c9e3de39d0bbb30cb5cb0b93947d786348d2601565b701606d2bef869d0"
+    },
+    {
       "path": "assets/articles/share/batteries-in-waiting.jpg",
       "size": 87754,
       "sha256": "c8874c5b9689b62cc461ceba716af7a351f47de7974d721b54cf12ce9f19c5fb"
@@ -795,6 +835,11 @@
       "path": "assets/articles/share/counting-the-crashes-that-never-happened.jpg",
       "size": 192515,
       "sha256": "5e43f0fe4031b215608419db24c10fe8cfa3872c4109ed5c21d93ecd0aae89d4"
+    },
+    {
+      "path": "assets/articles/share/drains-built-for-a-smaller-rain.jpg",
+      "size": 218336,
+      "sha256": "c917196426bcead7a4a7115481c7330ba162fb96a6a38240eeca5540661c1269"
     },
     {
       "path": "assets/articles/share/five-qubits-one-wire.jpg",
@@ -930,6 +975,11 @@
       "path": "assets/articles/share/the-coastline-that-slid-two-feet.jpg",
       "size": 151084,
       "sha256": "43d0af620db6dc4cb533582083447baa61a7a1b71f62bc5d0222812e2cac59bd"
+    },
+    {
+      "path": "assets/articles/share/the-computer-that-takes-eight-hours-to-add.jpg",
+      "size": 101779,
+      "sha256": "e6c86287c132378126213d86bdffd766b33e7ff1b9ab46bbfb2de83def3f4a2c"
     },
     {
       "path": "assets/articles/share/the-conductor-moves-into-the-freezer.jpg",
@@ -1122,6 +1172,11 @@
       "sha256": "b6069beea2ce4c7c989ece80a6569756dd8523506a14afc308daa3bac472fb37"
     },
     {
+      "path": "assets/articles/share/the-plastic-that-grows-from-martian-dirt.jpg",
+      "size": 129393,
+      "sha256": "66a8e6a8b62044105549a710de2521b650bef6a75a8fa3c95f2b1707d1379fde"
+    },
+    {
       "path": "assets/articles/share/the-power-plant-that-drills-sideways.jpg",
       "size": 212393,
       "sha256": "7cdad1318ec460abf4dfe5ddcd62a77cc4185fbb23583f58d8cd58dd1aade81c"
@@ -1190,6 +1245,11 @@
       "path": "assets/articles/share/the-satellites-that-hum-without-meaning-to.jpg",
       "size": 172668,
       "sha256": "f36d6d04e88be12516e0acc19dd61d6e5cbf70f27a2df0ea47d8b9bc8b3c2ea2"
+    },
+    {
+      "path": "assets/articles/share/the-second-opinion-in-the-cockpit.jpg",
+      "size": 113481,
+      "sha256": "005060eec083e0c8d7da43d0e402f8ecd63cfab676193d82b038b4fff4fdd9a7"
     },
     {
       "path": "assets/articles/share/the-server-farm-that-warms-your-living-room.jpg",
@@ -1437,6 +1497,11 @@
       "sha256": "08c2a848785b72230274b718638fba446fdb5199f420a14494543414175c1026"
     },
     {
+      "path": "assets/articles/the-computer-that-takes-eight-hours-to-add.webp",
+      "size": 40482,
+      "sha256": "2949db52fa2513543f118641ea42e972a13c13a760a98423f79cc29c7ebb7e51"
+    },
+    {
       "path": "assets/articles/the-conductor-moves-into-the-freezer.webp",
       "size": 47728,
       "sha256": "8583721fe3e533915c7c7ea71af7ef578ba944035cc5efc4c3db731ce5fc662c"
@@ -1627,6 +1692,11 @@
       "sha256": "67e0fbbf944cf7f38f1d0669f0a3b85b5b8d149e3eb451d7e75a842b0361d1ef"
     },
     {
+      "path": "assets/articles/the-plastic-that-grows-from-martian-dirt.webp",
+      "size": 39480,
+      "sha256": "7a8e15330cc0951c6e427bfac4fcd6578109f529373acacbb43de8c12af46ef7"
+    },
+    {
       "path": "assets/articles/the-power-plant-that-drills-sideways.webp",
       "size": 44550,
       "sha256": "44eeefc998ce3b4d1e52c6310162b8c3fb9e772bcdbe51a828956056a8984f16"
@@ -1695,6 +1765,11 @@
       "path": "assets/articles/the-satellites-that-hum-without-meaning-to.webp",
       "size": 50112,
       "sha256": "7ba53a103593ec3e4f2f0304f6ad6ae578e52ea6bf5e94a9757a63ec610c5c2f"
+    },
+    {
+      "path": "assets/articles/the-second-opinion-in-the-cockpit.webp",
+      "size": 35080,
+      "sha256": "5fde68a5445549ef9a486f93de4b349e832b04468c0c3262e592acda9f254226"
     },
     {
       "path": "assets/articles/the-server-farm-that-warms-your-living-room.webp",
@@ -2073,18 +2148,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 62881,
-      "sha256": "cc65cc02c64ab56040de6c42fdd267c6c6d55a4c35167756fbd2cb9942e5e074"
+      "size": 64917,
+      "sha256": "95532c1b28af67a90fb8b98e792a0b11b05e346b6a981f33d5f8bb72d03820d7"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 38226,
-      "sha256": "c933d2b3d4d2db543a7902bd19b4f9d3bf57fc86e2ed2b6406a29f867702217f"
+      "size": 39563,
+      "sha256": "8a37198fc3e0db13e06169beb9b193afa60feb50da4aee4eea4d77c611454ee6"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 53651,
-      "sha256": "ad82b82b4958d9ad09afd5a750ad29b5c57013bc99cc5c97c840012130a93b8d"
+      "size": 54280,
+      "sha256": "485c7a737939b032860cd63d401ec940abf4f18f19b20e0f295e5d5910b6a8f8"
     },
     {
       "path": "explore/index.html",
@@ -2093,8 +2168,8 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 49720,
-      "sha256": "1640f357eb733c0ea23dee2f4529b731df6afe780c2e2a6762d06464bb75a2c7"
+      "size": 51747,
+      "sha256": "51c565661c48b3c6b7a9eec25beb139e432d7857f593083aa17e2b7a0a31183a"
     },
     {
       "path": "explore/quantum-computing/index.html",
@@ -2103,23 +2178,23 @@
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 37908,
-      "sha256": "c5b9f8ba70ed1a623331a0cde34c0d9bfeb9fbd74a8b831f5ed5a0893510505f"
+      "size": 38529,
+      "sha256": "6d338ceac0ff3eab43a7f25243275a620a41e9b0cfed21e7fcf3f0f8f7be57ae"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 42043,
-      "sha256": "3c15dcfaf3bbfc98c8a37c431b1530e58b1b18212a2a8a9ee907a30edb90c2e7"
+      "size": 42741,
+      "sha256": "4c8e000cecb9c3a7471f5ce0bd58740bad681e0ca056f77a4784f537b9c544f8"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 37906,
-      "sha256": "0aad90c03dcd5f832c17ca528ea73dcb1f31ec34cef19ca93a6ec0a42b01624c"
+      "size": 38613,
+      "sha256": "555d4309a70dc129fb795f39f188f0132bf0b57c3ec3a73d9051fe72cb9a3ba4"
     },
     {
       "path": "explore/space/index.html",
-      "size": 33428,
-      "sha256": "67c00a5c8a21a2d419cb47c4b0f8682f88f687b0c9466c154a73dbeb9359fa17"
+      "size": 34764,
+      "sha256": "5964e0889379d8e0949a5a535bc6eee7e6e1bc9b538e98a3efd2b29b9f1c017a"
     },
     {
       "path": "index.html",
@@ -2158,8 +2233,8 @@
     },
     {
       "path": "src/home-data.js",
-      "size": 1237,
-      "sha256": "19ee01d1e6dd7545ca9ecb1cbbd241279f4cdac6dc94815fc348abea2afb4158"
+      "size": 1216,
+      "sha256": "40a5799f3f5c345390d0b4daa2b9e144156246c857b1f7adcd336707da96a496"
     },
     {
       "path": "src/idea-main.js",
@@ -2252,6 +2327,11 @@
       "sha256": "9e5bdd55b350951fc28c2e5d99467827c31708ec7db6ba48aa6557ca1d2a966a"
     },
     {
+      "path": "universe/atlas-puts-on-roller-skates/index.html",
+      "size": 22206,
+      "sha256": "8bb041c30597bde34087f7e804023033b2b2e5067572a6bbc88ec91e3fdf60f0"
+    },
+    {
       "path": "universe/batteries-in-waiting/index.html",
       "size": 25096,
       "sha256": "aa658a45b3639a2887cc09ed515684e6fc8780fec0dcb3fa88f7447129fa4eb3"
@@ -2297,6 +2377,11 @@
       "sha256": "c9fac0f3bf1d4c4dc6962c231475dbee93238e3f35852362c91e937e900baa7a"
     },
     {
+      "path": "universe/drains-built-for-a-smaller-rain/index.html",
+      "size": 24322,
+      "sha256": "b7785d8d39209976e40a100f7c0045fce6eb43f193783e9f61a946ba3fe6be94"
+    },
+    {
       "path": "universe/five-qubits-one-wire/index.html",
       "size": 23592,
       "sha256": "e5a092c01e6eb43eb0de3d75d3f1ec29b779f2049d909a56bdad6303ae1eb025"
@@ -2328,8 +2413,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 202972,
-      "sha256": "4f2dec8634af6076c7a594d087fce41185b4eca72676fcab23a75d1e06efc3ba"
+      "size": 210494,
+      "sha256": "9d6bf5777b2c7a3fcc2ecb2426e637344dc53cc8ec1f4bd90fca00c27e854861"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2437,9 +2522,14 @@
       "sha256": "b04407f46bcd33799c4e99aab7beb4a870507de9bbca1e50bb90c1e5d9c7561f"
     },
     {
+      "path": "universe/the-computer-that-takes-eight-hours-to-add/index.html",
+      "size": 23587,
+      "sha256": "dd90a53bfbed2e44379f8d038c1adc6aa0fefc82c53f0a4ce4e60731bfeb30bd"
+    },
+    {
       "path": "universe/the-conductor-moves-into-the-freezer/index.html",
-      "size": 21096,
-      "sha256": "9390d2676559d76d0d97facccf5d61411a05553dd9384a12b4dd25dc298794eb"
+      "size": 21262,
+      "sha256": "015c9e6ddb336b67cd3dc3a4f9be1211e222428259a96b417f70f9b7c5561c3f"
     },
     {
       "path": "universe/the-crater-we-made-on-purpose/index.html",
@@ -2627,6 +2717,11 @@
       "sha256": "4f98cf9b628708fbaf78c4fc4220a2a77b947d84905b8ed84dce3cc42c6a2470"
     },
     {
+      "path": "universe/the-plastic-that-grows-from-martian-dirt/index.html",
+      "size": 22207,
+      "sha256": "e57e904809dbcc89953b96316463948bc63a1539a65edecf2cf858d4f42ec625"
+    },
+    {
       "path": "universe/the-power-plant-that-drills-sideways/index.html",
       "size": 23309,
       "sha256": "815b1e8a416c6b1dd57a149efa0fef9ab51125cfbe3a76083baea3610b5190db"
@@ -2695,6 +2790,11 @@
       "path": "universe/the-satellites-that-hum-without-meaning-to/index.html",
       "size": 24662,
       "sha256": "c31bdd9f801ae12baa8a1bf0775327b8e5219f593e8650f90957a3d41eb38d6b"
+    },
+    {
+      "path": "universe/the-second-opinion-in-the-cockpit/index.html",
+      "size": 24684,
+      "sha256": "193fea0dd88c02e114a986ae421c03050e40340b609106ab0c316cbc5b6fc2e7"
     },
     {
       "path": "universe/the-server-farm-that-warms-your-living-room/index.html",
@@ -3017,7 +3117,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "9150a4bbbfe44716462ecd5159b38f2215496d08428553ccdc4d66ff963846a4"
+      "sha256": "1513770d2a70cd861eabd7d4b1321ad6a1155f33b3ed3fce0cf64b016db6f56a"
     },
     {
       "path": "tools/recovery-kit.mjs",
