@@ -15,6 +15,14 @@
       "scheduled_at": "2026-12-21T13:00:00+01:00",
       "typefully_draft_id": 12852141,
       "note": "Weekly LinkedIn episode series. Facts from enterimagine.com episode page (YouTube description could not be read; page has no figures). Disclosure included as a precaution: the episode page does not mention NIO or IonQ, but the companion article mentions NIO."
+    },
+    {
+      "episode": "003",
+      "title": "When Stations Become a Network",
+      "youtube_url": "https://youtu.be/VZLM67NbZdQ",
+      "scheduled_at": "2026-12-28T13:00:00+01:00",
+      "typefully_draft_id": 13041730,
+      "note": "Weekly LinkedIn episode series. Facts from the YouTube description and enterimagine.com episode page. Disclosure included (YouTube description mentions NIO)."
     }
   ]
 }
