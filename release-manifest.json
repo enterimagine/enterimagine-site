@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "1a73b73696ecbfe87bfd13836f45408cecd5f4fb",
-  "publicPolicySha256": "1513770d2a70cd861eabd7d4b1321ad6a1155f33b3ed3fce0cf64b016db6f56a",
+  "sourceCommit": "5a79ed40a01ce010f010cd4e91279a0b555f2f59",
+  "publicPolicySha256": "275864e1edc105288cde642168528b8d21a35936e5284c5ffca95b17e535611e",
   "nodeVersion": "v24.19.0",
-  "payloadId": "69b724bea1bc0fd625e949ec075bf9351b6629f1683be3bd9499a46c5c06bd87",
+  "payloadId": "9df608865f234209c337131eb0bf8928aca6f85d98fa69e06868cf9cea76cd28",
   "files": [
     {
       "path": "404.html",
@@ -14,7 +14,7 @@
     {
       "path": "about/index.html",
       "size": 11413,
-      "sha256": "f14d78286278d7a9a1ffd11183a92d9837cc223fc5dd51c08a2b217402e6cfc9"
+      "sha256": "4ce52d89063aa50f66fc2cfdc3b0a13c5bd6c55a0479c516fe65ce954c52dd0f"
     },
     {
       "path": "assets/articles/a-hurricane-season-on-one-graphics-card.webp",
@@ -432,6 +432,11 @@
       "sha256": "c3a2b6b33f6d6857d742880627f6c5aee3707452d0e4f18f053a5b365b6d1e29"
     },
     {
+      "path": "assets/articles/covers/the-motor-you-could-sew-into-a-sleeve.webp",
+      "size": 34232,
+      "sha256": "e3ae5cc274d2495176a7d88d4ba9f9c729bcd12d856d361fedd9aa1bfcbb2c80"
+    },
+    {
       "path": "assets/articles/covers/the-narrow-waist-of-everything.webp",
       "size": 94426,
       "sha256": "064e972bbb32e78f6f36da5d431e78e826f865d9263b2f94ee5298a4048f6504"
@@ -477,9 +482,19 @@
       "sha256": "64e5c88542c942d55081235eb38d6b6c808bdc91480bd151c2f6a82c845e02b8"
     },
     {
+      "path": "assets/articles/covers/the-plastic-that-packs-its-own-cleanup-crew.webp",
+      "size": 56892,
+      "sha256": "b209dc1aa7045b5765773b15bbdd6d0762e2a3e57dbe01146c5cdd10e28336a5"
+    },
+    {
       "path": "assets/articles/covers/the-power-plant-that-drills-sideways.webp",
       "size": 126830,
       "sha256": "2eb1a89e6ffc98e10e638cd6091c37229c2f5d6dff134812aa4e36b24b4580d5"
+    },
+    {
+      "path": "assets/articles/covers/the-power-plant-waiting-for-the-first-barge.webp",
+      "size": 93432,
+      "sha256": "ec0dccd88286cb97fa39b79d0f599e2a5832991a83b5e61914daed1d3f0c2f16"
     },
     {
       "path": "assets/articles/covers/the-protein-that-bound-the-wrong-thing.webp",
@@ -557,6 +572,11 @@
       "sha256": "654a6c468c89b1409398533574e0ec7437efed25add0253715485c50df925081"
     },
     {
+      "path": "assets/articles/covers/the-shoebox-that-will-try-to-land-on-an-asteroid.webp",
+      "size": 61474,
+      "sha256": "be58b8a72de28c3d09d8848a27092592a0205fc331692927de8cf0083085b16d"
+    },
+    {
       "path": "assets/articles/covers/the-solar-cell-that-gave-up-germanium.webp",
       "size": 82868,
       "sha256": "f1946d9273411c4157aa66bb66cff9db4c1e2f9575f1ea727bc40e30b7067459"
@@ -590,6 +610,11 @@
       "path": "assets/articles/covers/the-swimmer-grown-in-a-dish.webp",
       "size": 48526,
       "sha256": "c350ca953eaa042d52f1bfaca262e280ab0d8d69209a15bf538694c6b093e99c"
+    },
+    {
+      "path": "assets/articles/covers/the-traffic-cones-that-drive-themselves-to-work.webp",
+      "size": 42274,
+      "sha256": "0de4c0b7b77c7b7e65a05175065fee22844301aea04fed678b2dda19f6698e44"
     },
     {
       "path": "assets/articles/covers/the-voice-on-the-radio-isnt-in-the-plane.webp",
@@ -1132,6 +1157,11 @@
       "sha256": "790ffd4aa5cc9fceaf349afe6ecfbeb45b1a6f9c524c96b7722f75da96ed6cdf"
     },
     {
+      "path": "assets/articles/share/the-motor-you-could-sew-into-a-sleeve.jpg",
+      "size": 85250,
+      "sha256": "28011ee8b6de47bbd866aa7437953ac5f6745110a826093924de0ad192271b89"
+    },
+    {
       "path": "assets/articles/share/the-narrow-waist-of-everything.jpg",
       "size": 136133,
       "sha256": "75d17198ca5795fdaff0240dbe46cd4744b8065355c37afe6add5ab4e7851b29"
@@ -1177,9 +1207,19 @@
       "sha256": "66a8e6a8b62044105549a710de2521b650bef6a75a8fa3c95f2b1707d1379fde"
     },
     {
+      "path": "assets/articles/share/the-plastic-that-packs-its-own-cleanup-crew.jpg",
+      "size": 118941,
+      "sha256": "6fb0bb64c60b4f9067d826bbe1399f4cd119c2858a848cd82b09653a8e0f5b10"
+    },
+    {
       "path": "assets/articles/share/the-power-plant-that-drills-sideways.jpg",
       "size": 212393,
       "sha256": "7cdad1318ec460abf4dfe5ddcd62a77cc4185fbb23583f58d8cd58dd1aade81c"
+    },
+    {
+      "path": "assets/articles/share/the-power-plant-waiting-for-the-first-barge.jpg",
+      "size": 174248,
+      "sha256": "f49470878d13aebbfdbdd90bf14b52fe297af9201ec78b0dd3e760f88a60d4b3"
     },
     {
       "path": "assets/articles/share/the-protein-that-bound-the-wrong-thing.jpg",
@@ -1257,6 +1297,11 @@
       "sha256": "02e4219f6fc9f851b49c72dcf860fd171db31efc21206234885a83d0aacc990a"
     },
     {
+      "path": "assets/articles/share/the-shoebox-that-will-try-to-land-on-an-asteroid.jpg",
+      "size": 128103,
+      "sha256": "bbeb3aa62aa27ed28a4a5ee785db39afd609a4c57c08cf8a071c5d4c44705cc7"
+    },
+    {
       "path": "assets/articles/share/the-solar-cell-that-gave-up-germanium.jpg",
       "size": 164856,
       "sha256": "3375ef4006e3ff677f7569ee62d0e023ab68b3f397a068fb90cc4b7108b451d1"
@@ -1290,6 +1335,11 @@
       "path": "assets/articles/share/the-swimmer-grown-in-a-dish.jpg",
       "size": 109923,
       "sha256": "b50dc463aefeca71750280790206c4470fec4a9fb918d8e09ef069701555c768"
+    },
+    {
+      "path": "assets/articles/share/the-traffic-cones-that-drive-themselves-to-work.jpg",
+      "size": 100259,
+      "sha256": "53fbd0ef4e8546ae4b44ce902f8c326496e89fda0c4644ab49adefc9ed8197a6"
     },
     {
       "path": "assets/articles/share/the-voice-on-the-radio-isnt-in-the-plane.jpg",
@@ -1652,6 +1702,11 @@
       "sha256": "540bcb7c08345e6adb6c94d944e3f80d749e7e994117fb07a40430aa3b617182"
     },
     {
+      "path": "assets/articles/the-motor-you-could-sew-into-a-sleeve.webp",
+      "size": 42152,
+      "sha256": "6aa3139f5b0129428356d982e414a00fa3e1fd5cb82f8c149c37014ee8ef990b"
+    },
+    {
       "path": "assets/articles/the-narrow-waist-of-everything.webp",
       "size": 60572,
       "sha256": "440811682830b085031ea541407f7cd9e880fe92f07b8eea2df486a02fbdf6bd"
@@ -1697,9 +1752,19 @@
       "sha256": "7a8e15330cc0951c6e427bfac4fcd6578109f529373acacbb43de8c12af46ef7"
     },
     {
+      "path": "assets/articles/the-plastic-that-packs-its-own-cleanup-crew.webp",
+      "size": 48424,
+      "sha256": "aec5c022ccc843e2f901492b412bb0646fc23523a868ac8e258b2d4cb3b1a223"
+    },
+    {
       "path": "assets/articles/the-power-plant-that-drills-sideways.webp",
       "size": 44550,
       "sha256": "44eeefc998ce3b4d1e52c6310162b8c3fb9e772bcdbe51a828956056a8984f16"
+    },
+    {
+      "path": "assets/articles/the-power-plant-waiting-for-the-first-barge.webp",
+      "size": 54708,
+      "sha256": "0b26e0fae943977dd803b09ec1b538ba068bb242b8716de3a7c28527635e6a74"
     },
     {
       "path": "assets/articles/the-protein-that-bound-the-wrong-thing.webp",
@@ -1777,6 +1842,11 @@
       "sha256": "0af9534315ecc3ab61650099ed32c34f5b1fa1d61332dc53d67b21ac706c9104"
     },
     {
+      "path": "assets/articles/the-shoebox-that-will-try-to-land-on-an-asteroid.webp",
+      "size": 56328,
+      "sha256": "07f7fc5d0a5c371076ce3e5fefea7bfd302244e0b13b471926f9122c76658ba8"
+    },
+    {
       "path": "assets/articles/the-solar-cell-that-gave-up-germanium.webp",
       "size": 44936,
       "sha256": "5e48de7ddcc80ad62d87564d720a96eca0987b1947988e86ec1742862843ac4b"
@@ -1810,6 +1880,11 @@
       "path": "assets/articles/the-swimmer-grown-in-a-dish.webp",
       "size": 28204,
       "sha256": "3ceed0bfb516c0a0d3ab27f398bbac92628b44495790ec1c9fd458e344ac18af"
+    },
+    {
+      "path": "assets/articles/the-traffic-cones-that-drive-themselves-to-work.webp",
+      "size": 56856,
+      "sha256": "489ed81fca680c0ccdb5464de459a51ed33e2c40041e5c31154bc0a839c19442"
     },
     {
       "path": "assets/articles/the-voice-on-the-radio-isnt-in-the-plane.webp",
@@ -2153,13 +2228,13 @@
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 39563,
-      "sha256": "8a37198fc3e0db13e06169beb9b193afa60feb50da4aee4eea4d77c611454ee6"
+      "size": 41008,
+      "sha256": "289ea2ebd74a0539b0ffbbac9a213bf6a96b0551c693314a9dcdd3e1bec7133e"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 54280,
-      "sha256": "485c7a737939b032860cd63d401ec940abf4f18f19b20e0f295e5d5910b6a8f8"
+      "size": 55011,
+      "sha256": "05c6903aaef74ac768d80fea3cf3022a8c9f7c1d7cb5b970dd81f55c7fd6b449"
     },
     {
       "path": "explore/index.html",
@@ -2168,8 +2243,8 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 51747,
-      "sha256": "51c565661c48b3c6b7a9eec25beb139e432d7857f593083aa17e2b7a0a31183a"
+      "size": 54727,
+      "sha256": "e5422754f6732c52f6cbb78358e95dd337acdce48e0e1b7882a3218751957548"
     },
     {
       "path": "explore/quantum-computing/index.html",
@@ -2178,23 +2253,23 @@
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 38529,
-      "sha256": "6d338ceac0ff3eab43a7f25243275a620a41e9b0cfed21e7fcf3f0f8f7be57ae"
+      "size": 40775,
+      "sha256": "b0460101a38b8080a7fab58c17dc7b251af2f11bbfb144f1b09d2447a12b8f01"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 42741,
-      "sha256": "4c8e000cecb9c3a7471f5ce0bd58740bad681e0ca056f77a4784f537b9c544f8"
+      "size": 45099,
+      "sha256": "631b391e76441f026219c254ec7a8c47db9ad9e3d9d4e1283d8550c64086a749"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 38613,
-      "sha256": "555d4309a70dc129fb795f39f188f0132bf0b57c3ec3a73d9051fe72cb9a3ba4"
+      "size": 39425,
+      "sha256": "4843b56d5bd648d38b97a8f1646f6bdbc3ba3e8b50ccda8dadefed90430055bd"
     },
     {
       "path": "explore/space/index.html",
-      "size": 34764,
-      "sha256": "5964e0889379d8e0949a5a535bc6eee7e6e1bc9b538e98a3efd2b29b9f1c017a"
+      "size": 35568,
+      "sha256": "bd479f06f4d1f9b411e6c434b5ac4f342d1ab906c88b83708d191b4d6e51e335"
     },
     {
       "path": "index.html",
@@ -2233,8 +2308,8 @@
     },
     {
       "path": "src/home-data.js",
-      "size": 1216,
-      "sha256": "40a5799f3f5c345390d0b4daa2b9e144156246c857b1f7adcd336707da96a496"
+      "size": 1262,
+      "sha256": "e073a384303702de48ec4cc901f3887e6c02480962a4cc8fcfe2a81e419274ba"
     },
     {
       "path": "src/idea-main.js",
@@ -2413,8 +2488,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 210494,
-      "sha256": "9d6bf5777b2c7a3fcc2ecb2426e637344dc53cc8ec1f4bd90fca00c27e854861"
+      "size": 218848,
+      "sha256": "42d533861e31a174b221e4bca1ae0674323572cb11ead2d87c13776eb05b17b8"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2677,6 +2752,11 @@
       "sha256": "569e26df09f7401e0b01ce9577ef4e9b76381801355f428bea883366a01a5bef"
     },
     {
+      "path": "universe/the-motor-you-could-sew-into-a-sleeve/index.html",
+      "size": 21383,
+      "sha256": "67120ae6a8434ebfb5b11b38efe9fbec9488eb3733ff6b746b30404ae78e7838"
+    },
+    {
       "path": "universe/the-narrow-waist-of-everything/index.html",
       "size": 30135,
       "sha256": "27072998c6f8aa3d074bd2e095b692bc4fcea34df4243ba60f8fc31bd632ae93"
@@ -2718,13 +2798,23 @@
     },
     {
       "path": "universe/the-plastic-that-grows-from-martian-dirt/index.html",
-      "size": 22207,
-      "sha256": "e57e904809dbcc89953b96316463948bc63a1539a65edecf2cf858d4f42ec625"
+      "size": 22393,
+      "sha256": "83847946ae109440933894821ab0ee51f69f9d104fe07e2002ff3df15b520c28"
+    },
+    {
+      "path": "universe/the-plastic-that-packs-its-own-cleanup-crew/index.html",
+      "size": 23319,
+      "sha256": "a2e066ed7d91a99bba99086d48ac0d5e8d892dcf7ebae4b8c3845f6b298682ec"
     },
     {
       "path": "universe/the-power-plant-that-drills-sideways/index.html",
       "size": 23309,
       "sha256": "815b1e8a416c6b1dd57a149efa0fef9ab51125cfbe3a76083baea3610b5190db"
+    },
+    {
+      "path": "universe/the-power-plant-waiting-for-the-first-barge/index.html",
+      "size": 21835,
+      "sha256": "b9b2af6e6cae032a053e8fee368c2c350dec670109758249a127935fe201ad57"
     },
     {
       "path": "universe/the-protein-that-bound-the-wrong-thing/index.html",
@@ -2802,6 +2892,11 @@
       "sha256": "c3ce475495e218f0c7c15fa865cba857ae6d49d5e423d2bc11953ce7e17877c3"
     },
     {
+      "path": "universe/the-shoebox-that-will-try-to-land-on-an-asteroid/index.html",
+      "size": 22832,
+      "sha256": "cdc7ba9bb0124a902d6a961d1312ebb2529e7f7b2954b2a0587389b48436fbd5"
+    },
+    {
       "path": "universe/the-solar-cell-that-gave-up-germanium/index.html",
       "size": 22249,
       "sha256": "34e20f7d41a0f9e9ac5f61910aa8e0fd1105a871cf45bf351638f588aa27dff8"
@@ -2835,6 +2930,11 @@
       "path": "universe/the-swimmer-grown-in-a-dish/index.html",
       "size": 23975,
       "sha256": "c9462992c5fe436e6af254303d05278d436dcb1acffd77129b36bda5095e8266"
+    },
+    {
+      "path": "universe/the-traffic-cones-that-drive-themselves-to-work/index.html",
+      "size": 22681,
+      "sha256": "b1f46231f104f02d03b69f609e264d42239fe532e384f2b2b3a7b89f4755aa99"
     },
     {
       "path": "universe/the-voice-on-the-radio-isnt-in-the-plane/index.html",
@@ -3117,7 +3217,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "1513770d2a70cd861eabd7d4b1321ad6a1155f33b3ed3fce0cf64b016db6f56a"
+      "sha256": "275864e1edc105288cde642168528b8d21a35936e5284c5ffca95b17e535611e"
     },
     {
       "path": "tools/recovery-kit.mjs",

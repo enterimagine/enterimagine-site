@@ -44,6 +44,7 @@ for (const slug of dirs) {
 // Links that fail only for cloud servers but were opened by hand and work. Listed with the date of that check;
 // they count as warnings, so a red job always means a new problem. Re-check them now and then.
 const verifiedByHand = new Map([
+  ['https://www.solarthermalworld.org/news/seasonal-pit-heat-storage-cost-benchmark-30-eurm3', '2026-12-29'],
   ['https://www.nature.com/articles/s41589-026-02300-3', '2026-12-28'],
   ['https://www.natureasia.com/en/info/press-releases/detail/9459', '2026-12-28'],
   ['https://www.natureasia.com/ja-jp/nature/659/8142/s41586-026-11228-6/%E8%87%AA%E5%BE%8B%E7%9A%84%E3%81%AA%E7%94%9F%E4%BD%93%E5%88%86%E5%AD%90%E6%93%8D%E4%BD%9C%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AEAI%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%83%96%E5%AE%9F%E9%A8%93%E5%AE%A4', '2026-12-27'],
