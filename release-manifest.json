@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "5a79ed40a01ce010f010cd4e91279a0b555f2f59",
+  "sourceCommit": "3f404cf671854faf47331c2f0eb83cb2daa48528",
   "publicPolicySha256": "275864e1edc105288cde642168528b8d21a35936e5284c5ffca95b17e535611e",
   "nodeVersion": "v24.19.0",
-  "payloadId": "9df608865f234209c337131eb0bf8928aca6f85d98fa69e06868cf9cea76cd28",
+  "payloadId": "c251d65d4643496d00c7c72659b0f681905c896363b627095317d339065af102",
   "files": [
     {
       "path": "404.html",
@@ -2273,8 +2273,8 @@
     },
     {
       "path": "index.html",
-      "size": 9608,
-      "sha256": "15318718aa92d1573caaf6c6f368df5ea8f2aad637fcd92ce917388338224419"
+      "size": 9603,
+      "sha256": "2ffebc1c5804909035fd813fbc2e3d0b2fff08317348d703fffeabdcacf23bbc"
     },
     {
       "path": "legal/index.html",
@@ -3068,8 +3068,8 @@
     },
     {
       "path": "who-we-are/index.html",
-      "size": 14852,
-      "sha256": "9af417189cc62e1b7b5c96e559f9f405b5923062b3383b3ba7e934c50645ba5b"
+      "size": 14826,
+      "sha256": "aab6aed49a9354e31eb7e128d6c977ed3a29a7afe784af40d94b9513f69b9ae6"
     }
   ],
   "api": [
