@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "3f404cf671854faf47331c2f0eb83cb2daa48528",
-  "publicPolicySha256": "275864e1edc105288cde642168528b8d21a35936e5284c5ffca95b17e535611e",
+  "sourceCommit": "3a737fb3a23dea31f1ac89629a29502ef50767f2",
+  "publicPolicySha256": "26bf5419782854e13fe34535803fde95faab95c31d7886404775a885d5a3871a",
   "nodeVersion": "v24.19.0",
-  "payloadId": "c251d65d4643496d00c7c72659b0f681905c896363b627095317d339065af102",
+  "payloadId": "7e42926480a318e38d6b25858d20bf03b4c1bdc2c16fe42aa4749401b0d1d460",
   "files": [
     {
       "path": "404.html",
@@ -14,7 +14,12 @@
     {
       "path": "about/index.html",
       "size": 11413,
-      "sha256": "4ce52d89063aa50f66fc2cfdc3b0a13c5bd6c55a0479c516fe65ce954c52dd0f"
+      "sha256": "54fc4bfb7660719fc41e8dda0dafbb43ee80eddd4cfd29af03686f6fd295d6a9"
+    },
+    {
+      "path": "assets/articles/a-forest-the-size-of-six-parking-spaces.webp",
+      "size": 55872,
+      "sha256": "a16819db9d4ef2b3e4c571eb7418665942b6795e8f637f8847ad0be0d186886e"
     },
     {
       "path": "assets/articles/a-hurricane-season-on-one-graphics-card.webp",
@@ -75,6 +80,11 @@
       "path": "assets/articles/counting-the-crashes-that-never-happened.webp",
       "size": 40776,
       "sha256": "a83dfd76f2b07a457bd5d07f93efd8ffbba77d1f607edcc95b7a8a37634f04da"
+    },
+    {
+      "path": "assets/articles/covers/a-forest-the-size-of-six-parking-spaces.webp",
+      "size": 167736,
+      "sha256": "b66b3ab30f617b62d30ed5a4bc2659fe83576ad761a2db8a0a22bb55f2b1bd50"
     },
     {
       "path": "assets/articles/covers/a-hurricane-season-on-one-graphics-card.webp",
@@ -202,6 +212,11 @@
       "sha256": "31cfdc5f47489f796b73aa9d674f2861bb7fadd937c9309c018aacfc3d1e34b5"
     },
     {
+      "path": "assets/articles/covers/the-approach-that-lost-its-satellites.webp",
+      "size": 32398,
+      "sha256": "7c7aa8d045a1cff25b1cc33b22cacc38bf1d95fee2645c7d62c89f1c45a9f86b"
+    },
+    {
       "path": "assets/articles/covers/the-archive-that-fits-in-a-pill.webp",
       "size": 35614,
       "sha256": "e74020b707ba43eccec5221a5f6b02e2577b7f9db91e02ce8465f45a5d7f71bd"
@@ -290,6 +305,11 @@
       "path": "assets/articles/covers/the-crater-we-made-on-purpose.webp",
       "size": 71102,
       "sha256": "180838674a0554051c32dd3b35abb8b70403cad6789a9491fe098c921a2f42c3"
+    },
+    {
+      "path": "assets/articles/covers/the-crystals-an-ai-dreamed-up.webp",
+      "size": 70614,
+      "sha256": "135c1164838f53c13726ffd570728801e36c97beaba0ebfa8d6b267125adaa30"
     },
     {
       "path": "assets/articles/covers/the-desert-battery-made-of-liquid-air.webp",
@@ -517,6 +537,11 @@
       "sha256": "9db016c3b564e27fd414a346ec3cbdaa532c4c33c62dc9d9c0924b387db77738"
     },
     {
+      "path": "assets/articles/covers/the-qubit-that-heals-without-being-watched.webp",
+      "size": 63244,
+      "sha256": "85bb653e09abbc45170501bd360b77ad474ae9b312dfd4500e846e53865ab88c"
+    },
+    {
       "path": "assets/articles/covers/the-reaction-that-chose-a-hand.webp",
       "size": 38828,
       "sha256": "e1d83901c6e651e0ccbf61d11c5baa684a3324037e9a08d39a9880da08856142"
@@ -580,6 +605,11 @@
       "path": "assets/articles/covers/the-solar-cell-that-gave-up-germanium.webp",
       "size": 82868,
       "sha256": "f1946d9273411c4157aa66bb66cff9db4c1e2f9575f1ea727bc40e30b7067459"
+    },
+    {
+      "path": "assets/articles/covers/the-solar-material-with-a-waiting-room.webp",
+      "size": 42758,
+      "sha256": "8d9ad27604d0652710f34513e1eee1914e31777bc3eb58a5642d66d3bc7fbcf0"
     },
     {
       "path": "assets/articles/covers/the-space-blanket-that-learned-to-carry-weight.webp",
@@ -802,6 +832,11 @@
       "sha256": "3fea4fd0fd82764861098a36d4c8cff56981adfc21bcd04ecd6b6b5ae117ea18"
     },
     {
+      "path": "assets/articles/share/a-forest-the-size-of-six-parking-spaces.jpg",
+      "size": 263262,
+      "sha256": "52bfd048fc3492ed30a9eec833ba1dd08ad9a98c11ff03c3d995360a3da05fad"
+    },
+    {
       "path": "assets/articles/share/a-hurricane-season-on-one-graphics-card.jpg",
       "size": 135652,
       "sha256": "07fe9f93c0d457db639319e29f7458019a7acad31789791f0549d1ddebf84737"
@@ -927,6 +962,11 @@
       "sha256": "0a86397f96b31ef98366f82bd8e9930f18da1cac9311464c043544ab42215829"
     },
     {
+      "path": "assets/articles/share/the-approach-that-lost-its-satellites.jpg",
+      "size": 91093,
+      "sha256": "9606522cf032d17cb89c5d8c75924705e4baac05e298d3e36b6a865955027fda"
+    },
+    {
       "path": "assets/articles/share/the-archive-that-fits-in-a-pill.jpg",
       "size": 74655,
       "sha256": "9ce70071207a5324e1047abf837862e9538e451053e8c2b78c60779b61c1bd98"
@@ -1015,6 +1055,11 @@
       "path": "assets/articles/share/the-crater-we-made-on-purpose.jpg",
       "size": 138035,
       "sha256": "f58c67cad7e099fb33272f7209e3ee2b87908106b3d43a2105be6f97ebad3808"
+    },
+    {
+      "path": "assets/articles/share/the-crystals-an-ai-dreamed-up.jpg",
+      "size": 144932,
+      "sha256": "541758cb5515de25701ea13e81579d8bf1fea49c988488d70548fe0da9c460f8"
     },
     {
       "path": "assets/articles/share/the-desert-battery-made-of-liquid-air.jpg",
@@ -1242,6 +1287,11 @@
       "sha256": "3a7e62f676470d16ad63ac6171811b839e33f918238d06c24d3eecfe43c42391"
     },
     {
+      "path": "assets/articles/share/the-qubit-that-heals-without-being-watched.jpg",
+      "size": 127861,
+      "sha256": "c58e8137498b1b68e261c220e00ec8a5fe0f78f909f5df4f7b81a47910fa20e9"
+    },
+    {
       "path": "assets/articles/share/the-reaction-that-chose-a-hand.jpg",
       "size": 97141,
       "sha256": "c5981677465cc7611b788b4e6479f8617a113a430dd1ef83b4ed57cd9af72f9a"
@@ -1305,6 +1355,11 @@
       "path": "assets/articles/share/the-solar-cell-that-gave-up-germanium.jpg",
       "size": 164856,
       "sha256": "3375ef4006e3ff677f7569ee62d0e023ab68b3f397a068fb90cc4b7108b451d1"
+    },
+    {
+      "path": "assets/articles/share/the-solar-material-with-a-waiting-room.jpg",
+      "size": 97854,
+      "sha256": "e16dddffcd3d96ad249a244174903aaab88cfd51fa3821f7abdedc3864e3561d"
     },
     {
       "path": "assets/articles/share/the-space-blanket-that-learned-to-carry-weight.jpg",
@@ -1472,6 +1527,11 @@
       "sha256": "6c24cef2ab778566f0e6f6fbf6408b269bcf598a6787c21d1c571f0ab6dc9c08"
     },
     {
+      "path": "assets/articles/the-approach-that-lost-its-satellites.webp",
+      "size": 59930,
+      "sha256": "879a4e07ec1d6af08c79ba6cd72dff5bac378c15749575f062daa6676c6a36b4"
+    },
+    {
       "path": "assets/articles/the-archive-that-fits-in-a-pill.webp",
       "size": 43262,
       "sha256": "6dd7a9487f499d97e53f67d2cc460ecca238a4d36c8df1cbf1c6034fa035bcd4"
@@ -1560,6 +1620,11 @@
       "path": "assets/articles/the-crater-we-made-on-purpose.webp",
       "size": 46670,
       "sha256": "358a674e395489c5aef3e4aadc46dc4e91f4105f8d4049e08ac0a74bbafe2829"
+    },
+    {
+      "path": "assets/articles/the-crystals-an-ai-dreamed-up.webp",
+      "size": 48594,
+      "sha256": "0aef83b0de2c0e9ac2bf41cd1f0b7b7e03185919b825c67e6c41a14191806390"
     },
     {
       "path": "assets/articles/the-desert-battery-made-of-liquid-air.webp",
@@ -1787,6 +1852,11 @@
       "sha256": "0fda166b138b25163df3f910bd8869128e8914c04106fe7c5aad8891e6f0c07d"
     },
     {
+      "path": "assets/articles/the-qubit-that-heals-without-being-watched.webp",
+      "size": 58454,
+      "sha256": "05e75c61b6499e16257761b216d7ef71f60368074631b30ab8eefeca656b940a"
+    },
+    {
       "path": "assets/articles/the-reaction-that-chose-a-hand.webp",
       "size": 47582,
       "sha256": "d8a3e928180a0e2ac93e637ba8d7b65db74da969a3aead55342a7d7cb4ca6048"
@@ -1850,6 +1920,11 @@
       "path": "assets/articles/the-solar-cell-that-gave-up-germanium.webp",
       "size": 44936,
       "sha256": "5e48de7ddcc80ad62d87564d720a96eca0987b1947988e86ec1742862843ac4b"
+    },
+    {
+      "path": "assets/articles/the-solar-material-with-a-waiting-room.webp",
+      "size": 44758,
+      "sha256": "5c993966e9b16727a59ef10ea64f0e4cbe8c8dd34c91d8463e8b48e4bdaecfb2"
     },
     {
       "path": "assets/articles/the-space-blanket-that-learned-to-carry-weight.webp",
@@ -2223,18 +2298,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 64917,
-      "sha256": "95532c1b28af67a90fb8b98e792a0b11b05e346b6a981f33d5f8bb72d03820d7"
+      "size": 67122,
+      "sha256": "03aec57c313b52bdd26ac2f63b7166a4708788a36765689ff2bb0f5b45a2f076"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 41008,
-      "sha256": "289ea2ebd74a0539b0ffbbac9a213bf6a96b0551c693314a9dcdd3e1bec7133e"
+      "size": 41746,
+      "sha256": "eabcd9a98eb84ba0019f7984971614796f64d57b224f3f4de8f9828e2745575c"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 55011,
-      "sha256": "05c6903aaef74ac768d80fea3cf3022a8c9f7c1d7cb5b970dd81f55c7fd6b449"
+      "size": 56478,
+      "sha256": "11b729adcc16596f383499d7e8ae6e54c714f17dcdf2bfe7430bfddf4fd91027"
     },
     {
       "path": "explore/index.html",
@@ -2243,13 +2318,13 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 54727,
-      "sha256": "e5422754f6732c52f6cbb78358e95dd337acdce48e0e1b7882a3218751957548"
+      "size": 56935,
+      "sha256": "0f16e317d9129c76f8ee7fd41b1328b2ded5d54ad48df95209b612e920b33f9d"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 33945,
-      "sha256": "29308c140a0dc3abe8c2e3b727eea5f72540cf82e07c40578f761606ecce993c"
+      "size": 34686,
+      "sha256": "dd455ea5dc01f2b81e6a99d5b89af54e1cfa08c4c7ddacdf238cdd039078ec57"
     },
     {
       "path": "explore/robotics/index.html",
@@ -2258,18 +2333,18 @@
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 45099,
-      "sha256": "631b391e76441f026219c254ec7a8c47db9ad9e3d9d4e1283d8550c64086a749"
+      "size": 46638,
+      "sha256": "e3f110d96050deceaa3f34f75917025b69f3f0cf1d038f9453b553469577a7e2"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 39425,
-      "sha256": "4843b56d5bd648d38b97a8f1646f6bdbc3ba3e8b50ccda8dadefed90430055bd"
+      "size": 40226,
+      "sha256": "f64d52235141a8980c95a91fffbb286c7e7991726964488a94cfb4226246e875"
     },
     {
       "path": "explore/space/index.html",
-      "size": 35568,
-      "sha256": "bd479f06f4d1f9b411e6c434b5ac4f342d1ab906c88b83708d191b4d6e51e335"
+      "size": 36369,
+      "sha256": "ac1efbc2646589b64a59b8768677fbd8abc9376a0126201b0fc9ebba33414a38"
     },
     {
       "path": "index.html",
@@ -2308,8 +2383,8 @@
     },
     {
       "path": "src/home-data.js",
-      "size": 1262,
-      "sha256": "e073a384303702de48ec4cc901f3887e6c02480962a4cc8fcfe2a81e419274ba"
+      "size": 1244,
+      "sha256": "7773b45bee083b4bec05fb843d0fb1174bd43b1e8ba9c08b73f329c3c789d17a"
     },
     {
       "path": "src/idea-main.js",
@@ -2390,6 +2465,11 @@
       "path": "staticwebapp.config.json",
       "size": 3104,
       "sha256": "396893b8a68b5835525d93a02d482e5d069774e24d5011e9d9e984e12f6cca0d"
+    },
+    {
+      "path": "universe/a-forest-the-size-of-six-parking-spaces/index.html",
+      "size": 23622,
+      "sha256": "6c2605d037c32f4299b453749b42dd3b56c33d1aa38d5840c753bcc5c5d66a52"
     },
     {
       "path": "universe/a-hurricane-season-on-one-graphics-card/index.html",
@@ -2488,8 +2568,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 218848,
-      "sha256": "42d533861e31a174b221e4bca1ae0674323572cb11ead2d87c13776eb05b17b8"
+      "size": 226652,
+      "sha256": "39df11227618eb4be2d151d5f879014d43a79dc0c86d5f879857b1222e4f9960"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2520,6 +2600,11 @@
       "path": "universe/the-algorithm-that-paints-light-in-the-brain/index.html",
       "size": 21745,
       "sha256": "df80542c586822ffd2f2c86dc590dfd68b5cf426222b27de238db15c6373f6e9"
+    },
+    {
+      "path": "universe/the-approach-that-lost-its-satellites/index.html",
+      "size": 24106,
+      "sha256": "6751ae0ccb3b907d64ddee061c3e3583f33a005807ec5933d37f79c15a97a1d7"
     },
     {
       "path": "universe/the-archive-that-fits-in-a-pill/index.html",
@@ -2610,6 +2695,11 @@
       "path": "universe/the-crater-we-made-on-purpose/index.html",
       "size": 24529,
       "sha256": "e400817f05fcc460d35757cf5542687a3c1203521f60dd4a841ba3c4b9f7b9c4"
+    },
+    {
+      "path": "universe/the-crystals-an-ai-dreamed-up/index.html",
+      "size": 21062,
+      "sha256": "e9ef70533303edf49734023f797b7714ef394f87f875ec46b8dc99333820073e"
     },
     {
       "path": "universe/the-desert-battery-made-of-liquid-air/index.html",
@@ -2803,8 +2893,8 @@
     },
     {
       "path": "universe/the-plastic-that-packs-its-own-cleanup-crew/index.html",
-      "size": 23319,
-      "sha256": "a2e066ed7d91a99bba99086d48ac0d5e8d892dcf7ebae4b8c3845f6b298682ec"
+      "size": 23477,
+      "sha256": "b10a3a511e6ff1529954777ea523a06df08d1323a92df8dea10d13eaf3323ca0"
     },
     {
       "path": "universe/the-power-plant-that-drills-sideways/index.html",
@@ -2835,6 +2925,11 @@
       "path": "universe/the-quantum-simulator-that-learned-to-say-give-or-take/index.html",
       "size": 21088,
       "sha256": "9de4030d5ba0780b87dded2665a7c8132344b61ecd38d05b5c793e3261fc94c3"
+    },
+    {
+      "path": "universe/the-qubit-that-heals-without-being-watched/index.html",
+      "size": 21512,
+      "sha256": "deea3cb04fea2a524e519b5515b386505e93939e8c92db7665a152d53a5e2aea"
     },
     {
       "path": "universe/the-reaction-that-chose-a-hand/index.html",
@@ -2900,6 +2995,11 @@
       "path": "universe/the-solar-cell-that-gave-up-germanium/index.html",
       "size": 22249,
       "sha256": "34e20f7d41a0f9e9ac5f61910aa8e0fd1105a871cf45bf351638f588aa27dff8"
+    },
+    {
+      "path": "universe/the-solar-material-with-a-waiting-room/index.html",
+      "size": 21990,
+      "sha256": "2af0c45bc2098fbd12cea19224329bc5271006eafe113c9a1374f3f0ac3e64cb"
     },
     {
       "path": "universe/the-space-blanket-that-learned-to-carry-weight/index.html",
@@ -3217,7 +3317,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "275864e1edc105288cde642168528b8d21a35936e5284c5ffca95b17e535611e"
+      "sha256": "26bf5419782854e13fe34535803fde95faab95c31d7886404775a885d5a3871a"
     },
     {
       "path": "tools/recovery-kit.mjs",
