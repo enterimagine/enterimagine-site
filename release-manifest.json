@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "3a737fb3a23dea31f1ac89629a29502ef50767f2",
-  "publicPolicySha256": "26bf5419782854e13fe34535803fde95faab95c31d7886404775a885d5a3871a",
+  "sourceCommit": "e266b829a222822c69598232a5920dae7c77b8df",
+  "publicPolicySha256": "f3d08037ede2affb4a84a61d3b01883537bd9065fdacc817061e3d894f304604",
   "nodeVersion": "v24.19.0",
-  "payloadId": "7e42926480a318e38d6b25858d20bf03b4c1bdc2c16fe42aa4749401b0d1d460",
+  "payloadId": "9b8d3a6dc1f08ad56a96e12ac646c7ebe3a99a1b304b19afaa775246d54689a0",
   "files": [
     {
       "path": "404.html",
@@ -14,7 +14,7 @@
     {
       "path": "about/index.html",
       "size": 11413,
-      "sha256": "54fc4bfb7660719fc41e8dda0dafbb43ee80eddd4cfd29af03686f6fd295d6a9"
+      "sha256": "ec7e54bcde400c8d0e525abf40e503ba504007e81f05cd9362f283bb1d5c60fb"
     },
     {
       "path": "assets/articles/a-forest-the-size-of-six-parking-spaces.webp",
@@ -70,6 +70,11 @@
       "path": "assets/articles/can-you-hide-from-a-heat-camera.webp",
       "size": 46848,
       "sha256": "3623b8ee526ab702babb378eb58269b941520a6d73087fffb6a040f28b28b157"
+    },
+    {
+      "path": "assets/articles/can-you-water-a-salad-with-no-down.webp",
+      "size": 44970,
+      "sha256": "53c90b325829b8691b5c8c6618f7093284211ab4ab5a7fb6e77f2b61cccedf04"
     },
     {
       "path": "assets/articles/can-your-gps-tell-how-risky-you-drive.webp",
@@ -135,6 +140,11 @@
       "path": "assets/articles/covers/can-you-hide-from-a-heat-camera.webp",
       "size": 55256,
       "sha256": "5f627801c4800023c3a8f9d68e26e212c4182a0e47ca3b8ffcf2f6cc20590ab1"
+    },
+    {
+      "path": "assets/articles/covers/can-you-water-a-salad-with-no-down.webp",
+      "size": 108236,
+      "sha256": "64ef19df0c7d4aebf5ca4f841407a4cb7937169221c66136ea912a868535c928"
     },
     {
       "path": "assets/articles/covers/can-your-gps-tell-how-risky-you-drive.webp",
@@ -235,6 +245,11 @@
       "path": "assets/articles/covers/the-bacteria-that-scrub-the-rust-off-sand.webp",
       "size": 87732,
       "sha256": "fdabafbdfe612eaadfd43ba7fa5b33a402ba48173fdde1b528d48bd3d1c06d4a"
+    },
+    {
+      "path": "assets/articles/covers/the-battery-anode-that-starts-as-kitchen-gas.webp",
+      "size": 74876,
+      "sha256": "9be921cb0dc37a278ef583c81ecbc31c8b71d2ba83dccedb3150be7a53024c34"
     },
     {
       "path": "assets/articles/covers/the-battery-clue-hidden-in-an-x-ray.webp",
@@ -442,6 +457,11 @@
       "sha256": "fca8e088e8af5d7acdc033b3e76021a47fe94393fb85a586db4714b521d3f97a"
     },
     {
+      "path": "assets/articles/covers/the-model-that-speaks-mouse-and-astronaut.webp",
+      "size": 57288,
+      "sha256": "db8117c507501b354aebe743803738c15312f3be8aecb638601d50d12d1aebf3"
+    },
+    {
       "path": "assets/articles/covers/the-molecule-that-sorts-electrons-by-spin.webp",
       "size": 69410,
       "sha256": "3d980ed2d729f3973fe75586ebca0ae2db98b8f873bc8b2418be6acbc79ce9bd"
@@ -547,6 +567,11 @@
       "sha256": "e1d83901c6e651e0ccbf61d11c5baa684a3324037e9a08d39a9880da08856142"
     },
     {
+      "path": "assets/articles/covers/the-rejection-nobody-could-see.webp",
+      "size": 42088,
+      "sha256": "1c8cb8e5ea8549cb49e08f3411ea0a9f72b85c685466575e1200d6a61d8883a6"
+    },
+    {
       "path": "assets/articles/covers/the-rescue-that-ran-out-of-sky.webp",
       "size": 65020,
       "sha256": "0ef79780491f1f397d8a2c78596c1af04eb67390dc477d42200b443dbe799ffe"
@@ -650,6 +675,11 @@
       "path": "assets/articles/covers/the-voice-on-the-radio-isnt-in-the-plane.webp",
       "size": 54864,
       "sha256": "9281bb049db02345ead608f566d6d005b3226cd0671ffe4ffa31a197eac15a7e"
+    },
+    {
+      "path": "assets/articles/covers/the-welder-waiting-in-the-airlock.webp",
+      "size": 83242,
+      "sha256": "4c5e20f5008650b74a4ad39f30845c5a02c7ef5e04ba4de97a1934046199c17f"
     },
     {
       "path": "assets/articles/covers/the-whisper-behind-the-milky-way.webp",
@@ -887,6 +917,11 @@
       "sha256": "66ba3b98c12cc18f6deb9302f675913d0bb382bcabaf5b057642c3680c9bf21f"
     },
     {
+      "path": "assets/articles/share/can-you-water-a-salad-with-no-down.jpg",
+      "size": 193816,
+      "sha256": "cf63afc78d03577062efe02ceabf9b29813d268435abbbbdda0cddfd4785648f"
+    },
+    {
       "path": "assets/articles/share/can-your-gps-tell-how-risky-you-drive.jpg",
       "size": 124032,
       "sha256": "d1373e47100c8b66af2142111d975e9f0d9ba7844764e4dc456553c4a0bdac5c"
@@ -985,6 +1020,11 @@
       "path": "assets/articles/share/the-bacteria-that-scrub-the-rust-off-sand.jpg",
       "size": 166799,
       "sha256": "1b6d3b0d66b41e5acdeb27672c9124e673f00475d4b6d1d80d2eeb36e2b902db"
+    },
+    {
+      "path": "assets/articles/share/the-battery-anode-that-starts-as-kitchen-gas.jpg",
+      "size": 156109,
+      "sha256": "2695e88cfd597c22eba51afe64269c274e297501e3b471f7bee8bc3184eaf0cf"
     },
     {
       "path": "assets/articles/share/the-battery-clue-hidden-in-an-x-ray.jpg",
@@ -1192,6 +1232,11 @@
       "sha256": "5fad6a80cf77db21f9b7d3e932e9feb18f3f7a7be349e993f08144c81bebd3d0"
     },
     {
+      "path": "assets/articles/share/the-model-that-speaks-mouse-and-astronaut.jpg",
+      "size": 127067,
+      "sha256": "9d4496810974e48ca792a541f8f94e728aa70ae139f6c93fd814bdbd6c1d41ca"
+    },
+    {
       "path": "assets/articles/share/the-molecule-that-sorts-electrons-by-spin.jpg",
       "size": 136521,
       "sha256": "8b07672b919b825fee7da867f52440b11158a2a3d91ecdfe74ceaeac5ea06a12"
@@ -1297,6 +1342,11 @@
       "sha256": "c5981677465cc7611b788b4e6479f8617a113a430dd1ef83b4ed57cd9af72f9a"
     },
     {
+      "path": "assets/articles/share/the-rejection-nobody-could-see.jpg",
+      "size": 98864,
+      "sha256": "ba2e18c369cc918d7ae3def93dc9bc30244ed3561211bbad1a72998320a0fc14"
+    },
+    {
       "path": "assets/articles/share/the-rescue-that-ran-out-of-sky.jpg",
       "size": 132261,
       "sha256": "08496f463c4317483877fde887db955fcbbc56572cc8c9e2618ec67a4c9d284a"
@@ -1400,6 +1450,11 @@
       "path": "assets/articles/share/the-voice-on-the-radio-isnt-in-the-plane.jpg",
       "size": 131963,
       "sha256": "eb3fbcc0403c26d5f54de423dbf1e99436c047197357337723e6962ca9148d50"
+    },
+    {
+      "path": "assets/articles/share/the-welder-waiting-in-the-airlock.jpg",
+      "size": 161855,
+      "sha256": "a05f4c5ab5e56c739d7ad48d7f9f4013680731d98317a2a9703ccdd284ed8c70"
     },
     {
       "path": "assets/articles/share/the-whisper-behind-the-milky-way.jpg",
@@ -1550,6 +1605,11 @@
       "path": "assets/articles/the-bacteria-that-scrub-the-rust-off-sand.webp",
       "size": 48674,
       "sha256": "a647e28c6d656154533f6b93688bee4980014f18dfed80a9a0d7821400fb3448"
+    },
+    {
+      "path": "assets/articles/the-battery-anode-that-starts-as-kitchen-gas.webp",
+      "size": 38424,
+      "sha256": "0c1dee8a80bb3833d4b55cb1e1030684fb0383d3b1dd61191088aa65f5e1e10b"
     },
     {
       "path": "assets/articles/the-battery-clue-hidden-in-an-x-ray.webp",
@@ -1757,6 +1817,11 @@
       "sha256": "a3b1719b8a1c4951519088d7f477add1826e539f817d594b7e03b8b4aa203894"
     },
     {
+      "path": "assets/articles/the-model-that-speaks-mouse-and-astronaut.webp",
+      "size": 62182,
+      "sha256": "33c501d562118ed7d771bf1a3c1ee59b5cd2cd53a50a0f3bb0933304a054d10d"
+    },
+    {
       "path": "assets/articles/the-molecule-that-sorts-electrons-by-spin.webp",
       "size": 49608,
       "sha256": "002d122d47e21b06fc4e8d60eaf3bed9e239dcf4316edabd4d828c6871f11da5"
@@ -1862,6 +1927,11 @@
       "sha256": "d8a3e928180a0e2ac93e637ba8d7b65db74da969a3aead55342a7d7cb4ca6048"
     },
     {
+      "path": "assets/articles/the-rejection-nobody-could-see.webp",
+      "size": 45124,
+      "sha256": "452fe75e36cba15f99b40e9e8b778c38cc4c53f7403b90e66b15fe335c919b10"
+    },
+    {
       "path": "assets/articles/the-rescue-that-ran-out-of-sky.webp",
       "size": 47016,
       "sha256": "a3432bcb24aaa70471a6f7aac6e1568e4ee74a85da79da8df3c32d9c1e091998"
@@ -1965,6 +2035,11 @@
       "path": "assets/articles/the-voice-on-the-radio-isnt-in-the-plane.webp",
       "size": 57334,
       "sha256": "f8693f9c0253e5aa89c27ec797535c9786680aa5ef515d67ff92f5da3a869dcb"
+    },
+    {
+      "path": "assets/articles/the-welder-waiting-in-the-airlock.webp",
+      "size": 40164,
+      "sha256": "7b1e29f13bff26d5182c72279fd62043048536c1aa45e8a982b5d99db66b8803"
     },
     {
       "path": "assets/articles/the-whisper-behind-the-milky-way.webp",
@@ -2298,18 +2373,18 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 67122,
-      "sha256": "03aec57c313b52bdd26ac2f63b7166a4708788a36765689ff2bb0f5b45a2f076"
+      "size": 68564,
+      "sha256": "e33eacba154b2e416cbf0e82ee2be3cfb73a6b9a230a5c28c1f04cdd336188ef"
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 41746,
-      "sha256": "eabcd9a98eb84ba0019f7984971614796f64d57b224f3f4de8f9828e2745575c"
+      "size": 43910,
+      "sha256": "c94d2d6be5a2a12f2559a5c81f33a87c8618cd198cd2f75b6047f45055493f0b"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 56478,
-      "sha256": "11b729adcc16596f383499d7e8ae6e54c714f17dcdf2bfe7430bfddf4fd91027"
+      "size": 57264,
+      "sha256": "b82e49b12e0f3fcae6342c0839cb26b065cee1b632e47e04a61d126ea30827f5"
     },
     {
       "path": "explore/index.html",
@@ -2318,8 +2393,8 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 56935,
-      "sha256": "0f16e317d9129c76f8ee7fd41b1328b2ded5d54ad48df95209b612e920b33f9d"
+      "size": 59143,
+      "sha256": "6d53451fcd17e77e783fcc70ecb9ac7c4347ec07118dd3bff783037cef031dda"
     },
     {
       "path": "explore/quantum-computing/index.html",
@@ -2328,23 +2403,23 @@
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 40775,
-      "sha256": "b0460101a38b8080a7fab58c17dc7b251af2f11bbfb144f1b09d2447a12b8f01"
+      "size": 41497,
+      "sha256": "7cf833ea324f173e2a7c62b0a540e311515932885c141b3334bc3520435ab8e0"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 46638,
-      "sha256": "e3f110d96050deceaa3f34f75917025b69f3f0cf1d038f9453b553469577a7e2"
+      "size": 47360,
+      "sha256": "6767f7b805ae2d135270294a01b58ffd1cdcc6b721cba5bcab0777f0b2a7eb83"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 40226,
-      "sha256": "f64d52235141a8980c95a91fffbb286c7e7991726964488a94cfb4226246e875"
+      "size": 41012,
+      "sha256": "6c963cb5da65a638a4fca72ed1346856652008d4ab15d6ef0a4cabf04a4c450f"
     },
     {
       "path": "explore/space/index.html",
-      "size": 36369,
-      "sha256": "ac1efbc2646589b64a59b8768677fbd8abc9376a0126201b0fc9ebba33414a38"
+      "size": 38555,
+      "sha256": "834b3471e8dca34a182e98f1dd227982c79e748fceccfaf1e71af2cd72ae99f7"
     },
     {
       "path": "index.html",
@@ -2383,8 +2458,8 @@
     },
     {
       "path": "src/home-data.js",
-      "size": 1244,
-      "sha256": "7773b45bee083b4bec05fb843d0fb1174bd43b1e8ba9c08b73f329c3c789d17a"
+      "size": 1258,
+      "sha256": "2780b70c118df9f1c307010886b88aba7ef903f5af3c8354cfbcef0aac8de9c1"
     },
     {
       "path": "src/idea-main.js",
@@ -2468,8 +2543,8 @@
     },
     {
       "path": "universe/a-forest-the-size-of-six-parking-spaces/index.html",
-      "size": 23622,
-      "sha256": "6c2605d037c32f4299b453749b42dd3b56c33d1aa38d5840c753bcc5c5d66a52"
+      "size": 23782,
+      "sha256": "edd931acb8256f07656bfd794fdedbb555b08d170115626b7f34d557a4649613"
     },
     {
       "path": "universe/a-hurricane-season-on-one-graphics-card/index.html",
@@ -2522,6 +2597,11 @@
       "sha256": "f17518ab9e5a550c23819420b4a3cf3e9cb31b0665e58bb41f0272694dddb557"
     },
     {
+      "path": "universe/can-you-water-a-salad-with-no-down/index.html",
+      "size": 22429,
+      "sha256": "01063d55aac8fa7fac3a7676b79fa7dbc5133f39a2441eebb03b46f6ff43a9ac"
+    },
+    {
       "path": "universe/can-your-gps-tell-how-risky-you-drive/index.html",
       "size": 22459,
       "sha256": "88aba9e25a1874a843f7ab78aed0ae4d5eb7675de78fbff49d9f6c90e6a4be82"
@@ -2568,8 +2648,8 @@
     },
     {
       "path": "universe/index.html",
-      "size": 226652,
-      "sha256": "39df11227618eb4be2d151d5f879014d43a79dc0c86d5f879857b1222e4f9960"
+      "size": 235511,
+      "sha256": "0fad5705f76176453fc1f473418df1de0377f54e8031b32f4de711f9436b147f"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2625,6 +2705,11 @@
       "path": "universe/the-bacteria-that-scrub-the-rust-off-sand/index.html",
       "size": 23634,
       "sha256": "1180075022e54a94f14e51118f5fd8cfe7eacb7b6dca3af8ab870f3b3d798417"
+    },
+    {
+      "path": "universe/the-battery-anode-that-starts-as-kitchen-gas/index.html",
+      "size": 23433,
+      "sha256": "4f513c99a48c7fb03f58c052426e8fd58a62628485af97764874ebc661fd6a4a"
     },
     {
       "path": "universe/the-battery-clue-hidden-in-an-x-ray/index.html",
@@ -2832,6 +2917,11 @@
       "sha256": "b2d5dff144b04f4e176ed7bd92b9f6fcc01baa38df07db758b6f69da5dc6e682"
     },
     {
+      "path": "universe/the-model-that-speaks-mouse-and-astronaut/index.html",
+      "size": 21844,
+      "sha256": "671fbe87e98d43e180d12d6dd146f257b11d52006afdd2aac7ab681c545bfb46"
+    },
+    {
       "path": "universe/the-molecule-that-sorts-electrons-by-spin/index.html",
       "size": 23421,
       "sha256": "99be7f411e33071c32910f5d9b6a990d466a5282caf2ab0e0d83b1cac0cd8ebf"
@@ -2937,6 +3027,11 @@
       "sha256": "583379790d9bf619b75aa6a2a7b959986e981a93f53c0bb81fa0686a2b408f7c"
     },
     {
+      "path": "universe/the-rejection-nobody-could-see/index.html",
+      "size": 24189,
+      "sha256": "0c67c844139012e77a7617acff6ecc26ab7078f03a15f31e403bd0b93b6dd1bf"
+    },
+    {
       "path": "universe/the-rescue-that-ran-out-of-sky/index.html",
       "size": 25427,
       "sha256": "f054f5900207efc74ea8f2feb25bc28ce36da597fbaac29c58c809ee0852b51d"
@@ -3040,6 +3135,11 @@
       "path": "universe/the-voice-on-the-radio-isnt-in-the-plane/index.html",
       "size": 25614,
       "sha256": "b0f983ad62bf5f521a4d0fe03b7e9c939e6375a05b9d3a0a38ea16178e71df3f"
+    },
+    {
+      "path": "universe/the-welder-waiting-in-the-airlock/index.html",
+      "size": 22846,
+      "sha256": "cd979c85e98156da39047919d590e49806bbad401edccd87ce368191f9a8bdd2"
     },
     {
       "path": "universe/the-whisper-behind-the-milky-way/index.html",
@@ -3317,7 +3417,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "26bf5419782854e13fe34535803fde95faab95c31d7886404775a885d5a3871a"
+      "sha256": "f3d08037ede2affb4a84a61d3b01883537bd9065fdacc817061e3d894f304604"
     },
     {
       "path": "tools/recovery-kit.mjs",

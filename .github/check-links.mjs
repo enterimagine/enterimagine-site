@@ -44,6 +44,14 @@ for (const slug of dirs) {
 // Links that fail only for cloud servers but were opened by hand and work. Listed with the date of that check;
 // they count as warnings, so a red job always means a new problem. Re-check them now and then.
 const verifiedByHand = new Map([
+  ['https://ntrs.nasa.gov/citations/20260002161', '2026-12-31'],
+  ['https://ntrs.nasa.gov/citations/20210026481', '2026-12-31'],
+  ['https://ntrs.nasa.gov/api/citations/20250009407/downloads/EDS_ESA%20Newsletter%20paper%202025_Final_WithAuthors.pdf', '2026-12-31'],
+  ['https://ntrs.nasa.gov/api/citations/20260002644/downloads/Stirling_TRA_NETS2026%2004142026.pdf', '2026-12-31'],
+  ['https://www.uibk.ac.at/en/newsroom/2026/quantum-simulators-get-error-bars/', '2026-12-31'],
+  ['https://ntrs.nasa.gov/api/citations/20240010471/downloads/TFAWS%20Johnson.pdf', '2026-12-31'],
+  ['https://ntrs.nasa.gov/citations/20260007469', '2026-12-31'],
+  ['https://ntrs.nasa.gov/api/citations/20240014584/downloads/BEACON%20Final.pdf', '2026-12-31'],
   ['https://www.research-in-germany.org/idw-news/en_US/2026/7/2026-07-08_Spain_s_First_Autonomous_On-Demand_Bus_Begins_Regular_Passenger_Service_at_Mercamadrid_Through_MOBILITIES_FOR_EU.html', '2026-12-30'],
   ['https://www.solarthermalworld.org/news/seasonal-pit-heat-storage-cost-benchmark-30-eurm3', '2026-12-29'],
   ['https://www.nature.com/articles/s41589-026-02300-3', '2026-12-28'],
