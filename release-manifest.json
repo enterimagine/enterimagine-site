@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "e266b829a222822c69598232a5920dae7c77b8df",
-  "publicPolicySha256": "f3d08037ede2affb4a84a61d3b01883537bd9065fdacc817061e3d894f304604",
+  "sourceCommit": "2702e5c088dce6724be043100ec5aad44e73967b",
+  "publicPolicySha256": "7075bdf8eb1af484ec3fcaba861110f9c18e9d09f012772184f4adee739d99e3",
   "nodeVersion": "v24.19.0",
-  "payloadId": "9b8d3a6dc1f08ad56a96e12ac646c7ebe3a99a1b304b19afaa775246d54689a0",
+  "payloadId": "def6acce0bb1f230a490642dcead6622e9f1f72ca735da0f7d06e4768d83a0ea",
   "files": [
     {
       "path": "404.html",
@@ -14,7 +14,7 @@
     {
       "path": "about/index.html",
       "size": 11413,
-      "sha256": "ec7e54bcde400c8d0e525abf40e503ba504007e81f05cd9362f283bb1d5c60fb"
+      "sha256": "15a3cc7476bbf4be3e572423d389d35a9f6649986182e0815acee57ea3cf09ea"
     },
     {
       "path": "assets/articles/a-forest-the-size-of-six-parking-spaces.webp",
@@ -192,6 +192,11 @@
       "sha256": "240fcfff2b26e7feea8f9c48c01cb573abf5561822859c5c05d5cff4c6df7306"
     },
     {
+      "path": "assets/articles/covers/how-far-can-a-donor-heart-travel.webp",
+      "size": 45090,
+      "sha256": "438443dddb6e38ffe94041b8349f4cbed3da3e6ccf467508cb69247877a6b55f"
+    },
+    {
       "path": "assets/articles/covers/medicine-for-one.webp",
       "size": 21856,
       "sha256": "22a8f3d0bfee9316d7def94421bffd5d8184f27f9f68c49a8b04f09035c542a4"
@@ -205,6 +210,11 @@
       "path": "assets/articles/covers/planting-the-sun-one-panel-a-minute.webp",
       "size": 109444,
       "sha256": "b221fa2081c0f5ee97cacc1f0fc350b914f1497cbc39469ee82de71aba0be1a5"
+    },
+    {
+      "path": "assets/articles/covers/proving-where-you-stand-one-photon-at-a-time.webp",
+      "size": 35234,
+      "sha256": "09871653fa5444c9b5a8495081135d966d5f1978a6fc38fb4278dc7c6e9f8d9c"
     },
     {
       "path": "assets/articles/covers/running-out-of-cold.webp",
@@ -482,6 +492,11 @@
       "sha256": "064e972bbb32e78f6f36da5d431e78e826f865d9263b2f94ee5298a4048f6504"
     },
     {
+      "path": "assets/articles/covers/the-navigation-signal-that-lives-on-the-ground.webp",
+      "size": 52374,
+      "sha256": "376101d0c1b7b8a77a8c45420b9164207afbcaf3c0f9889ea503564a54b79d36"
+    },
+    {
       "path": "assets/articles/covers/the-night-shift-on-the-solar-farm.webp",
       "size": 50018,
       "sha256": "3608d7e74cdafa096617f85c77f7ffd98ebb0299305b7b843eed28de2b577bbc"
@@ -672,9 +687,19 @@
       "sha256": "0de4c0b7b77c7b7e65a05175065fee22844301aea04fed678b2dda19f6698e44"
     },
     {
+      "path": "assets/articles/covers/the-vitamin-that-lets-a-battery-breathe.webp",
+      "size": 63134,
+      "sha256": "59b83f45d271dd2f9f20051a6b63f9dc782197bc67002b5361b90cc785d76c62"
+    },
+    {
       "path": "assets/articles/covers/the-voice-on-the-radio-isnt-in-the-plane.webp",
       "size": 54864,
       "sha256": "9281bb049db02345ead608f566d6d005b3226cd0671ffe4ffa31a197eac15a7e"
+    },
+    {
+      "path": "assets/articles/covers/the-water-plant-that-lets-the-sea-do-the-pushing.webp",
+      "size": 37272,
+      "sha256": "53e5b218dcbcfcd6b88b853559267129364e0ee455f4e9927f33dfc55f07eba4"
     },
     {
       "path": "assets/articles/covers/the-welder-waiting-in-the-airlock.webp",
@@ -837,6 +862,11 @@
       "sha256": "226c94a3d082da25efcfec17491be5e37d8c88783133afe2940153c5c47d1a9e"
     },
     {
+      "path": "assets/articles/how-far-can-a-donor-heart-travel.webp",
+      "size": 44552,
+      "sha256": "608497687dd168eb215a80ac8e201d2877f5461a31ce2ce06fe3342f24f08bde"
+    },
+    {
       "path": "assets/articles/medicine-for-one.webp",
       "size": 25002,
       "sha256": "c34af0e7dc9592891a26434c2bf25c8d60a5429eec9818b8a1df212985ec8f0e"
@@ -850,6 +880,11 @@
       "path": "assets/articles/planting-the-sun-one-panel-a-minute.webp",
       "size": 45260,
       "sha256": "fb0011f4321309dd46400c4e783d07f0df310aa05fbd7044096bf194e492fcf7"
+    },
+    {
+      "path": "assets/articles/proving-where-you-stand-one-photon-at-a-time.webp",
+      "size": 54840,
+      "sha256": "71b70e39c62d3c159bca12f1ed95ce216aefc5700fd740799aaf5e9328cccbd8"
     },
     {
       "path": "assets/articles/running-out-of-cold.webp",
@@ -967,6 +1002,11 @@
       "sha256": "e9833c99da27d8621a1cebc7baf1d2f3cf7ac47bf2e568cdb32bfe9b2554335a"
     },
     {
+      "path": "assets/articles/share/how-far-can-a-donor-heart-travel.jpg",
+      "size": 107122,
+      "sha256": "c378be3010974fbbfba595cd1175cf83a555806d4000f9e71ad9eec82f5da583"
+    },
+    {
       "path": "assets/articles/share/medicine-for-one.jpg",
       "size": 67871,
       "sha256": "5985dc50e38f87033001e98d5c0ed0ace08db7c23d584b071516e33505f792e9"
@@ -980,6 +1020,11 @@
       "path": "assets/articles/share/planting-the-sun-one-panel-a-minute.jpg",
       "size": 194742,
       "sha256": "9255940bb5aad2010d1e080130cb50e745d028fd1893bb1f7d28f1fbc6786430"
+    },
+    {
+      "path": "assets/articles/share/proving-where-you-stand-one-photon-at-a-time.jpg",
+      "size": 94436,
+      "sha256": "4a523902e6dc0c61c786266ca001824d4df175b01130daf8e2e2b1bc4f727ea1"
     },
     {
       "path": "assets/articles/share/running-out-of-cold.jpg",
@@ -1257,6 +1302,11 @@
       "sha256": "75d17198ca5795fdaff0240dbe46cd4744b8065355c37afe6add5ab4e7851b29"
     },
     {
+      "path": "assets/articles/share/the-navigation-signal-that-lives-on-the-ground.jpg",
+      "size": 126520,
+      "sha256": "94c18565fa69864e07c19466836e79594ddd27f2bfddfc702698129b920b8c4e"
+    },
+    {
       "path": "assets/articles/share/the-night-shift-on-the-solar-farm.jpg",
       "size": 123789,
       "sha256": "73cf466ba2d2b412eec7f8584ea6a1d81f3bfd27bb917e255288f9c385378a8c"
@@ -1447,9 +1497,19 @@
       "sha256": "53fbd0ef4e8546ae4b44ce902f8c326496e89fda0c4644ab49adefc9ed8197a6"
     },
     {
+      "path": "assets/articles/share/the-vitamin-that-lets-a-battery-breathe.jpg",
+      "size": 132976,
+      "sha256": "b826d592171894f304a3c0d9c9ccbde8aa3125efcb873d999a5fe16864b8145a"
+    },
+    {
       "path": "assets/articles/share/the-voice-on-the-radio-isnt-in-the-plane.jpg",
       "size": 131963,
       "sha256": "eb3fbcc0403c26d5f54de423dbf1e99436c047197357337723e6962ca9148d50"
+    },
+    {
+      "path": "assets/articles/share/the-water-plant-that-lets-the-sea-do-the-pushing.jpg",
+      "size": 99213,
+      "sha256": "6bda61d08e0f4193f0f7368de1fd3a73a151bf935eb5420185c520fa91234086"
     },
     {
       "path": "assets/articles/share/the-welder-waiting-in-the-airlock.jpg",
@@ -1842,6 +1902,11 @@
       "sha256": "440811682830b085031ea541407f7cd9e880fe92f07b8eea2df486a02fbdf6bd"
     },
     {
+      "path": "assets/articles/the-navigation-signal-that-lives-on-the-ground.webp",
+      "size": 43606,
+      "sha256": "aa668a767b8000c58de570b0c7ea596948cff2a40e2eb908ad209fc55bff5001"
+    },
+    {
       "path": "assets/articles/the-night-shift-on-the-solar-farm.webp",
       "size": 38714,
       "sha256": "4c83f8ab80c7e90fad612886ef4cbfed2798a2b23f4adf31034bb4192761353d"
@@ -2032,9 +2097,19 @@
       "sha256": "489ed81fca680c0ccdb5464de459a51ed33e2c40041e5c31154bc0a839c19442"
     },
     {
+      "path": "assets/articles/the-vitamin-that-lets-a-battery-breathe.webp",
+      "size": 52404,
+      "sha256": "093933bbaa5ce1ddeb87ab17fb73892453d5d4f1ed0c6e23b798461496737756"
+    },
+    {
       "path": "assets/articles/the-voice-on-the-radio-isnt-in-the-plane.webp",
       "size": 57334,
       "sha256": "f8693f9c0253e5aa89c27ec797535c9786680aa5ef515d67ff92f5da3a869dcb"
+    },
+    {
+      "path": "assets/articles/the-water-plant-that-lets-the-sea-do-the-pushing.webp",
+      "size": 51106,
+      "sha256": "d11567e2c9538bd4a612b76ecacf84ba800be796a52f7d966c5dd9d9a2879be3"
     },
     {
       "path": "assets/articles/the-welder-waiting-in-the-airlock.webp",
@@ -2378,13 +2453,13 @@
     },
     {
       "path": "explore/biotech/index.html",
-      "size": 43910,
-      "sha256": "c94d2d6be5a2a12f2559a5c81f33a87c8618cd198cd2f75b6047f45055493f0b"
+      "size": 45397,
+      "sha256": "4e8252c79cc95c834b8865fe3e36fb9d7485543d67f0b4231800902b166b1393"
     },
     {
       "path": "explore/energy/index.html",
-      "size": 57264,
-      "sha256": "b82e49b12e0f3fcae6342c0839cb26b065cee1b632e47e04a61d126ea30827f5"
+      "size": 58767,
+      "sha256": "5b831c28640edf9a3e36d74448f0ce300b282120bbedd8e23fa659bcad64f74f"
     },
     {
       "path": "explore/index.html",
@@ -2393,13 +2468,13 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 59143,
-      "sha256": "6d53451fcd17e77e783fcc70ecb9ac7c4347ec07118dd3bff783037cef031dda"
+      "size": 61401,
+      "sha256": "ee26c9da674d9d0e3b4f5f5be74ed5c289c46acfa1a65ddb41594bc0b90610d0"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 34686,
-      "sha256": "dd455ea5dc01f2b81e6a99d5b89af54e1cfa08c4c7ddacdf238cdd039078ec57"
+      "size": 35466,
+      "sha256": "b3c7047fe81544c7b354954415a422704fe3f882642a219b6cc6160e803d71c9"
     },
     {
       "path": "explore/robotics/index.html",
@@ -2408,18 +2483,18 @@
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 47360,
-      "sha256": "6767f7b805ae2d135270294a01b58ffd1cdcc6b721cba5bcab0777f0b2a7eb83"
+      "size": 48884,
+      "sha256": "d60a9b13bdac446f24b40db5558e5591b03dbf2a849250aa67e271f59b3f4690"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 41012,
-      "sha256": "6c963cb5da65a638a4fca72ed1346856652008d4ab15d6ef0a4cabf04a4c450f"
+      "size": 43300,
+      "sha256": "7bdf443015aeb626175d680a9b22346a35d265fae75f6b2bbee21a483e868bfc"
     },
     {
       "path": "explore/space/index.html",
-      "size": 38555,
-      "sha256": "834b3471e8dca34a182e98f1dd227982c79e748fceccfaf1e71af2cd72ae99f7"
+      "size": 40088,
+      "sha256": "294bbf991f3e174a638a80e2c4b8099773b677dc6e1ff5ed4be8b49eadea6ff8"
     },
     {
       "path": "index.html",
@@ -2458,8 +2533,8 @@
     },
     {
       "path": "src/home-data.js",
-      "size": 1258,
-      "sha256": "2780b70c118df9f1c307010886b88aba7ef903f5af3c8354cfbcef0aac8de9c1"
+      "size": 1307,
+      "sha256": "833e9f17ac2e97b13f1b52ab10b8236f16de5f9d0cfd862712137d85485b653f"
     },
     {
       "path": "src/idea-main.js",
@@ -2647,9 +2722,14 @@
       "sha256": "d700175c8570efc19bc675036a4f84ce5795e81876526d12b4d8fc0640b4588b"
     },
     {
+      "path": "universe/how-far-can-a-donor-heart-travel/index.html",
+      "size": 20464,
+      "sha256": "83f37e9262fdbbeff7f20f4d18bf577b453b828e818781d39d036851e389db28"
+    },
+    {
       "path": "universe/index.html",
-      "size": 235511,
-      "sha256": "0fad5705f76176453fc1f473418df1de0377f54e8031b32f4de711f9436b147f"
+      "size": 244010,
+      "sha256": "849bd7d073b6bc4dc30b4fe70b7d768aabeaa8e00db2c11c005ca3f730e05d00"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2665,6 +2745,11 @@
       "path": "universe/planting-the-sun-one-panel-a-minute/index.html",
       "size": 25231,
       "sha256": "2e0abc7dcd26777f22d11c1bca4f24c66bccca9d3bf0294349c387dd15db6cd4"
+    },
+    {
+      "path": "universe/proving-where-you-stand-one-photon-at-a-time/index.html",
+      "size": 22478,
+      "sha256": "95e4d159bbec69de610fa02310ca0c0ffb410d741715a7e241128795b9e5dbee"
     },
     {
       "path": "universe/running-out-of-cold/index.html",
@@ -2918,8 +3003,8 @@
     },
     {
       "path": "universe/the-model-that-speaks-mouse-and-astronaut/index.html",
-      "size": 21844,
-      "sha256": "671fbe87e98d43e180d12d6dd146f257b11d52006afdd2aac7ab681c545bfb46"
+      "size": 22033,
+      "sha256": "7a873c6ae4a6ea490e29d6b95366ca9886cf5918ba7a0f3c724a65155cbe4b41"
     },
     {
       "path": "universe/the-molecule-that-sorts-electrons-by-spin/index.html",
@@ -2940,6 +3025,11 @@
       "path": "universe/the-narrow-waist-of-everything/index.html",
       "size": 30135,
       "sha256": "27072998c6f8aa3d074bd2e095b692bc4fcea34df4243ba60f8fc31bd632ae93"
+    },
+    {
+      "path": "universe/the-navigation-signal-that-lives-on-the-ground/index.html",
+      "size": 23648,
+      "sha256": "97a402817daf3078e3e1bd388b8a75f46eb6d849b79d10af90132a0b5ec6953a"
     },
     {
       "path": "universe/the-night-shift-on-the-solar-farm/index.html",
@@ -3132,9 +3222,19 @@
       "sha256": "b1f46231f104f02d03b69f609e264d42239fe532e384f2b2b3a7b89f4755aa99"
     },
     {
+      "path": "universe/the-vitamin-that-lets-a-battery-breathe/index.html",
+      "size": 21887,
+      "sha256": "a647d7c14d772ed9cde145276183a005eb2b35dff7be9aebbdaffd76a6af1914"
+    },
+    {
       "path": "universe/the-voice-on-the-radio-isnt-in-the-plane/index.html",
       "size": 25614,
       "sha256": "b0f983ad62bf5f521a4d0fe03b7e9c939e6375a05b9d3a0a38ea16178e71df3f"
+    },
+    {
+      "path": "universe/the-water-plant-that-lets-the-sea-do-the-pushing/index.html",
+      "size": 22526,
+      "sha256": "eadb4719b8f08a28e42e5341163a3ea4bb20c254b6d9d962bd4e14e844838df8"
     },
     {
       "path": "universe/the-welder-waiting-in-the-airlock/index.html",
@@ -3417,7 +3517,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "f3d08037ede2affb4a84a61d3b01883537bd9065fdacc817061e3d894f304604"
+      "sha256": "7075bdf8eb1af484ec3fcaba861110f9c18e9d09f012772184f4adee739d99e3"
     },
     {
       "path": "tools/recovery-kit.mjs",

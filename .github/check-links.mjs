@@ -44,6 +44,7 @@ for (const slug of dirs) {
 // Links that fail only for cloud servers but were opened by hand and work. Listed with the date of that check;
 // they count as warnings, so a red job always means a new problem. Re-check them now and then.
 const verifiedByHand = new Map([
+  ['https://quantum-journal.org/papers/q-2026-11-10-2265/', '2027-01-01'],
   ['https://ntrs.nasa.gov/citations/20260002161', '2026-12-31'],
   ['https://ntrs.nasa.gov/citations/20210026481', '2026-12-31'],
   ['https://ntrs.nasa.gov/api/citations/20250009407/downloads/EDS_ESA%20Newsletter%20paper%202025_Final_WithAuthors.pdf', '2026-12-31'],
