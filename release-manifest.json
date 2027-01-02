@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "kind": "imagine-public-release",
-  "sourceCommit": "2702e5c088dce6724be043100ec5aad44e73967b",
-  "publicPolicySha256": "7075bdf8eb1af484ec3fcaba861110f9c18e9d09f012772184f4adee739d99e3",
+  "sourceCommit": "a83130b3348ce09a1ce62ef3fc90256dc3171de4",
+  "publicPolicySha256": "94da3e56491ddde041b4762b547f5fcde6244b9aa200e5031e3697116c745477",
   "nodeVersion": "v24.19.0",
-  "payloadId": "def6acce0bb1f230a490642dcead6622e9f1f72ca735da0f7d06e4768d83a0ea",
+  "payloadId": "b91f4f135618fc09daacbdf55d7aada57cde8fd126e0809f09f9bcda05c5d663",
   "files": [
     {
       "path": "404.html",
@@ -14,7 +14,7 @@
     {
       "path": "about/index.html",
       "size": 11413,
-      "sha256": "15a3cc7476bbf4be3e572423d389d35a9f6649986182e0815acee57ea3cf09ea"
+      "sha256": "3cb3f673d0bbcdcfb3af8a2046631c1e2d233c4eb80aa08b1bd9cfb2aa7dde48"
     },
     {
       "path": "assets/articles/a-forest-the-size-of-six-parking-spaces.webp",
@@ -267,6 +267,11 @@
       "sha256": "acf81669387e370d7643feab0306077d5412af32110f77e5036c704119952dc7"
     },
     {
+      "path": "assets/articles/covers/the-battery-that-breathes-needs-two-computers.webp",
+      "size": 79394,
+      "sha256": "fb633b00ce97fc9b77df76e6b47e9c5f12694f5d040d24981de9c853a48088ef"
+    },
+    {
       "path": "assets/articles/covers/the-brain-scanner-that-lets-you-fidget.webp",
       "size": 52666,
       "sha256": "a9de10aa3aef3440113fd3bc7cd741bf6d1e6718d5fd59c443dc244924f72f6c"
@@ -457,6 +462,11 @@
       "sha256": "633706216a55dbf7e40f164bb4785c1b0f5fe22d444b6db964d7d3a29d865791"
     },
     {
+      "path": "assets/articles/covers/the-magnet-that-refused-to-play-dead.webp",
+      "size": 83180,
+      "sha256": "4a7c29678acf09b75b32d758709ef87899326f8c800c9249a036630d6fe7a732"
+    },
+    {
       "path": "assets/articles/covers/the-mechanic-still-climbing-to-work.webp",
       "size": 64234,
       "sha256": "9b32951b6cf307dc4cfa27a3f02ff8d42ee9aa4916998eb9216d61652a40e1a9"
@@ -622,6 +632,11 @@
       "sha256": "c4bf51b85e99f57d2b60b0d550142da5a177e167d013f041d7696467fc339f61"
     },
     {
+      "path": "assets/articles/covers/the-satellite-you-can-ask-a-question.webp",
+      "size": 27042,
+      "sha256": "35cf809353ff72ef164822b3d99c2eaa7543970fff49d69f60a55f488ed006d7"
+    },
+    {
       "path": "assets/articles/covers/the-satellites-that-hum-without-meaning-to.webp",
       "size": 92044,
       "sha256": "9e4eb9ee0798d8cf093750598a494a07ca960ec88df9162db10431522694f830"
@@ -660,6 +675,11 @@
       "path": "assets/articles/covers/the-spacesuit-swatches-that-waited-on-mars.webp",
       "size": 48482,
       "sha256": "c4a49ed6e1015e7d0762f4f54b1a76fa7831f04ad0f9c3b9ce02a7359a11f94b"
+    },
+    {
+      "path": "assets/articles/covers/the-spring-that-split-a-spacecraft-at-mercury.webp",
+      "size": 71060,
+      "sha256": "330f44723f3b5d95cf43e49a67b2ecafc7625b1addff174fa1581c5ed2780b6e"
     },
     {
       "path": "assets/articles/covers/the-staircase-that-keeps-growing.webp",
@@ -785,6 +805,11 @@
       "path": "assets/articles/covers/who-grades-the-machines-homework.webp",
       "size": 48406,
       "sha256": "07d8d291d25fbe23e3a740c6c939e02643ff5e84c362858af67bff3ac544938d"
+    },
+    {
+      "path": "assets/articles/covers/who-picks-the-landing-spot-on-titan.webp",
+      "size": 19518,
+      "sha256": "e6dd40a41c4f036926aa5cee66c4f0e6f7217e66db70b92142a425215a239d1b"
     },
     {
       "path": "assets/articles/covers/who-referees-the-quantum-grid.webp",
@@ -1077,6 +1102,11 @@
       "sha256": "568f25f7187a127442b7d5599df79f950a90e1b98e40f12d6628c369451c30a1"
     },
     {
+      "path": "assets/articles/share/the-battery-that-breathes-needs-two-computers.jpg",
+      "size": 153657,
+      "sha256": "8041b3b3e43f8a4bb7e11c94693cee1c8b4dde30c7c6f92d95f99362580e1757"
+    },
+    {
       "path": "assets/articles/share/the-brain-scanner-that-lets-you-fidget.jpg",
       "size": 116761,
       "sha256": "f75ed5d40b7a58034c980fd5f67df71c681a17aaf120cb1369fdd9ae3b018c38"
@@ -1267,6 +1297,11 @@
       "sha256": "85230ee78399b45761956fb0247fc9cd551f597b14c1b1c8e5ec13143f0d7167"
     },
     {
+      "path": "assets/articles/share/the-magnet-that-refused-to-play-dead.jpg",
+      "size": 153797,
+      "sha256": "fc47ae613b2e1d28887caa9655bdda3b9f102c26f5b3f3e1c818e83d1e46ef68"
+    },
+    {
       "path": "assets/articles/share/the-mechanic-still-climbing-to-work.jpg",
       "size": 129173,
       "sha256": "6e666bbf28a41a85d295d95e8ceac97290bd30c6e2a9a6c6848c7059d2dc34b7"
@@ -1432,6 +1467,11 @@
       "sha256": "ffed07b62245298dec2937cc38e0a193183f73c0cbb3cce70081d5f0db7eed6e"
     },
     {
+      "path": "assets/articles/share/the-satellite-you-can-ask-a-question.jpg",
+      "size": 78148,
+      "sha256": "a4ffc8cbf3a964fb9840f496b995c07308f22a472c5c6f572d55184d65d25131"
+    },
+    {
       "path": "assets/articles/share/the-satellites-that-hum-without-meaning-to.jpg",
       "size": 172668,
       "sha256": "f36d6d04e88be12516e0acc19dd61d6e5cbf70f27a2df0ea47d8b9bc8b3c2ea2"
@@ -1470,6 +1510,11 @@
       "path": "assets/articles/share/the-spacesuit-swatches-that-waited-on-mars.jpg",
       "size": 107883,
       "sha256": "837de6e93d355021f44222d586bae8f2f54d9940dcaddba1bb54f721c21ed44f"
+    },
+    {
+      "path": "assets/articles/share/the-spring-that-split-a-spacecraft-at-mercury.jpg",
+      "size": 144701,
+      "sha256": "5f5ce5a6c42b0909fe53f4fc6d07c213a3f4ff736049598aa836fb026d600023"
     },
     {
       "path": "assets/articles/share/the-staircase-that-keeps-growing.jpg",
@@ -1597,6 +1642,11 @@
       "sha256": "cf5c51397f87427698b37c976ca25c4921b609a42cd22305f785e2d065cf40ca"
     },
     {
+      "path": "assets/articles/share/who-picks-the-landing-spot-on-titan.jpg",
+      "size": 55767,
+      "sha256": "4492d17530b930eb9f0e9ae328712ac2ba547f21ac58e987502200e5c9e58c66"
+    },
+    {
       "path": "assets/articles/share/who-referees-the-quantum-grid.jpg",
       "size": 148324,
       "sha256": "40f82e0b26c5637566ec4bed74688145ebe91cff12e25bb1a84f6772fd071ccf"
@@ -1675,6 +1725,11 @@
       "path": "assets/articles/the-battery-clue-hidden-in-an-x-ray.webp",
       "size": 42462,
       "sha256": "d24a217817a9fc031b06fb98b0588e8b5ea2c354aca1adc46b0c818256ecb21b"
+    },
+    {
+      "path": "assets/articles/the-battery-that-breathes-needs-two-computers.webp",
+      "size": 49758,
+      "sha256": "313fb662cdde198817f745d5c72352d575f6be50d7609744bb009825ddea1ba8"
     },
     {
       "path": "assets/articles/the-brain-scanner-that-lets-you-fidget.webp",
@@ -1867,6 +1922,11 @@
       "sha256": "c0d5f5eed6f78e11d8dfe464062a6688b3a5e427cda2753930885a496358e1dc"
     },
     {
+      "path": "assets/articles/the-magnet-that-refused-to-play-dead.webp",
+      "size": 48968,
+      "sha256": "3b0482e92d16a33f144ae32fef5ff0dfa10563e8cc5d406751bdf900b9975936"
+    },
+    {
       "path": "assets/articles/the-mechanic-still-climbing-to-work.webp",
       "size": 41110,
       "sha256": "905b9fa78200d09907f32f090116b97b2822dff04e1bb83006a7f5a4b64c6ccd"
@@ -2032,6 +2092,11 @@
       "sha256": "1c0a82e890dbdda163cb49d5beb1d7778ae05f8570a87bb8a66701cc66804eaf"
     },
     {
+      "path": "assets/articles/the-satellite-you-can-ask-a-question.webp",
+      "size": 46390,
+      "sha256": "6bc5ec7a45c2da36bb71d82f4afcbff3d789ef4a521dbc4ce1000dd0db7f6dc9"
+    },
+    {
       "path": "assets/articles/the-satellites-that-hum-without-meaning-to.webp",
       "size": 50112,
       "sha256": "7ba53a103593ec3e4f2f0304f6ad6ae578e52ea6bf5e94a9757a63ec610c5c2f"
@@ -2070,6 +2135,11 @@
       "path": "assets/articles/the-spacesuit-swatches-that-waited-on-mars.webp",
       "size": 60202,
       "sha256": "ee8e44b61da47aeae0c8fc7084514822e041bb93823916a50754aaa277b2ce9e"
+    },
+    {
+      "path": "assets/articles/the-spring-that-split-a-spacecraft-at-mercury.webp",
+      "size": 49932,
+      "sha256": "2732ece4c1e474d1fd7fd94b87bbc8ad0ea3817220347a334d810cf5b2fd918f"
     },
     {
       "path": "assets/articles/the-staircase-that-keeps-growing.webp",
@@ -2195,6 +2265,11 @@
       "path": "assets/articles/who-grades-the-machines-homework.webp",
       "size": 39218,
       "sha256": "ce2dcae628872cbb9338ce89b0190b9eedfd67f309661bbf5acaafc62e4d2829"
+    },
+    {
+      "path": "assets/articles/who-picks-the-landing-spot-on-titan.webp",
+      "size": 60996,
+      "sha256": "793f5f43ef7131ce83cbfb02b65f54d342766e1e4a6f41659ba50397f2603450"
     },
     {
       "path": "assets/articles/who-referees-the-quantum-grid.webp",
@@ -2448,8 +2523,8 @@
     },
     {
       "path": "explore/ai-data/index.html",
-      "size": 68564,
-      "sha256": "e33eacba154b2e416cbf0e82ee2be3cfb73a6b9a230a5c28c1f04cdd336188ef"
+      "size": 70070,
+      "sha256": "1bad7e4428378dc07d5b8ae0c960193bfca9dfe5420732e8776ace9334b9afe0"
     },
     {
       "path": "explore/biotech/index.html",
@@ -2458,8 +2533,8 @@
     },
     {
       "path": "explore/energy/index.html",
-      "size": 58767,
-      "sha256": "5b831c28640edf9a3e36d74448f0ce300b282120bbedd8e23fa659bcad64f74f"
+      "size": 61184,
+      "sha256": "6419fa4bbf2a8b7bc5fc2c0fce11603d73d5639e464171e3b826e8f467ab04a8"
     },
     {
       "path": "explore/index.html",
@@ -2468,33 +2543,33 @@
     },
     {
       "path": "explore/innovation/index.html",
-      "size": 61401,
-      "sha256": "ee26c9da674d9d0e3b4f5f5be74ed5c289c46acfa1a65ddb41594bc0b90610d0"
+      "size": 63008,
+      "sha256": "92bb4f9effa84a0a64b949bd9841ec7a09fe6cddf8403f4791f9669e99d15e81"
     },
     {
       "path": "explore/quantum-computing/index.html",
-      "size": 35466,
-      "sha256": "b3c7047fe81544c7b354954415a422704fe3f882642a219b6cc6160e803d71c9"
+      "size": 36276,
+      "sha256": "63ce0b41c02f2a1dc298d1b8ea223d097f13577051199fd4fa385b8127fac3b5"
     },
     {
       "path": "explore/robotics/index.html",
-      "size": 41497,
-      "sha256": "7cf833ea324f173e2a7c62b0a540e311515932885c141b3334bc3520435ab8e0"
+      "size": 42264,
+      "sha256": "4fb0036beeefa3a6494676e711a1b916304124807559936e4a7ce48f4fb105ad"
     },
     {
       "path": "explore/smart-cities/index.html",
-      "size": 48884,
-      "sha256": "d60a9b13bdac446f24b40db5558e5591b03dbf2a849250aa67e271f59b3f4690"
+      "size": 49613,
+      "sha256": "753203388c494ad74a5cc55150e00556a2b50363505f470c25355fcdf70a9e6d"
     },
     {
       "path": "explore/smart-mobility/index.html",
-      "size": 43300,
-      "sha256": "7bdf443015aeb626175d680a9b22346a35d265fae75f6b2bbee21a483e868bfc"
+      "size": 44877,
+      "sha256": "a06b1cb495a918838bb70273676334a43705f7f5809a7cde27c36e54777f670d"
     },
     {
       "path": "explore/space/index.html",
-      "size": 40088,
-      "sha256": "294bbf991f3e174a638a80e2c4b8099773b677dc6e1ff5ed4be8b49eadea6ff8"
+      "size": 42414,
+      "sha256": "e19a419b1e43abb8c1a06c2b053729b36164730fd42df12f69f2dc51beadf013"
     },
     {
       "path": "index.html",
@@ -2533,8 +2608,8 @@
     },
     {
       "path": "src/home-data.js",
-      "size": 1307,
-      "sha256": "833e9f17ac2e97b13f1b52ab10b8236f16de5f9d0cfd862712137d85485b653f"
+      "size": 1243,
+      "sha256": "3b7f34c283757d110458c6f4652a3daaf23b7fd389d05fdbbae7e263ca209141"
     },
     {
       "path": "src/idea-main.js",
@@ -2723,13 +2798,13 @@
     },
     {
       "path": "universe/how-far-can-a-donor-heart-travel/index.html",
-      "size": 20464,
-      "sha256": "83f37e9262fdbbeff7f20f4d18bf577b453b828e818781d39d036851e389db28"
+      "size": 20635,
+      "sha256": "fee10dc94584c48c2a01da2c08be4dd330f133ecd4832091d52770fd388c2d6d"
     },
     {
       "path": "universe/index.html",
-      "size": 244010,
-      "sha256": "849bd7d073b6bc4dc30b4fe70b7d768aabeaa8e00db2c11c005ca3f730e05d00"
+      "size": 254099,
+      "sha256": "837de8ff1c20a1ed6936d1f65a3716c4dbae8f44527663f0e43da6ef850d506e"
     },
     {
       "path": "universe/medicine-for-one/index.html",
@@ -2773,8 +2848,8 @@
     },
     {
       "path": "universe/the-archive-that-fits-in-a-pill/index.html",
-      "size": 24020,
-      "sha256": "c464d08f1e070ea93fbf76b290f3f5518233be48bf62f13b40fa60f0087c8010"
+      "size": 23976,
+      "sha256": "962b4a17d05e4ea24f256930ab1119d473c3d95a0afe8af551e8bf718ec71b2a"
     },
     {
       "path": "universe/the-bacteria-shift-at-the-copper-mine/index.html",
@@ -2800,6 +2875,11 @@
       "path": "universe/the-battery-clue-hidden-in-an-x-ray/index.html",
       "size": 23723,
       "sha256": "cdd6eac100ead1e6590875579b1c2dbc6b8866b817d39baf289285bbbe47d26c"
+    },
+    {
+      "path": "universe/the-battery-that-breathes-needs-two-computers/index.html",
+      "size": 21709,
+      "sha256": "c5628a690753c7d9fc4876324e7fe5fb806d679cf46d7906b998226bfc095d49"
     },
     {
       "path": "universe/the-brain-scanner-that-lets-you-fidget/index.html",
@@ -2992,6 +3072,11 @@
       "sha256": "b08404261bc8622d0848d8f2274e10b35093bc1e54c2631160d6dec58de38d63"
     },
     {
+      "path": "universe/the-magnet-that-refused-to-play-dead/index.html",
+      "size": 23067,
+      "sha256": "0f035229eee2a7bbfa082d511b3bf3b11879b16574225526c8ae246aa311bff9"
+    },
+    {
       "path": "universe/the-mechanic-still-climbing-to-work/index.html",
       "size": 23779,
       "sha256": "263a4c5db9efc0cb56abd55039a5cd85095736961a005eb6fa29cddd0742a4f1"
@@ -3157,6 +3242,11 @@
       "sha256": "c6e9a0ff2d5d093e2ca9e60cb22cda4fb62df75b09a203a7a2c8afbe5335cce5"
     },
     {
+      "path": "universe/the-satellite-you-can-ask-a-question/index.html",
+      "size": 22937,
+      "sha256": "87a564946024b4f072d24469d2b54839dd1f07a30c441a901eda486d5f5af025"
+    },
+    {
       "path": "universe/the-satellites-that-hum-without-meaning-to/index.html",
       "size": 24662,
       "sha256": "c31bdd9f801ae12baa8a1bf0775327b8e5219f593e8650f90957a3d41eb38d6b"
@@ -3195,6 +3285,11 @@
       "path": "universe/the-spacesuit-swatches-that-waited-on-mars/index.html",
       "size": 22893,
       "sha256": "1e1fefaaf0c4d8400805061a88e46b01e06570a2fecaa96b6bc96b79097f5754"
+    },
+    {
+      "path": "universe/the-spring-that-split-a-spacecraft-at-mercury/index.html",
+      "size": 22664,
+      "sha256": "9baf6cac0d574330fb1598e5a70717e4f097b6eb74d6738bb117f1b39dedb986"
     },
     {
       "path": "universe/the-staircase-that-keeps-growing/index.html",
@@ -3320,6 +3415,11 @@
       "path": "universe/who-grades-the-machines-homework/index.html",
       "size": 24524,
       "sha256": "a3ef86170fe16b8f6e3cd5fee2365129fd85075c69ef5f43a61f5f21fdde586f"
+    },
+    {
+      "path": "universe/who-picks-the-landing-spot-on-titan/index.html",
+      "size": 22812,
+      "sha256": "a764cbdbd118d46758ab4edee05fa7592e579b4a0c846b3fa77bef1354cbd704"
     },
     {
       "path": "universe/who-referees-the-quantum-grid/index.html",
@@ -3517,7 +3617,7 @@
     },
     {
       "path": "tools/publication-policy.mjs",
-      "sha256": "7075bdf8eb1af484ec3fcaba861110f9c18e9d09f012772184f4adee739d99e3"
+      "sha256": "94da3e56491ddde041b4762b547f5fcde6244b9aa200e5031e3697116c745477"
     },
     {
       "path": "tools/recovery-kit.mjs",
